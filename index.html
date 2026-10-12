@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Space Academy</title>
+  <meta name="description" content="Explore the planets, the Moon's phases, and the life of stars — then test yourself with a space quiz." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=Pacifico&family=Akaya+Kanadaka&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Twinkling stars behind everything -->
+  <canvas id="sky" aria-hidden="true"></canvas>
+
+  <header class="top">
+    <a class="logo" href="#home">🚀 Space Academy</a>
+    <nav>
+      <a href="#planets">Planets</a>
+      <a href="#moon">Moon</a>
+      <a href="#stars">Stars</a>
+      <a href="#quiz">Quiz</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===================== HERO ===================== -->
+    <section id="home" class="hero">
+      <p class="kicker">Mission briefing</p>
+      <h1>Welcome to <span class="shine">Space Academy</span></h1>
+      <p class="lead">
+        Fly past eight planets, watch the Moon change shape, follow a star from birth to
+        black hole, then take the quiz to earn your astronaut badge. 🧑‍🚀
+      </p>
+      <a class="btn" href="#planets">Start the mission ↓</a>
+    </section>
+
+    <!-- ===================== PLANETS ===================== -->
+    <section id="planets" class="panel">
+      <p class="kicker">Stop 1</p>
+      <h2>The Eight Planets</h2>
+      <p class="sub">Tap a planet to open its file.</p>
+
+      <div class="scale-toggle">
+        <button id="scaleBtn" class="chip" aria-pressed="false">🔭 Show true sizes</button>
+        <span id="scaleNote" class="note">Sizes made cool, not to scale.</span>
+      </div>
+
+      <div id="planetRow" class="planet-row" role="list"></div>
+
+      <article id="planetCard" class="card planet-card" aria-live="polite"></article>
+    </section>
+
+    <!-- ===================== MOON ===================== -->
+    <section id="moon" class="panel">
+      <p class="kicker">Stop 2</p>
+      <h2>Phases of the Moon</h2>
+      <p class="sub">
+        The Moon doesn't make its own light. The Sun always lights up half of it, and as the
+        Moon goes around Earth, we see different amounts of that sunny half.
+      </p>
+
+      <div class="moon-lab card">
+        <svg id="moonSvg" viewBox="0 0 120 120" role="img" aria-label="Moon phase">
+          <defs>
+            <radialGradient id="moonLit" cx="45%" cy="40%" r="65%">
+              <stop offset="0%" stop-color="#fbfaf2" />
+              <stop offset="100%" stop-color="#cfcbbd" />
+            </radialGradient>
+          </defs>
+          <circle cx="60" cy="60" r="50" fill="#1a2036" />
+          <path id="moonLight" fill="url(#moonLit)" />
+          <circle cx="60" cy="60" r="50" fill="none" stroke="rgba(148,184,255,.25)" />
+        </svg>
+        <div class="moon-info">
+          <p class="phase-name" id="phaseName">Full Moon</p>
+          <p class="note" id="phaseDay">Day 14.8 of 29.5</p>
+          <label class="slider-label" for="moonSlider">Slide through one lunar month</label>
+          <input id="moonSlider" type="range" min="0" max="29.5" step="0.1" value="14.8" />
+          <p id="phaseFact" class="fact"></p>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>Earth vs. Moon</h3>
+          <div class="size-compare" aria-label="Earth and Moon drawn to scale">
+            <span class="ball earth"></span>
+            <span class="ball moon"></span>
+          </div>
+          <p>
+            The Moon is <strong>27.3%</strong> as wide as Earth, and the drawing above is exactly
+            to scale. About 49 Moons could fit inside Earth!
+          </p>
+        </div>
+        <div class="card">
+          <h3>Moon power: tides 🌊</h3>
+          <p>
+            The Moon's gravity pulls on Earth's oceans and makes them bulge. As Earth spins
+            through those bulges, most beaches get <strong>two high tides and two low tides</strong>
+            every day.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== STARS ===================== -->
+    <section id="stars" class="panel">
+      <p class="kicker">Stop 3</p>
+      <h2>The Life of a Star</h2>
+      <p class="sub">Every star starts in a cloud. How it ends depends on how big it is.</p>
+
+      <div class="path-pick" role="tablist">
+        <button class="chip active" data-path="small" role="tab" aria-selected="true">☀️ Sun-sized star</button>
+        <button class="chip" data-path="giant" role="tab" aria-selected="false">💥 Giant star</button>
+      </div>
+
+      <ol id="lifeCycle" class="life-cycle"></ol>
+
+      <h3 class="mini-head">Star colors are star thermometers 🌡️</h3>
+      <div class="star-colors">
+        <div class="swatch" style="--c: var(--star-blue)"><span></span><b>Blue</b><small>hottest, 10,000 °C+</small></div>
+        <div class="swatch" style="--c: var(--star-white)"><span></span><b>White</b><small>very hot</small></div>
+        <div class="swatch" style="--c: var(--star-yellow)"><span></span><b>Yellow</b><small>like our Sun, ~5,500 °C</small></div>
+        <div class="swatch" style="--c: var(--star-red)"><span></span><b>Red</b><small>coolest, ~3,000 °C</small></div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>Our galaxy: the Milky Way</h3>
+          <p>
+            The Sun is one of <strong>100 to 400 billion</strong> stars in the Milky Way, a giant
+            spiral galaxy. We live about <strong>26,000 light-years</strong> from its center.
+          </p>
+        </div>
+        <div class="card">
+          <h3>What's a light-year?</h3>
+          <p>
+            It's a <em>distance</em>, not a time: how far light goes in one year, which is about
+            <strong>9.46 trillion km</strong>. Sunlight takes about 8 minutes to reach us.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== QUIZ ===================== -->
+    <section id="quiz" class="panel">
+      <p class="kicker">Final stop</p>
+      <h2>Astronaut Exam</h2>
+      <p class="sub">Answer all 10 to earn your badge.</p>
+      <div id="quizBox" class="card quiz-box"></div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>Made by Alan 🚀 · Facts from NASA</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
