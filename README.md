@@ -1,5 +1,7 @@
 # Space Academy 🚀
 
+**Version:** V.1.2
+
 An educational space webpage by Alan.
 
 - **Planets**: tap each of the eight planets for NASA facts, and switch between cool sizes and true sizes.
