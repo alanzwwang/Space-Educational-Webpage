@@ -1,0 +1,23 @@
+{
+  "blurb": "Orbital dynamics, tides, origin, geology, interior and polar volatiles of the Moon at a graduate level.",
+  "pics": [
+    {
+      "img": "img/adult/moon-1.jpg",
+      "alt": "A box-shaped array of laser retroreflectors standing on grey lunar soil with bootprints, the lunar module in the background",
+      "caption": "The Laser Ranging Retroreflector deployed in Mare Tranquillitatis by Apollo 11 on 20 July 1969 (NASA AS11-40-5952). Laser pulses reflected from its 100 corner cubes still measure the Earth–Moon distance to millimetre precision.",
+      "title": "Apollo 11 Lunar Laser Ranging Experiment.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Apollo_11_Lunar_Laser_Ranging_Experiment.jpg",
+      "license": "Public domain",
+      "artist": "NASA"
+    },
+    {
+      "img": "img/adult/moon-2.jpg",
+      "alt": "A white crystalline rock on a sample stand beneath a number plate reading 15415 and a centimetre scale",
+      "caption": "Apollo 15 sample 15415, the Genesis Rock, a ferroan anorthosite collected at Spur crater in 1971. Rocks like it are thought to be fragments of the crust that floated on the early lunar magma ocean.",
+      "title": "Apollo 15 Genesis Rock.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Apollo_15_Genesis_Rock.jpg",
+      "license": "Public domain",
+      "artist": "NASA"
+    }
+  ]
+}

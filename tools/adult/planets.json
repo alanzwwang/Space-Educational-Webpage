@@ -1,0 +1,13 @@
+{
+  "blurb": "Graduate planetary science: formation, orbits, interiors, atmospheres, rings, small bodies and exoplanets.",
+  "pics": [
+    { "img": "img/adult/planets-1.jpg", "alt": "Concentric bright and dark rings of dust in the protoplanetary disc around the young star HL Tauri, imaged by ALMA",
+      "caption": "ALMA's 2014 millimetre-wavelength image of the dust disc around the young star HL Tauri, about 450 light-years away. The dark gaps may be cleared by forming planets, although other explanations have been proposed.",
+      "title": "HL Tau protoplanetary disk.jpg", "page": "https://commons.wikimedia.org/wiki/File:HL_Tau_protoplanetary_disk.jpg",
+      "license": "CC BY 4.0", "artist": "ALMA (ESO/NAOJ/NRAO)" },
+    { "img": "img/adult/planets-2.jpg", "alt": "Natural-colour Cassini mosaic of Saturn and its rings seen nearly edge-on near equinox",
+      "caption": "Natural-colour mosaic of Saturn made from Cassini images taken in 2008, early in the Equinox Mission. The main rings span about 270,000 km yet are mostly only about 10 m thick, and lie largely within Saturn's Roche limit.",
+      "title": "Saturn during Equinox.jpg", "page": "https://commons.wikimedia.org/wiki/File:Saturn_during_Equinox.jpg",
+      "license": "Public domain", "artist": "NASA / JPL / Space Science Institute" }
+  ]
+}

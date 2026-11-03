@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lesson 2: Radial Velocities and the Mass Function — Exoplanets (Advanced)</title>
+<meta name="description" content="Graduate course on exoplanets: detection methods, Kepler and TESS demographics, dynamics, interiors, atmospheres.">
+<link rel="stylesheet" href="../adult.css">
+</head>
+<body id="top" class="mode-adult">
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="../index.html">Space Academy · Advanced</a>
+    <nav class="site-nav" aria-label="Courses">
+      <a href="../index.html">Home</a>
+      <a href="../planets/index.html">Planetary Science</a>
+      <a href="../moon/index.html">Lunar Science</a>
+      <a href="../stars/index.html">Stellar Astrophysics</a>
+      <a href="../exoplanets/index.html" class="active">Exoplanets</a>
+      <a href="../blackholes/index.html">Black Holes</a>
+      <a href="../light/index.html">Light and Telescopes</a>
+      <a href="../cosmology/index.html">Galaxies and Cosmology</a>
+      <a href="../quiz.html">Assessment</a>
+    </nav>
+    <a class="mode-switch" href="../../index.html#planets">Switch to kid mode</a>
+  </div>
+</header>
+
+<section class="hero topic-hero">
+  <div class="container">
+    <p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">Exoplanets</a> › Lesson 2</p>
+    <h1>Radial Velocities and the Mass Function</h1>
+    <p class="kicker">Lesson 2 of 10</p>
+  </div>
+</section>
+
+<main class="container">
+  <nav class="part-nav" aria-label="Parts of this course"><a href="index.html" title="Overview">Overview</a><a href="lesson-1.html" title="Lesson 1: The Exoplanet Problem — Orbits, Signals and Scales">1</a><a href="lesson-2.html" class="here" aria-current="page" title="Lesson 2: Radial Velocities and the Mass Function">2</a><a href="lesson-3.html" title="Lesson 3: Transits — Geometry, Light Curves and False Positives">3</a><a href="lesson-4.html" title="Lesson 4: Timing, Microlensing, Direct Imaging and Astrometry">4</a><a href="lesson-5.html" title="Lesson 5: Kepler, TESS and Planet Occurrence Rates">5</a><a href="lesson-6.html" title="Lesson 6: Planet Populations — Hot Jupiters, Sub-Neptunes, Radius Valley">6</a><a href="lesson-7.html" title="Lesson 7: Multi-planet Systems, Stability and Resonances">7</a><a href="lesson-8.html" title="Lesson 8: Mass–Radius Relations and Interior Composition">8</a><a href="lesson-9.html" title="Lesson 9: Exoplanet Atmospheres — Transmission, Emission and JWST">9</a><a href="lesson-10.html" title="Lesson 10: Habitable Zones, Biosignatures and the Road Ahead">10</a><a href="case-studies.html" title="Case Studies">Case studies</a><a href="references.html" title="References">References</a></nav>
+  <article class="lesson"><div class="box key"><p class="box-title">Key idea of this section</p><pre class="math">K = (2πG / P)<sup>1/3</sup> · m<sub>p</sub> sin i / (M<sub>*</sub> + m<sub>p</sub>)<sup>2/3</sup> · 1/√(1 − e²)</pre></div>
+<h3>The Doppler signal</h3>
+<p>The star's velocity along the line of sight varies as v<sub>r</sub>(t) = γ + K[cos(ν + ω) + e cos ω], where γ is the systemic velocity, ν the true anomaly and K the semi-amplitude. A circular orbit gives a sinusoid; an eccentric orbit gives a skewed, saw-toothed curve from which e and ω can be read. The amplitude follows from the star's orbital speed, 2πa<sub>*</sub> sin i / [P√(1 − e²)], and in convenient units becomes</p>
+<pre class="math">K = 28.43 m s⁻¹ × (m<sub>p</sub> sin i / M<sub>J</sub>) × (M<sub>*</sub> / M☉)<sup>-2/3</sup> × (P / 1 yr)<sup>-1/3</sup> × (1 − e²)<sup>-1/2</sup></pre>
+<p>valid when m<sub>p</sub> ≪ M<sub>*</sub>. The weak P<sup>-1/3</sup> dependence is why radial-velocity surveys are sensitive to giant planets out to several au, while the linear dependence on m<sub>p</sub> makes low-mass planets difficult: an Earth-mass planet in a one-year orbit around the Sun produces 9 cm s⁻¹.</p>
+<h3>The mass function and the sin i ambiguity</h3>
+<p>Radial velocities measure only the line-of-sight component of the motion. The observable combination is the mass function, familiar from spectroscopic binaries:</p>
+<pre class="math">f(m) = (m<sub>p</sub> sin i)³ / (M<sub>*</sub> + m<sub>p</sub>)² = P K³ (1 − e²)<sup>3/2</sup> / (2πG)</pre>
+<p>Given a stellar mass from spectroscopy and evolutionary models, f(m) yields the minimum mass m<sub>p</sub> sin i. The true mass needs i. For randomly oriented orbits, cos i is uniformly distributed, so the probability that sin i &lt; x is 1 − √(1 − x²); the probability that the true mass exceeds twice the minimum mass is only 13 per cent, and the mean value of sin i is π/4 ≈ 0.79. Statistically, minimum masses are therefore good estimates; individually they can be badly wrong, and several &quot;planets&quot; have turned out to be brown dwarfs or low-mass stars on nearly face-on orbits once their inclination was measured astrometrically. Transits (which require i ≈ 90°), astrometry and the detection of the planet's own spectral lines in high-resolution spectroscopy break the degeneracy.</p>
+<h3>Measuring metres per second</h3>
+<p>A velocity of 1 m s⁻¹ shifts a spectral line at 550 nm by about 2 × 10⁻⁶ nm, roughly 1/1000 of a pixel on a typical high-resolution spectrograph. Precision comes from averaging over thousands of lines and from rigorous wavelength calibration. Two approaches dominated the field's first decades: an iodine absorption cell placed in the beam (used at Lick and Keck by Geoffrey Marcy, Paul Butler and colleagues), which imprints a reference spectrum on the stellar light; and stabilised, fibre-fed spectrographs in vacuum tanks calibrated with thorium–argon lamps (ELODIE, then HARPS on the ESO 3.6-m telescope from 2003, which reached about 1 m s⁻¹). Laser frequency combs and Fabry–Pérot etalons now provide denser, more stable calibration, and ESPRESSO on the VLT was designed for 10 cm s⁻¹; demonstrated on-sky precision is a few tens of centimetres per second. Infrared spectrographs extend the method to cool M dwarfs.</p>
+<h3>Stellar noise</h3>
+<p>At this level the star, not the instrument, is the limit. Acoustic p-mode oscillations (periods of minutes for Sun-like stars), granulation (minutes to days), magnetic activity — spots and faculae that rotate across the disc and suppress convective blueshift — and long magnetic cycles all produce apparent velocity shifts from tens of cm s⁻¹ to tens of m s⁻¹. Activity signals at the rotation period and its harmonics can mimic planets; several published planets have been retracted for this reason. Modern analyses model activity with Gaussian processes trained on activity indicators (the Ca II H&amp;K index, line-shape measures and simultaneous photometry), and some programmes observe the Sun as a star to calibrate these effects. A reliable detection needs many epochs spread over several orbital and rotation periods, and a periodogram peak alone is not sufficient.</p>
+<h3>Beyond the minimum mass</h3>
+<p>When a planet transits, spectroscopy during transit reveals the Rossiter–McLaughlin effect: the planet blocks first the approaching and then the receding half of the rotating star (for an aligned orbit), producing an anomalous velocity signal of amplitude roughly (R<sub>p</sub>/R<sub>*</sub>)² v sin i<sub>*</sub>. Its shape gives the sky-projected angle between the stellar spin and the orbit. Such measurements revealed that many hot Jupiters are misaligned or even retrograde, especially around stars hotter than about 6,250 K (Lesson 6). Combined with radial-velocity masses, transits also give planetary densities, the foundation of Lesson 8.</p>
+<div class="box turn"><p class="box-title">Exercise</p><ul class="steps"><li><span class="mk">(a)</span><div>Take K = 56 m s⁻¹, P = 4.231 days and M<sub>*</sub> = 1.1 M☉ for 51 Pegasi. Compute the mass function and the minimum mass of 51 Pegasi b, and its orbital semi-major axis.</div></li><li><span class="mk">(b)</span><div>TRAPPIST-1 e has a mass of about 0.69 M⊕ and a period of 6.10 days around a 0.090 M☉ star. What radial-velocity semi-amplitude does it induce? Compare with the Earth–Sun value.</div></li><li><span class="mk">(c)</span><div>For randomly oriented orbits, what is the probability that a radial-velocity planet's true mass is more than twice its minimum mass?</div></li></ul><details><summary>Show solution</summary><div class="answers"><p><strong>Answers</strong>: (a) P = 3.655 × 10⁵ s; f(m) = P K³/(2πG) = 3.655 × 10⁵ × 1.756 × 10⁵ / (4.193 × 10⁻¹⁰) = 1.53 × 10²⁰ kg. Since m<sub>p</sub> ≪ M<sub>*</sub>, m<sub>p</sub> sin i ≈ [f(m) M<sub>*</sub>²]<sup>1/3</sup> = (1.53 × 10²⁰ × 4.79 × 10⁶⁰)<sup>1/3</sup> = 9.0 × 10²⁶ kg ≈ 0.48 M<sub>J</sub>, close to published values of about 0.46–0.47 M<sub>J</sub>. From Kepler's law, a = [G M<sub>*</sub> P² / 4π²]<sup>1/3</sup> = 7.9 × 10⁹ m ≈ 0.053 au, about one-seventh of Mercury's orbital distance. (b) K = (2πG/P)<sup>1/3</sup> m<sub>p</sub> / M<sub>*</sub><sup>2/3</sup> with P = 5.27 × 10⁵ s, m<sub>p</sub> = 4.13 × 10²⁴ kg and M<sub>*</sub> = 1.79 × 10²⁹ kg gives K ≈ 1.2 m s⁻¹, about 13 times the Earth–Sun value: the low stellar mass and short period both help, which is why temperate rocky planets around M dwarfs are within reach of current spectrographs (although TRAPPIST-1 itself is too faint in the visible for precise velocities, and its planets' masses come from transit timing). (c) True mass &gt; 2 m sin i requires sin i &lt; 0.5, i.e. i &lt; 30° or i &gt; 150°. The probability is 1 − cos 30° = 0.134, about 13 per cent.</p></div></details></div></article>
+  <nav class="pager" aria-label="Next and previous"><a class="btn ghost" href="lesson-1.html">← Lesson 1</a><a class="btn" href="lesson-3.html">Lesson 3 →</a></nav>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>Space Academy · Advanced Edition</p>
+    <p><a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top</a></p>
+  </div>
+</footer>
+<div id="page-version" aria-label="Page version" style="position:fixed;left:8px;bottom:6px;z-index:2147483647;pointer-events:none;font:700 11px/1 system-ui,sans-serif;letter-spacing:.5px;color:#fff;background:rgba(0,0,0,.45);padding:3px 7px;border-radius:6px;opacity:.8">V.1.5</div>
+<!-- WHATS-NEW:START -->
+<script src="../../whats-new.js" defer></script>
+<!-- WHATS-NEW:END -->
+</body>
+</html>

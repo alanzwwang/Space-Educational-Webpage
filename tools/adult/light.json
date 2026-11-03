@@ -1,0 +1,11 @@
+{
+  "blurb": "Graduate course on light and telescopes: radiation, spectroscopy, photometry, optics, detectors, interferometry.",
+  "pics": [
+    { "img": "img/adult/light-1.png", "alt": "Visible spectrum from about 380 to 760 nanometres crossed by dark Fraunhofer absorption lines labelled A to K", "caption": "The visible solar spectrum with the principal Fraunhofer lines labelled, from the telluric oxygen A band at 759 nm and hydrogen C (Hα, 656 nm) to the sodium D doublet near 589 nm and the ionised-calcium H and K lines near 397 and 393 nm.",
+      "title": "Fraunhofer lines.svg", "page": "https://commons.wikimedia.org/wiki/File:Fraunhofer_lines.svg",
+      "license": "Public domain", "artist": "Cepheiden (derivative of work by MaureenV, Saperaud and Phrood)" },
+    { "img": "img/adult/light-2.jpg", "alt": "Black-and-white photograph of the large horn-reflector radio antenna at Holmdel, New Jersey, with two men standing on its platform", "caption": "The Holmdel horn-reflector antenna of Bell Telephone Laboratories, photographed in 1962. Built in 1959 for the Echo satellite experiments, it was used by Arno Penzias and Robert Wilson in 1964–65 to discover the cosmic microwave background.",
+      "title": "Horn Antenna-in Holmdel, New Jersey.jpeg", "page": "https://commons.wikimedia.org/wiki/File:Horn_Antenna-in_Holmdel,_New_Jersey.jpeg",
+      "license": "Public domain", "artist": "NASA" }
+  ]
+}

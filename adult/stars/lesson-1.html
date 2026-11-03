@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lesson 1: Measuring the Stars — Distance and Brightness — Stellar Astrophysics (Advanced)</title>
+<meta name="description" content="Graduate course in stellar astrophysics: distances, spectra, structure, fusion, evolution, remnants, supernovae.">
+<link rel="stylesheet" href="../adult.css">
+</head>
+<body id="top" class="mode-adult">
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="../index.html">Space Academy · Advanced</a>
+    <nav class="site-nav" aria-label="Courses">
+      <a href="../index.html">Home</a>
+      <a href="../planets/index.html">Planetary Science</a>
+      <a href="../moon/index.html">Lunar Science</a>
+      <a href="../stars/index.html" class="active">Stellar Astrophysics</a>
+      <a href="../exoplanets/index.html">Exoplanets</a>
+      <a href="../blackholes/index.html">Black Holes</a>
+      <a href="../light/index.html">Light and Telescopes</a>
+      <a href="../cosmology/index.html">Galaxies and Cosmology</a>
+      <a href="../quiz.html">Assessment</a>
+    </nav>
+    <a class="mode-switch" href="../../index.html#stars">Switch to kid mode</a>
+  </div>
+</header>
+
+<section class="hero topic-hero">
+  <div class="container">
+    <p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">Stellar Astrophysics</a> › Lesson 1</p>
+    <h1>Measuring the Stars — Distance and Brightness</h1>
+    <p class="kicker">Lesson 1 of 10</p>
+  </div>
+</section>
+
+<main class="container">
+  <nav class="part-nav" aria-label="Parts of this course"><a href="index.html" title="Overview">Overview</a><a href="lesson-1.html" class="here" aria-current="page" title="Lesson 1: Measuring the Stars — Distance and Brightness">1</a><a href="lesson-2.html" title="Lesson 2: Starlight — Blackbody Radiation, Spectra and Classification">2</a><a href="lesson-3.html" title="Lesson 3: The Hertzsprung–Russell Diagram and Stellar Masses">3</a><a href="lesson-4.html" title="Lesson 4: Stellar Structure — Equilibrium and Timescales">4</a><a href="lesson-5.html" title="Lesson 5: Energy Transport, Opacity and Stellar Models">5</a><a href="lesson-6.html" title="Lesson 6: Nuclear Fusion and Nucleosynthesis">6</a><a href="lesson-7.html" title="Lesson 7: Star Formation and the Initial Mass Function">7</a><a href="lesson-8.html" title="Lesson 8: Stellar Evolution — From the Main Sequence to the Final Stages">8</a><a href="lesson-9.html" title="Lesson 9: Compact Remnants — White Dwarfs, Neutron Stars and Black Holes">9</a><a href="lesson-10.html" title="Lesson 10: Supernovae, Close Binaries and Gravitational Waves">10</a><a href="case-studies.html" title="Case Studies">Case studies</a><a href="references.html" title="References">References</a></nav>
+  <article class="lesson"><div class="box key"><p class="box-title">Key idea of this section</p><pre class="math">d [pc] = 1 / p [arcsec]          m − M = 5 log₁₀(d / 10 pc)</pre></div>
+<h3>Trigonometric parallax</h3>
+<p>As the Earth orbits the Sun, a nearby star appears to trace a small ellipse against much more distant background objects. The semi-major axis of that ellipse is the annual parallax p. For a baseline of 1 au and small angles, the distance is d = 1 au / tan p ≈ 1 au / p. The parsec is defined so that a star with p = 1 arcsecond lies at 1 pc, which is about 206,265 au. No star other than the Sun is that close: Proxima Centauri, the nearest, has p ≈ 0.768″ and lies 1.30 pc (4.25 light-years) away.</p>
+<p>Parallax is the only purely geometric distance method that works for large numbers of stars, and it anchors almost every other method. The first reliable measurements were made in the late 1830s (Case Study 1). For more than a century afterwards, ground-based precision of roughly 0.01″ limited reliable parallaxes to stars within a few tens of parsecs. The ESA Hipparcos satellite (operating 1989–1993) reached about 1 milliarcsecond (mas) for some 118,000 stars. Its successor Gaia, launched in December 2013, measured positions, parallaxes and proper motions for about 1.5 billion sources in Data Release 3 (2022), with parallax uncertainties of roughly 0.02–0.03 mas for stars of magnitude G ≈ 15 and around 0.5 mas at G ≈ 20. Gaia parallaxes carry a small, magnitude- and colour-dependent zero-point offset of a few hundredths of a milliarcsecond that must be corrected in precision work.</p>
+<p>Inverting a parallax is not as innocent as it looks. Because d = 1/p is a non-linear transformation, a parallax with a fractional error above about 10–20 per cent gives a biased and badly behaved distance; negative measured parallaxes are perfectly legitimate data. Modern analyses therefore treat distance as a parameter to be inferred with a prior (for example, a model of the Galaxy's stellar density), rather than simply inverting p. Selecting stars by parallax precision also introduces the Lutz–Kelker bias, a statistical tendency for measured parallaxes of a sample to be overestimated.</p>
+<h3>Magnitudes and fluxes</h3>
+<p>Astronomers retain the ancient magnitude scale, formalised by Norman Pogson in 1856 so that a difference of 5 magnitudes is exactly a factor of 100 in flux. The apparent magnitude of a source with flux F is</p>
+<pre class="math">m = −2.5 log₁₀(F / F₀)</pre>
+<p>where F₀ is the zero-point flux of the photometric system. Brighter objects have smaller (more negative) magnitudes: Sirius has V = −1.46, the faintest stars in Hubble deep fields are near magnitude 30. A difference of one magnitude is a flux ratio of 100<sup>1/5</sup> ≈ 2.512.</p>
+<p>The absolute magnitude M is the apparent magnitude the star would have at 10 pc. Because flux falls off as the inverse square of distance, m and M are related by the distance modulus</p>
+<pre class="math">μ ≡ m − M = 5 log₁₀ d − 5      (d in parsecs)</pre>
+<p>In practice interstellar dust dims and reddens starlight, so the observed relation is m − M = 5 log₁₀ d − 5 + A, where A is the extinction in the band concerned. In the V band, extinction in the Galactic plane averages roughly 1–2 magnitudes per kiloparsec but varies enormously from one sight line to another; towards the Galactic centre A<sub>V</sub> is about 30 magnitudes.</p>
+<h3>Luminosity and bolometric corrections</h3>
+<p>The luminosity L is the total power radiated at all wavelengths. It corresponds to the bolometric magnitude M<sub>bol</sub> = −2.5 log₁₀(L / L₀), where the IAU fixed the zero point in 2015 so that M<sub>bol</sub> = 0 corresponds to L₀ = 3.0128 × 10²⁸ W; the Sun then has M<sub>bol,☉</sub> = 4.74. A filter-based magnitude is converted to a bolometric one by a bolometric correction, BC = M<sub>bol</sub> − M<sub>V</sub>, which is small for Sun-like stars and large (several magnitudes) for very hot or very cool stars, whose energy emerges mostly in the ultraviolet or infrared.</p>
+<p>The full chain is therefore: measure m in one or more bands, measure p (or infer d by other means), correct for extinction, apply a bolometric correction, and obtain L. Each step contributes uncertainty; for nearby, well-observed stars luminosities are now known to a few per cent, while for distant, dusty or very hot stars errors of a factor of two are not unusual.</p>
+<h3>Beyond parallax: the distance ladder</h3>
+<p>Parallaxes calibrate secondary indicators that reach further: main-sequence fitting of star clusters, the period–luminosity (Leavitt) relation of Cepheid variables discovered by Henrietta Swan Leavitt and published in 1912, the luminosity of the tip of the red-giant branch (M<sub>I</sub> ≈ −4.0), and ultimately Type Ia supernovae (Lesson 10). Each rung inherits the systematic errors of the rung below, which is why improvements in parallax precision propagate all the way to measurements of the Hubble constant.</p>
+<div class="box turn"><p class="box-title">Exercise</p><ul class="steps"><li><span class="mk">(a)</span><div>The modern parallax of 61 Cygni A is about 0.286″. What is its distance in parsecs and in light-years?</div></li><li><span class="mk">(b)</span><div>A star has apparent magnitude m = 10.0 and lies at 1000 pc with negligible extinction. What is its absolute magnitude?</div></li><li><span class="mk">(c)</span><div>Sirius has V = −1.46 and d = 2.64 pc. Find M<sub>V</sub>, and estimate L<sub>V</sub>/L<sub>V,☉</sub> given M<sub>V,☉</sub> = 4.83.</div></li></ul><details><summary>Show solution</summary><div class="answers"><p><strong>Answers</strong>: (a) d = 1/0.286 = 3.50 pc; multiplying by 3.262 ly/pc gives 11.4 light-years. (b) M = m − 5 log₁₀(1000/10) = 10.0 − 5 × 2 = 0.0. (c) M<sub>V</sub> = −1.46 − 5 log₁₀(2.64/10) = −1.46 + 2.89 = +1.43. The ratio of V-band luminosities is 10<sup>0.4(4.83 − 1.43)</sup> = 10<sup>1.36</sup> ≈ 23. (Sirius A's bolometric luminosity is about 25 L☉, close to this because its bolometric correction is modest.)</p></div></details></div></article>
+  <nav class="pager" aria-label="Next and previous"><a class="btn ghost" href="index.html">← Overview</a><a class="btn" href="lesson-2.html">Lesson 2 →</a></nav>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>Space Academy · Advanced Edition</p>
+    <p><a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top</a></p>
+  </div>
+</footer>
+<div id="page-version" aria-label="Page version" style="position:fixed;left:8px;bottom:6px;z-index:2147483647;pointer-events:none;font:700 11px/1 system-ui,sans-serif;letter-spacing:.5px;color:#fff;background:rgba(0,0,0,.45);padding:3px 7px;border-radius:6px;opacity:.8">V.1.5</div>
+<!-- WHATS-NEW:START -->
+<script src="../../whats-new.js" defer></script>
+<!-- WHATS-NEW:END -->
+</body>
+</html>

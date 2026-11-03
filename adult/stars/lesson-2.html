@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lesson 2: Starlight — Blackbody Radiation, Spectra and Classification — Stellar Astrophysics (Advanced)</title>
+<meta name="description" content="Graduate course in stellar astrophysics: distances, spectra, structure, fusion, evolution, remnants, supernovae.">
+<link rel="stylesheet" href="../adult.css">
+</head>
+<body id="top" class="mode-adult">
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="../index.html">Space Academy · Advanced</a>
+    <nav class="site-nav" aria-label="Courses">
+      <a href="../index.html">Home</a>
+      <a href="../planets/index.html">Planetary Science</a>
+      <a href="../moon/index.html">Lunar Science</a>
+      <a href="../stars/index.html" class="active">Stellar Astrophysics</a>
+      <a href="../exoplanets/index.html">Exoplanets</a>
+      <a href="../blackholes/index.html">Black Holes</a>
+      <a href="../light/index.html">Light and Telescopes</a>
+      <a href="../cosmology/index.html">Galaxies and Cosmology</a>
+      <a href="../quiz.html">Assessment</a>
+    </nav>
+    <a class="mode-switch" href="../../index.html#stars">Switch to kid mode</a>
+  </div>
+</header>
+
+<section class="hero topic-hero">
+  <div class="container">
+    <p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">Stellar Astrophysics</a> › Lesson 2</p>
+    <h1>Starlight — Blackbody Radiation, Spectra and Classification</h1>
+    <p class="kicker">Lesson 2 of 10</p>
+  </div>
+</section>
+
+<main class="container">
+  <nav class="part-nav" aria-label="Parts of this course"><a href="index.html" title="Overview">Overview</a><a href="lesson-1.html" title="Lesson 1: Measuring the Stars — Distance and Brightness">1</a><a href="lesson-2.html" class="here" aria-current="page" title="Lesson 2: Starlight — Blackbody Radiation, Spectra and Classification">2</a><a href="lesson-3.html" title="Lesson 3: The Hertzsprung–Russell Diagram and Stellar Masses">3</a><a href="lesson-4.html" title="Lesson 4: Stellar Structure — Equilibrium and Timescales">4</a><a href="lesson-5.html" title="Lesson 5: Energy Transport, Opacity and Stellar Models">5</a><a href="lesson-6.html" title="Lesson 6: Nuclear Fusion and Nucleosynthesis">6</a><a href="lesson-7.html" title="Lesson 7: Star Formation and the Initial Mass Function">7</a><a href="lesson-8.html" title="Lesson 8: Stellar Evolution — From the Main Sequence to the Final Stages">8</a><a href="lesson-9.html" title="Lesson 9: Compact Remnants — White Dwarfs, Neutron Stars and Black Holes">9</a><a href="lesson-10.html" title="Lesson 10: Supernovae, Close Binaries and Gravitational Waves">10</a><a href="case-studies.html" title="Case Studies">Case studies</a><a href="references.html" title="References">References</a></nav>
+  <article class="lesson"><div class="box key"><p class="box-title">Key idea of this section</p><pre class="math">L = 4πR²σT<sub>eff</sub>⁴          λ<sub>max</sub> T = 2.898 × 10⁻³ m K</pre></div>
+<h3>The blackbody approximation</h3>
+<p>A star is not a perfect blackbody, but its continuum emerges from layers that are close to local thermodynamic equilibrium, so the Planck function is a useful first approximation:</p>
+<pre class="math">B<sub>λ</sub>(T) = (2hc² / λ⁵) · 1 / [exp(hc / λk<sub>B</sub>T) − 1]</pre>
+<p>Two consequences follow. Wien's displacement law states that the peak of B<sub>λ</sub> lies at λ<sub>max</sub> = b/T with b = 2.898 × 10⁻³ m K. The Stefan–Boltzmann law states that the flux emitted from the surface is σT⁴. For a star these define the effective temperature: the temperature of a blackbody of the same radius that would radiate the same luminosity,</p>
+<pre class="math">L = 4πR²σT<sub>eff</sub>⁴</pre>
+<p>This equation links the three most important observable quantities. If L is known from distance and photometry, and T<sub>eff</sub> from colour or spectrum, R follows. Direct checks come from interferometry (which measures angular diameters of nearby giants and some dwarfs), eclipsing binaries and lunar occultations; agreement at the few-per-cent level is now routine for well-studied stars.</p>
+<h3>Colour indices</h3>
+<p>The ratio of fluxes in two bands measures temperature without needing the distance. The colour index B − V is about −0.3 for the hottest O stars, 0.0 for A0 stars such as Vega (by definition of the system), +0.65 for the Sun and about +1.5 to +2 for cool M dwarfs. Gaia uses its own broad bands, giving the BP − RP colour used in the Gaia Hertzsprung–Russell diagram shown on this page. Interstellar reddening, quantified by the colour excess E(B − V) = (B − V)<sub>observed</sub> − (B − V)<sub>intrinsic</sub>, must be removed; for diffuse Milky Way dust A<sub>V</sub> ≈ 3.1 E(B − V), although the ratio varies between about 2 and 6 along different sight lines.</p>
+<h3>Spectral lines and the Saha equation</h3>
+<p>Stellar spectra show absorption lines formed where cooler outer layers absorb light from deeper, hotter layers. At Harvard, a classification originally ordered by hydrogen-line strength was rearranged into a temperature sequence, chiefly by Annie Jump Cannon, giving the familiar classes O, B, A, F, G, K and M, each subdivided 0–9. Cannon classified about 225,000 stars for the Henry Draper Catalogue published between 1918 and 1924. Cooler classes L, T and Y were added from the late 1990s onwards for brown dwarfs and the coolest stars.</p>
+<p>Why should line strengths depend on temperature rather than composition? The answer came from Meghnad Saha's 1920 ionisation equation, which gives the ratio of successive ionisation stages in thermal equilibrium:</p>
+<pre class="math">n<sub>i+1</sub> n<sub>e</sub> / n<sub>i</sub> = (2 g<sub>i+1</sub> / g<sub>i</sub>) (2πm<sub>e</sub>k<sub>B</sub>T / h²)<sup>3/2</sup> exp(−χ<sub>i</sub> / k<sub>B</sub>T)</pre>
+<p>combined with the Boltzmann distribution of electrons among energy levels. Balmer lines require hydrogen atoms in the n = 2 level. In cool stars few atoms are excited to n = 2; in very hot stars most hydrogen is ionised. The Balmer lines therefore peak near 9,500–10,000 K, at spectral type A0–A2. Using this physics, Cecilia Payne showed in her 1925 doctoral thesis that stellar atmospheres are overwhelmingly hydrogen and helium, a conclusion so contrary to expectation that Henry Norris Russell initially persuaded her to describe it as probably spurious; he reached the same conclusion himself by 1929.</p>
+<pre class="math">Class   T<sub>eff</sub> (K)        Main spectral features                Example
+O       ≳ 30,000          He II, highly ionised metals          ζ Puppis
+B       10,000–30,000     He I, H strengthening                 Rigel
+A       7,500–10,000      Strongest H Balmer lines              Vega, Sirius
+F       6,000–7,500       H weaker, Ca II H and K strengthen    Procyon
+G       5,200–6,000       Ca II strong, many metal lines        Sun
+K       3,700–5,200       Neutral metals, molecular bands       Arcturus
+M       2,400–3,700       TiO bands dominate                    Betelgeuse, Proxima</pre>
+<p>The boundary temperatures are approximate and differ slightly between calibrations and between dwarfs and giants.</p>
+<h3>Luminosity classes</h3>
+<p>At a given temperature, a giant star has a much lower surface gravity and lower atmospheric density than a dwarf. Lower density reduces collisional (pressure) broadening of lines and shifts the ionisation balance. W. W. Morgan, P. C. Keenan and E. Kellman exploited these effects in 1943 to define the MK luminosity classes: I (supergiants, with subclasses Ia and Ib), II (bright giants), III (giants), IV (subgiants) and V (dwarfs, i.e. main-sequence stars). The Sun is G2 V; Betelgeuse is M1–M2 Ia–ab; Arcturus is K1.5 III.</p>
+<h3>Spectroscopy as a measuring tool</h3>
+<p>A modern high-resolution spectrum yields, besides T<sub>eff</sub> and surface gravity, the abundances of dozens of elements, the radial velocity (via the Doppler shift, now measurable to below 1 m s⁻¹ with the best spectrographs), the projected rotation velocity v sin i, magnetic field strengths through Zeeman splitting, and pulsation modes. Large spectroscopic surveys (SDSS/APOGEE, GALAH, LAMOST, Gaia's own spectrometers) have measured these quantities for millions of stars.</p>
+<div class="box turn"><p class="box-title">Exercise</p><ul class="steps"><li><span class="mk">(a)</span><div>Where does the Sun's blackbody spectrum peak (T<sub>eff</sub> = 5772 K)? Where would that of a 3,600 K red supergiant and a 30,000 K O star peak?</div></li><li><span class="mk">(b)</span><div>Compute the surface flux of the Sun, σT<sub>eff</sub>⁴, and confirm that 4πR☉² times this gives L☉.</div></li><li><span class="mk">(c)</span><div>Betelgeuse has T<sub>eff</sub> ≈ 3,600 K and L ≈ 1 × 10⁵ L☉ (both uncertain by tens of per cent). Estimate its radius in solar radii.</div></li></ul><details><summary>Show solution</summary><div class="answers"><p><strong>Answers</strong>: (a) λ<sub>max</sub> = 2.898 × 10⁻³ / 5772 = 5.02 × 10⁻⁷ m = 502 nm (blue-green). For 3,600 K, 805 nm (near infrared); for 30,000 K, 96.6 nm (far ultraviolet). (b) σT⁴ = 5.670 × 10⁻⁸ × 5772⁴ = 6.29 × 10⁷ W m⁻². Multiplying by 4π(6.957 × 10⁸ m)² = 6.08 × 10¹⁸ m² gives 3.83 × 10²⁶ W, which is L☉. (c) R/R☉ = (L/L☉)<sup>1/2</sup> (T☉/T)² = 316 × (5772/3600)² = 316 × 2.57 ≈ 810 R☉. Published values range from roughly 650 to 1,000 R☉ depending on the adopted distance and the wavelength of the interferometric measurement; at ~800 R☉ the star would reach beyond the orbit of Mars if placed at the Sun's position.</p></div></details></div></article>
+  <nav class="pager" aria-label="Next and previous"><a class="btn ghost" href="lesson-1.html">← Lesson 1</a><a class="btn" href="lesson-3.html">Lesson 3 →</a></nav>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>Space Academy · Advanced Edition</p>
+    <p><a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top</a></p>
+  </div>
+</footer>
+<div id="page-version" aria-label="Page version" style="position:fixed;left:8px;bottom:6px;z-index:2147483647;pointer-events:none;font:700 11px/1 system-ui,sans-serif;letter-spacing:.5px;color:#fff;background:rgba(0,0,0,.45);padding:3px 7px;border-radius:6px;opacity:.8">V.1.5</div>
+<!-- WHATS-NEW:START -->
+<script src="../../whats-new.js" defer></script>
+<!-- WHATS-NEW:END -->
+</body>
+</html>

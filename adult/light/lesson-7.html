@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lesson 7: Telescopes and Optics — Light and Telescopes (Advanced)</title>
+<meta name="description" content="Graduate course on light and telescopes: radiation, spectroscopy, photometry, optics, detectors, interferometry.">
+<link rel="stylesheet" href="../adult.css">
+</head>
+<body id="top" class="mode-adult">
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="../index.html">Space Academy · Advanced</a>
+    <nav class="site-nav" aria-label="Courses">
+      <a href="../index.html">Home</a>
+      <a href="../planets/index.html">Planetary Science</a>
+      <a href="../moon/index.html">Lunar Science</a>
+      <a href="../stars/index.html">Stellar Astrophysics</a>
+      <a href="../exoplanets/index.html">Exoplanets</a>
+      <a href="../blackholes/index.html">Black Holes</a>
+      <a href="../light/index.html" class="active">Light and Telescopes</a>
+      <a href="../cosmology/index.html">Galaxies and Cosmology</a>
+      <a href="../quiz.html">Assessment</a>
+    </nav>
+    <a class="mode-switch" href="../../index.html#home">Switch to kid mode</a>
+  </div>
+</header>
+
+<section class="hero topic-hero">
+  <div class="container">
+    <p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">Light and Telescopes</a> › Lesson 7</p>
+    <h1>Telescopes and Optics</h1>
+    <p class="kicker">Lesson 7 of 10</p>
+  </div>
+</section>
+
+<main class="container">
+  <nav class="part-nav" aria-label="Parts of this course"><a href="index.html" title="Overview">Overview</a><a href="lesson-1.html" title="Lesson 1: The Nature of Light — Waves, Photons and the Speed of Light">1</a><a href="lesson-2.html" title="Lesson 2: The Electromagnetic Spectrum and the Atmospheric Windows">2</a><a href="lesson-3.html" title="Lesson 3: Blackbody Radiation — Planck, Wien and Stefan–Boltzmann">3</a><a href="lesson-4.html" title="Lesson 4: Spectroscopy I — Kirchhoff's Laws and Atomic Spectra">4</a><a href="lesson-5.html" title="Lesson 5: Spectroscopy II — Doppler Shifts, Line Broadening and the Zeeman Effect">5</a><a href="lesson-6.html" title="Lesson 6: Magnitudes and Photometry">6</a><a href="lesson-7.html" class="here" aria-current="page" title="Lesson 7: Telescopes and Optics">7</a><a href="lesson-8.html" title="Lesson 8: Seeing, Adaptive Optics and Space Telescopes">8</a><a href="lesson-9.html" title="Lesson 9: Detectors and the Signal-to-Noise Ratio">9</a><a href="lesson-10.html" title="Lesson 10: Interferometry, Radio Astronomy and Multi-Messenger Astronomy">10</a><a href="case-studies.html" title="Case Studies">Case studies</a><a href="references.html" title="References">References</a></nav>
+  <article class="lesson"><div class="box key"><p class="box-title">Key idea of this section</p><pre class="math">Light grasp ∝ D²          θ<sub>min</sub> ≈ 1.22 λ/D          N = f/D          plate scale = 206265″ / f</pre></div>
+<h3>The two jobs of a telescope</h3>
+<p>A telescope does two things: it collects light over an aperture of diameter D, and it forms an image in which angles on the sky are mapped onto positions in the focal plane. Light-gathering power is proportional to the collecting area, πD²/4 less any central obstruction. A 10-m telescope collects about two million times more light than a dark-adapted human pupil of 7 mm, which corresponds to an increase in limiting magnitude of 5 log₁₀(10/0.007) ≈ 15.8 magnitudes, all else being equal. This is why the history of astronomy is, to a large extent, a history of ever-larger apertures:</p>
+<pre class="math">Year    Telescope                               Aperture
+1609    Galileo's refractors                    about 1.5–3.7 cm
+1668    Newton's first reflector                about 3.3 cm
+1789    Herschel's &quot;40-foot&quot;                    1.26 m
+1845    Rosse's &quot;Leviathan&quot;, Birr Castle        1.83 m
+1897    Yerkes refractor (largest refractor)    1.02 m
+1917    Hooker telescope, Mount Wilson          2.54 m
+1948    Hale telescope, Palomar                 5.1 m
+1993    Keck I, Mauna Kea (segmented)           10 m
+2021    JWST (segmented, in space)              6.5 m
+2020s   ELT, Armazones (under construction)     39 m</pre>
+<h3>Diffraction: the fundamental limit</h3>
+<p>Even a perfect telescope cannot focus a point source to a point. Diffraction at a circular aperture produces the Airy pattern, whose intensity is I(θ) = I₀[2J₁(x)/x]² with x = πDθ/λ and J₁ the Bessel function of the first kind. The central Airy disc contains 84 per cent of the light, and its first dark ring lies at</p>
+<pre class="math">θ = 1.22 λ/D      (radians)</pre>
+<p>Rayleigh's criterion takes this as the smallest separation at which two equal point sources can be distinguished. The full width at half maximum of the Airy core is about 1.03 λ/D. Some useful values: the 2.4-m Hubble Space Telescope at 500 nm has θ = 0.052″; JWST (6.5 m) at 2 µm has θ = 0.077″; a 10-m Keck telescope at 2.2 µm has θ = 0.055″; and the 39-m ELT at 2.2 µm will reach about 0.014″. Central obstructions and support spiders move light into the rings and produce diffraction spikes.</p>
+<h3>Focal length, focal ratio and plate scale</h3>
+<p>The focal length f of a telescope sets the image scale: an angle θ on the sky maps to a distance s = fθ in the focal plane, so the plate scale is 206265/f arcseconds per unit length. Hubble, with an effective focal length of 57.6 m (f/24), has a scale of 3.58″ per millimetre, so a 15-µm pixel subtends 0.054″, roughly matching the diffraction limit at 500 nm. Nyquist sampling requires about two pixels per resolution element.</p>
+<p>The focal ratio N = f/D (written f/N) determines the brightness of the image of an extended source: the image irradiance scales as 1/N², which is why &quot;fast&quot; systems (small N, such as f/1.2 for a survey camera) suit wide-field imaging of faint, diffuse objects, while slow systems give larger images suited to spectroscopy and high-resolution work. For point sources in the diffraction or seeing limit, what matters is the aperture and the size of the image relative to the pixels, not N alone. For visual use, the magnification with an eyepiece of focal length f<sub>e</sub> is M = f/f<sub>e</sub>.</p>
+<h3>Refractors and reflectors</h3>
+<p>The first telescopes were refractors, using lenses. A single lens suffers from chromatic aberration because the refractive index of glass depends on wavelength, so blue light focuses closer to the lens than red. Newton concluded wrongly that the problem could not be solved with lenses and built a reflecting telescope in 1668 (Case Study 1). Achromatic doublets combining crown and flint glass were made by Chester Moor Hall in the 1730s and commercialised by John Dollond from 1758; apochromats with three elements or special glasses bring three wavelengths to a common focus.</p>
+<p>Refractors reached their limit with the 1.02-m Yerkes lens of 1897: a lens can be supported only at its edge and sags, thick glass absorbs, and both surfaces and the glass interior must be flawless. Mirrors avoid all these problems: they are achromatic, they can be supported across the whole back surface, and only one surface needs to be optically accurate. Every major research telescope built since the early twentieth century has been a reflector, with mirrors made from low-expansion glass-ceramics (Zerodur, ULE) or, in space, from beryllium or silicon carbide, coated with aluminium, silver or, for the infrared, gold.</p>
+<h3>Reflector designs</h3>
+<p>A spherical mirror is easy to make but suffers from spherical aberration: rays striking the edge focus closer than those near the centre. A paraboloid brings all rays parallel to its axis to a perfect focus, and is the basis of the prime-focus and Newtonian designs. Two-mirror systems fold the light path. In the Gregorian (proposed by James Gregory in 1663) a concave ellipsoidal secondary sits beyond the prime focus; in the Cassegrain (described in 1672) a convex hyperboloidal secondary intercepts the light before the focus and sends it back through a hole in the primary. The Ritchey–Chrétien design, devised by George Willis Ritchey and Henri Chrétien in the early twentieth century, uses two hyperboloids to cancel both spherical aberration and coma, giving a wide, sharp field; Hubble, Keck, the VLT unit telescopes and most large modern telescopes use it or variants of it. Bernhard Schmidt's camera (1930) uses a spherical mirror with a thin aspheric corrector plate at its centre of curvature to give sharp images over many degrees, and Schmidt telescopes produced the great photographic sky surveys. Three-mirror anastigmats extend the corrected field further and are used in JWST, Euclid and the Rubin Observatory.</p>
+<p>Large modern primaries are thin, actively controlled mirrors. The VLT's 8.2-m primaries are only 17.5 cm thick and rest on 150 actuators (&quot;active optics&quot;, pioneered by ESO's New Technology Telescope in 1989). Alternatively, mirrors are made of segments: the Keck primaries consist of 36 hexagonal segments of 1.8 m, phased to a fraction of a wavelength by edge sensors and actuators; the ELT will have 798 segments of about 1.4 m. The Giant Magellan Telescope combines seven 8.4-m mirrors.</p>
+<h3>Aberrations</h3>
+<p>Optical imperfections are classified by their dependence on aperture and field angle. The five monochromatic (Seidel) aberrations of third-order theory are:</p>
+<pre class="math">Aberration         Appearance                                  Field dependence
+Spherical          blur, the same everywhere in the field      none (present on axis)
+Coma               comet-like flares pointing radially         ∝ field angle
+Astigmatism        different foci for two perpendicular fans   ∝ (field angle)²
+Field curvature    sharp focus only on a curved surface        ∝ (field angle)²
+Distortion         sharp images at displaced positions         ∝ (field angle)³</pre>
+<p>Lenses add longitudinal and lateral chromatic aberration. A paraboloid has no spherical aberration on axis but strong coma off axis, which limits a fast Newtonian to a small useful field. Today the quality of an optical system is usually expressed as a wavefront error (in nanometres rms) or as a Strehl ratio, the peak intensity of the actual image relative to a perfect diffraction-limited one. The Maréchal approximation, S ≈ exp[−(2πσ/λ)²] for rms wavefront error σ, shows why a system &quot;diffraction-limited&quot; in the infrared may be badly aberrated in the visible: a wavefront error of 100 nm rms gives S ≈ 0.92 at 2.2 µm but only about 0.21 at 500 nm.</p>
+<div class="box turn"><p class="box-title">Exercise</p><ul class="steps"><li><span class="mk">(a)</span><div>Compute the Rayleigh diffraction limit of the dark-adapted human eye (D = 7 mm) at 550 nm, and of Hubble (D = 2.4 m) at 500 nm.</div></li><li><span class="mk">(b)</span><div>By how many magnitudes does a 10-m telescope extend the limiting magnitude relative to a 7-mm pupil, if limiting flux scales inversely with collecting area?</div></li><li><span class="mk">(c)</span><div>Hubble's effective focal length is 57.6 m. What is its plate scale, and what angle does a 15-µm pixel subtend?</div></li><li><span class="mk">(d)</span><div>The 305-m Arecibo dish observed the 21-cm line. Estimate its diffraction-limited beam size.</div></li></ul><details><summary>Show solution</summary><div class="answers"><p><strong>Answers</strong>: (a) Eye: θ = 1.22 × 5.5 × 10⁻⁷ / 0.007 = 9.6 × 10⁻⁵ rad = 19.8″, although the real eye resolves only about 1′ because of the spacing of retinal cones and optical imperfections. Hubble: θ = 1.22 × 5 × 10⁻⁷ / 2.4 = 2.54 × 10⁻⁷ rad = 0.052″. (b) The area ratio is (10/0.007)² = 2.0 × 10⁶, so Δm = 2.5 log₁₀(2.0 × 10⁶) = 15.8 magnitudes. (c) 206265/57,600 mm = 3.58″ per mm; a 15-µm pixel subtends 3.58 × 0.015 = 0.054″. (d) θ = 1.22 × 0.211 / 305 = 8.4 × 10⁻⁴ rad = 2.9 arcminutes; the actual beam at 1.4 GHz was about 3.5′ because the illuminated area was smaller than the full dish (Case Study 4).</p></div></details></div></article>
+  <nav class="pager" aria-label="Next and previous"><a class="btn ghost" href="lesson-6.html">← Lesson 6</a><a class="btn" href="lesson-8.html">Lesson 8 →</a></nav>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>Space Academy · Advanced Edition</p>
+    <p><a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top</a></p>
+  </div>
+</footer>
+<div id="page-version" aria-label="Page version" style="position:fixed;left:8px;bottom:6px;z-index:2147483647;pointer-events:none;font:700 11px/1 system-ui,sans-serif;letter-spacing:.5px;color:#fff;background:rgba(0,0,0,.45);padding:3px 7px;border-radius:6px;opacity:.8">V.1.5</div>
+<!-- WHATS-NEW:START -->
+<script src="../../whats-new.js" defer></script>
+<!-- WHATS-NEW:END -->
+</body>
+</html>

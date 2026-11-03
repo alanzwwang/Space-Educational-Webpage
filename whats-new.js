@@ -18,14 +18,25 @@
   "name": "Space Academy",
   "emoji": "🪐",
   "accent": "#5fd4ff",
-  "version": "V.1.3",
-  "previous": "V.1.2",
+  "version": "V.1.5",
+  "previous": "V.1.3",
   "date": "2 November 2026",
   "lead": "Cadet, a new update has arrived from Mission Control!",
   "changes": [
-    "NEW!!! This What's New pop-up: every update now tells you what changed"
+    "NEW!!! Adult Mode: press \"Switch to adult mode\" at the top right",
+    "7 graduate-level courses: Planetary Science, Lunar Science, Stellar Astrophysics, Exoplanets, Black Holes, Light and Telescopes, Galaxies and Cosmology",
+    "About 70 technical lessons with worked exercises, plus 56 case studies (51 Pegasi b, Kepler-22b, Sagittarius A*, 3C 273 and more)",
+    "An adult Assessment with brand-new questions every time",
+    "The kid Astronaut Exam is now random: different questions and shuffled answers every time, so no memorising!",
+    "Kid Mode is still the default, and you can switch back any time"
   ],
   "earlier": [
+    {
+      "version": "V.1.3",
+      "items": [
+        "NEW!!! This What's New pop-up: every update now tells you what changed"
+      ]
+    },
     {
       "version": "V.1.2",
       "items": [
@@ -35,10 +46,9 @@
     }
   ],
   "fun": [
-    "Tap each of the eight planets for NASA facts, and switch between cool sizes and true sizes",
-    "Slide through a lunar month and watch the Moon change shape",
-    "The Moon is drawn to exact scale: 27.3% of Earth's width",
-    "Pass the 10-question Astronaut Exam to earn badges"
+    "The adult edition covers black holes, gravitational waves, the Event Horizon Telescope, quasars and the Big Bang",
+    "Kid exam questions come from a bank of 30 plus number questions made up on the spot",
+    "Tap each of the eight planets for NASA facts, and switch between cool sizes and true sizes"
   ],
   "funTitle": "What's inside",
   "tip": "Try the true sizes switch. Jupiter is HUGE!",
@@ -74,8 +84,8 @@
     "padding:22px 22px 16px;animation:pop .35s cubic-bezier(.2,1.4,.4,1)}" +
     ".body{overflow:auto;min-height:0;flex:1 1 auto;margin-right:-8px;padding-right:8px;scrollbar-color:ACCENT88 transparent}" +
     ".foot-bar{flex:0 0 auto;padding-top:4px}" +
-    ".x{position:absolute;top:10px;right:10px;width:36px;height:36px;border-radius:50%;border:0;cursor:pointer;" +
-    "background:rgba(255,255,255,.08);color:#fff;font:700 18px/36px system-ui,sans-serif}" +
+    ".x{position:absolute;top:10px;right:10px;z-index:2;width:36px;height:36px;border-radius:50%;border:0;cursor:pointer;" +
+    "background:#262e4a;color:#fff;font:700 18px/36px system-ui,sans-serif}" +
     ".x:hover,.x:focus-visible{background:rgba(255,255,255,.18);outline:2px solid ACCENT}" +
     ".new{display:inline-block;font:900 13px/1 system-ui,sans-serif;letter-spacing:2px;color:#111;" +
     "background:linear-gradient(90deg,#ffe066,ACCENT,#ffe066);background-size:200% 100%;" +
@@ -142,6 +152,16 @@
         // closed with a key: swallow that key's keyup too, then step aside for good
         if (e.type === "keyup") unguard();
       } else if (e.type === "keydown" && (e.key === "Escape" || e.key === "Esc")) { e.preventDefault(); close(true); }
+      else if (e.type === "keydown" && e.key === "Tab") {
+        // keep focus inside the pop-up: Tab / Shift+Tab cycle between ✕ and the big button
+        e.preventDefault();
+        var x = root.querySelector(".x"), go = root.querySelector(".go"), cur = root.activeElement;
+        try { (cur === go ? (e.shiftKey ? x : x) : (e.shiftKey ? go : go)).focus({ preventScroll: true }); } catch (er) { /* fine */ }
+      } else if (e.type === "keydown" && document.activeElement !== host && !(e.ctrlKey || e.metaKey || e.altKey)) {
+        // focus somehow left the pop-up: don't let the key type into the page behind it
+        e.preventDefault();
+        try { root.querySelector(".go").focus({ preventScroll: true }); } catch (er) { /* fine */ }
+      }
       e.stopImmediatePropagation();
       e.stopPropagation();
     }

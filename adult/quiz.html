@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Assessment — Space Academy (Advanced)</title>
+<meta name="description" content="A randomly generated graduate-level astronomy assessment.">
+<link rel="stylesheet" href="adult.css">
+</head>
+<body id="top" class="mode-adult">
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="index.html">Space Academy · Advanced</a>
+    <nav class="site-nav" aria-label="Courses">
+      <a href="index.html">Home</a>
+      <a href="planets/index.html">Planetary Science</a>
+      <a href="moon/index.html">Lunar Science</a>
+      <a href="stars/index.html">Stellar Astrophysics</a>
+      <a href="exoplanets/index.html">Exoplanets</a>
+      <a href="blackholes/index.html">Black Holes</a>
+      <a href="light/index.html">Light and Telescopes</a>
+      <a href="cosmology/index.html">Galaxies and Cosmology</a>
+      <a href="quiz.html" class="active">Assessment</a>
+    </nav>
+    <a class="mode-switch" href="../index.html#quiz">Switch to kid mode</a>
+  </div>
+</header>
+
+<section class="hero topic-hero">
+  <div class="container">
+    <p class="crumbs"><a href="index.html">Home</a> › Assessment</p>
+    <h1>Assessment</h1>
+    <p class="kicker">10 randomly generated questions</p>
+  </div>
+</section>
+
+<main class="container">
+  <div class="quiz-intro"><p>This assessment contains <strong>10 questions</strong> drawn from orbital mechanics, radiation, stellar astrophysics and cosmology, generated at random on every attempt.</p>
+    <p>Answer every question, then press <strong>Submit</strong>. Your score, the correct answers and worked solutions are shown only after submission.</p></div>
+  <div id="quiz" data-topic="space" data-mode="adult"><noscript><p>The assessment needs JavaScript turned on.</p></noscript></div>
+  <script src="quiz.js" defer></script>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>Space Academy · Advanced Edition</p>
+    <p><a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top</a></p>
+  </div>
+</footer>
+<div id="page-version" aria-label="Page version" style="position:fixed;left:8px;bottom:6px;z-index:2147483647;pointer-events:none;font:700 11px/1 system-ui,sans-serif;letter-spacing:.5px;color:#fff;background:rgba(0,0,0,.45);padding:3px 7px;border-radius:6px;opacity:.8">V.1.5</div>
+<!-- WHATS-NEW:START -->
+<script src="../whats-new.js" defer></script>
+<!-- WHATS-NEW:END -->
+</body>
+</html>

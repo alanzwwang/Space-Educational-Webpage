@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lesson 10: Interferometry, Radio Astronomy and Multi-Messenger Astronomy — Light and Telescopes (Advanced)</title>
+<meta name="description" content="Graduate course on light and telescopes: radiation, spectroscopy, photometry, optics, detectors, interferometry.">
+<link rel="stylesheet" href="../adult.css">
+</head>
+<body id="top" class="mode-adult">
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="../index.html">Space Academy · Advanced</a>
+    <nav class="site-nav" aria-label="Courses">
+      <a href="../index.html">Home</a>
+      <a href="../planets/index.html">Planetary Science</a>
+      <a href="../moon/index.html">Lunar Science</a>
+      <a href="../stars/index.html">Stellar Astrophysics</a>
+      <a href="../exoplanets/index.html">Exoplanets</a>
+      <a href="../blackholes/index.html">Black Holes</a>
+      <a href="../light/index.html" class="active">Light and Telescopes</a>
+      <a href="../cosmology/index.html">Galaxies and Cosmology</a>
+      <a href="../quiz.html">Assessment</a>
+    </nav>
+    <a class="mode-switch" href="../../index.html#home">Switch to kid mode</a>
+  </div>
+</header>
+
+<section class="hero topic-hero">
+  <div class="container">
+    <p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">Light and Telescopes</a> › Lesson 10</p>
+    <h1>Interferometry, Radio Astronomy and Multi-Messenger Astronomy</h1>
+    <p class="kicker">Lesson 10 of 10</p>
+  </div>
+</section>
+
+<main class="container">
+  <nav class="part-nav" aria-label="Parts of this course"><a href="index.html" title="Overview">Overview</a><a href="lesson-1.html" title="Lesson 1: The Nature of Light — Waves, Photons and the Speed of Light">1</a><a href="lesson-2.html" title="Lesson 2: The Electromagnetic Spectrum and the Atmospheric Windows">2</a><a href="lesson-3.html" title="Lesson 3: Blackbody Radiation — Planck, Wien and Stefan–Boltzmann">3</a><a href="lesson-4.html" title="Lesson 4: Spectroscopy I — Kirchhoff's Laws and Atomic Spectra">4</a><a href="lesson-5.html" title="Lesson 5: Spectroscopy II — Doppler Shifts, Line Broadening and the Zeeman Effect">5</a><a href="lesson-6.html" title="Lesson 6: Magnitudes and Photometry">6</a><a href="lesson-7.html" title="Lesson 7: Telescopes and Optics">7</a><a href="lesson-8.html" title="Lesson 8: Seeing, Adaptive Optics and Space Telescopes">8</a><a href="lesson-9.html" title="Lesson 9: Detectors and the Signal-to-Noise Ratio">9</a><a href="lesson-10.html" class="here" aria-current="page" title="Lesson 10: Interferometry, Radio Astronomy and Multi-Messenger Astronomy">10</a><a href="case-studies.html" title="Case Studies">Case studies</a><a href="references.html" title="References">References</a></nav>
+  <article class="lesson"><div class="box key"><p class="box-title">Key idea of this section</p><pre class="math">θ ≈ λ/B          V(u, v) = ∬ I(l, m) e<sup>−2πi(ul + vm)</sup> dl dm          ΔT = T<sub>sys</sub> / √(Δν τ)</pre></div>
+<h3>The principle of interferometry</h3>
+<p>The diffraction limit θ ≈ λ/D ties resolution to aperture. Interferometry escapes the tie by combining light from separate telescopes. Two telescopes separated by a baseline B, observing a point source, produce interference fringes whose spacing on the sky is λ/B; an extended source produces fringes of reduced contrast, because fringes from different parts of the source are slightly displaced and partly wash out. The fringe contrast, or visibility, measured on a baseline therefore samples the structure of the source on angular scales of about λ/B.</p>
+<p>The van Cittert–Zernike theorem makes this precise: the complex visibility V(u, v) measured on a baseline whose projection onto the sky, in units of wavelength, is (u, v) equals the two-dimensional Fourier transform of the sky brightness distribution I(l, m). Each baseline measures one Fourier component. As the Earth rotates, the projected baselines sweep out tracks in the (u, v) plane (&quot;Earth-rotation synthesis&quot;), and with many telescopes the Fourier plane can be filled well enough to reconstruct an image whose resolution corresponds to the longest baseline. Gaps in (u, v) coverage make the reconstruction non-unique, and algorithms such as CLEAN (Högbom, 1974) produce plausible images.</p>
+<h3>Optical interferometry</h3>
+<p>Fizeau suggested in 1868 that masking a telescope aperture with two holes would allow the diameters of stars to be measured. Michelson applied the idea to Jupiter's moons in 1891 and, with Francis Pease, built a 6-m (20-foot) beam carrying movable mirrors on the 100-inch Hooker telescope. In December 1920 they found that the fringes from Betelgeuse vanished at a mirror separation of about 3 m, giving an angular diameter of 0.047″, the first direct measurement of the size of a star other than the Sun (published in 1921). For a uniform disc of diameter θ, the visibility first falls to zero at B = 1.22λ/θ.</p>
+<p>Optical interferometry is technically demanding because path lengths must be equalised to a fraction of a wavelength (with delay lines that move continuously as the Earth rotates), and atmospheric turbulence scrambles the phase on millisecond timescales. Robert Hanbury Brown and Richard Twiss sidestepped the phase problem with intensity interferometry, measuring 32 hot stars at Narrabri, Australia, in the 1960s and 1970s. Modern facilities include the Very Large Telescope Interferometer (Case Study 7) and the CHARA array on Mount Wilson (six 1-m telescopes, baselines up to 331 m). Combining three or more telescopes allows the closure phase, the sum of the phases around a triangle of baselines, to be measured; it is immune to telescope-specific atmospheric phase errors, and it underlies imaging at both optical and radio wavelengths.</p>
+<h3>Radio astronomy</h3>
+<p>Radio astronomy began in 1932–1933, when Karl Jansky of Bell Telephone Laboratories, investigating sources of static at 20.5 MHz (14.6 m), found emission whose direction followed sidereal time and came from the Milky Way, strongest towards Sagittarius. Grote Reber built a 9.6-m dish in his garden in 1937 and made the first radio maps of the sky. After the Second World War, radar technology fuelled rapid growth: the 21-cm line, quasars, the CMB and pulsars all came from radio astronomy.</p>
+<p>A radio telescope measures power. The power per unit bandwidth delivered by an antenna is conveniently expressed as an antenna temperature T<sub>A</sub>, the temperature of a resistor that would deliver the same noise power, P = k<sub>B</sub>T<sub>A</sub>Δν. The total system temperature T<sub>sys</sub> includes receiver noise, spillover from the ground, atmospheric emission and the CMB. The sensitivity of a total-power measurement is given by the radiometer equation,</p>
+<pre class="math">ΔT = T<sub>sys</sub> / √(Δν τ)</pre>
+<p>where Δν is the bandwidth and τ the integration time. Flux densities are measured in janskys (1 Jy = 10⁻²⁶ W m⁻² Hz⁻¹); the strongest radio sources in the sky have flux densities of thousands of janskys, while deep surveys reach the microjansky level.</p>
+<h3>Aperture synthesis and VLBI</h3>
+<p>Martin Ryle and colleagues at Cambridge developed aperture synthesis in the 1950s and 1960s, culminating in the One-Mile Telescope (1964) and the 5-km Ryle Telescope; Ryle shared the 1974 Nobel Prize in Physics with Antony Hewish. The Karl G. Jansky Very Large Array in New Mexico (dedicated 1980) consists of 27 antennas of 25 m arranged in a Y shape with arms up to 21 km long, reconfigured between compact and extended arrays with maximum baselines from about 1 km to 36 km. The Atacama Large Millimeter/submillimeter Array (ALMA), inaugurated in 2013 at 5000 m on the Chajnantor plateau in Chile, has 66 antennas (fifty-four 12-m and twelve 7-m dishes) and baselines up to 16 km, giving resolutions of around 10 milliarcseconds at its highest frequencies.</p>
+<p>In very-long-baseline interferometry (VLBI), first achieved in 1967, the signals are not linked in real time: each telescope records its data with timestamps from a hydrogen maser clock, and the recordings are later correlated. Baselines span continents and have even reached into space (RadioAstron, 2011–2019, up to about 350,000 km). The Very Long Baseline Array, ten 25-m antennas from Hawaii to the US Virgin Islands with a maximum baseline of about 8600 km, reaches sub-milliarcsecond resolution at centimetre wavelengths. VLBI of quasars also defines the celestial reference frame and measures the Earth's rotation and continental drift.</p>
+<p>The Event Horizon Telescope (EHT) pushes VLBI to a wavelength of 1.3 mm (230 GHz), linking telescopes from Hawaii to Spain and the South Pole into an Earth-sized aperture with resolution of about 25 µas. In April 2019 the collaboration published the image of the ring around the supermassive black hole in M87, with a diameter of 42 ± 3 µas, consistent with the shadow predicted by general relativity for a black hole of about 6.5 × 10⁹ M☉ at a distance of 16.8 Mpc; in 2022 it published the image of Sagittarius A*, the black hole at the centre of the Milky Way, with a ring diameter of about 52 µas.</p>
+<h3>Multi-messenger astronomy</h3>
+<p>Electromagnetic radiation is no longer the only window on the Universe. Neutrinos from the Sun were first detected in the 1960s, and about two dozen neutrinos from supernova SN 1987A were recorded in February 1987, a few hours before the optical light was seen.</p>
+<p>The decisive moment for multi-messenger astronomy came on 17 August 2017, when LIGO and Virgo detected gravitational waves from the merger of two neutron stars (GW170817), and the Fermi and INTEGRAL satellites recorded a short gamma-ray burst, GRB 170817A, about 1.7 s after the merger. Within hours a kilonova was found in the galaxy NGC 4993, about 40 Mpc away, and about 70 observatories followed it from the ultraviolet to the radio. The near-simultaneous arrival of gravitational waves and gamma rays after a journey of about 130 million years constrained the speed of gravitational waves to equal the speed of light within about one part in 10¹⁵, ruling out many modified-gravity theories. In September 2017 the IceCube neutrino observatory at the South Pole detected a high-energy neutrino (IceCube-170922A) coincident with a gamma-ray flare of the blazar TXS 0506+056, the first evidence for a specific source of high-energy cosmic neutrinos. In this new style of astronomy, light remains the principal, but no longer the only, messenger.</p>
+<div class="box turn"><p class="box-title">Exercise</p><ul class="steps"><li><span class="mk">(a)</span><div>Michelson and Pease found the fringes of Betelgeuse vanishing at a separation of about 3.07 m (121 inches) at an effective wavelength of 575 nm. What uniform-disc angular diameter does this imply?</div></li><li><span class="mk">(b)</span><div>What is the angular resolution λ/B of the VLTI at 2.2 µm with a 130-m baseline, of the VLBA at 6 cm with an 8600-km baseline, and of the EHT at 1.3 mm with a 10,700-km baseline?</div></li><li><span class="mk">(c)</span><div>A radio receiver has T<sub>sys</sub> = 25 K and a bandwidth of 500 MHz. What is the rms noise after 60 s of integration?</div></li><li><span class="mk">(d)</span><div>GW170817 and its gamma-ray burst arrived 1.7 s apart after travelling 40 Mpc. If the entire delay were due to a difference in propagation speed, what fractional difference would it imply?</div></li></ul><details><summary>Show solution</summary><div class="answers"><p><strong>Answers</strong>: (a) θ = 1.22λ/B = 1.22 × 5.75 × 10⁻⁷ / 3.07 = 2.28 × 10⁻⁷ rad = 0.047″. At Betelgeuse's distance of roughly 150–220 pc (the distance is still uncertain), this corresponds to a radius of roughly 750–1100 times that of the Sun (modern measurements, allowing for limb darkening, give a slightly smaller angular diameter of about 0.042″). (b) VLTI: 2.2 × 10⁻⁶ / 130 = 1.69 × 10⁻⁸ rad = 3.5 mas. VLBA: 0.06 / 8.6 × 10⁶ = 7.0 × 10⁻⁹ rad = 1.4 mas. EHT: 1.3 × 10⁻³ / 1.07 × 10⁷ = 1.2 × 10⁻¹⁰ rad = 25 µas. (c) ΔT = 25 / √(5 × 10⁸ × 60) = 25 / 1.73 × 10⁵ = 1.4 × 10⁻⁴ K = 0.14 mK. (d) The travel time is d/c = (40 × 3.086 × 10²² m)/(3.00 × 10⁸ m s⁻¹) = 4.1 × 10¹⁵ s, so Δv/v ≈ 1.7 / 4.1 × 10¹⁵ ≈ 4 × 10⁻¹⁶. The published bound allowing for an unknown intrinsic emission delay of up to 10 s is −3 × 10⁻¹⁵ &lt; Δv/c &lt; +7 × 10⁻¹⁶.</p></div></details></div></article>
+  <nav class="pager" aria-label="Next and previous"><a class="btn ghost" href="lesson-9.html">← Lesson 9</a><a class="btn" href="case-studies.html">Case Studies →</a></nav>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>Space Academy · Advanced Edition</p>
+    <p><a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top</a></p>
+  </div>
+</footer>
+<div id="page-version" aria-label="Page version" style="position:fixed;left:8px;bottom:6px;z-index:2147483647;pointer-events:none;font:700 11px/1 system-ui,sans-serif;letter-spacing:.5px;color:#fff;background:rgba(0,0,0,.45);padding:3px 7px;border-radius:6px;opacity:.8">V.1.5</div>
+<!-- WHATS-NEW:START -->
+<script src="../../whats-new.js" defer></script>
+<!-- WHATS-NEW:END -->
+</body>
+</html>

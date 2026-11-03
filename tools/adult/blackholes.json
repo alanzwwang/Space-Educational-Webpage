@@ -1,0 +1,11 @@
+{
+  "blurb": "Graduate course on compact objects: white dwarfs, neutron stars, pulsars, black holes, accretion, quasars, mergers.",
+  "pics": [
+    { "img": "img/adult/blackholes-1.jpg", "alt": "Event Horizon Telescope image of the black hole M87*: an orange, asymmetric bright ring around a dark central shadow", "caption": "The first image of a black hole: M87*, observed by the Event Horizon Telescope at 1.3 mm in April 2017 and released on 10 April 2019. The ring of lensed emission from hot plasma is about 42 microarcseconds across and is brighter in the south because of Doppler beaming.",
+      "title": "Black hole - Messier 87 crop max res.jpg", "page": "https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87_crop_max_res.jpg",
+      "license": "CC BY 4.0", "artist": "Event Horizon Telescope" },
+    { "img": "img/adult/blackholes-2.png", "alt": "Diagram of the elliptical orbits of six stars, S1, S2, S8, S12, S13 and S14, around Sagittarius A*, plotted in arcseconds of right ascension and declination", "caption": "Orbits of six S stars around Sagittarius A*, derived from VLT astrometry and spectroscopy (Eisenhauer et al. 2005); the axes show offsets in arcseconds. The orbits of Neptune, Pluto, Eris and Sedna are drawn at the same scale for comparison.",
+      "title": "Galactic centre orbits.svg", "page": "https://commons.wikimedia.org/wiki/File:Galactic_centre_orbits.svg",
+      "license": "CC BY-SA 3.0", "artist": "Cmglee" }
+  ]
+}

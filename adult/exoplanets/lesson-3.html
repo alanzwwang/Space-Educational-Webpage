@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lesson 3: Transits — Geometry, Light Curves and False Positives — Exoplanets (Advanced)</title>
+<meta name="description" content="Graduate course on exoplanets: detection methods, Kepler and TESS demographics, dynamics, interiors, atmospheres.">
+<link rel="stylesheet" href="../adult.css">
+</head>
+<body id="top" class="mode-adult">
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="../index.html">Space Academy · Advanced</a>
+    <nav class="site-nav" aria-label="Courses">
+      <a href="../index.html">Home</a>
+      <a href="../planets/index.html">Planetary Science</a>
+      <a href="../moon/index.html">Lunar Science</a>
+      <a href="../stars/index.html">Stellar Astrophysics</a>
+      <a href="../exoplanets/index.html" class="active">Exoplanets</a>
+      <a href="../blackholes/index.html">Black Holes</a>
+      <a href="../light/index.html">Light and Telescopes</a>
+      <a href="../cosmology/index.html">Galaxies and Cosmology</a>
+      <a href="../quiz.html">Assessment</a>
+    </nav>
+    <a class="mode-switch" href="../../index.html#planets">Switch to kid mode</a>
+  </div>
+</header>
+
+<section class="hero topic-hero">
+  <div class="container">
+    <p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">Exoplanets</a> › Lesson 3</p>
+    <h1>Transits — Geometry, Light Curves and False Positives</h1>
+    <p class="kicker">Lesson 3 of 10</p>
+  </div>
+</section>
+
+<main class="container">
+  <nav class="part-nav" aria-label="Parts of this course"><a href="index.html" title="Overview">Overview</a><a href="lesson-1.html" title="Lesson 1: The Exoplanet Problem — Orbits, Signals and Scales">1</a><a href="lesson-2.html" title="Lesson 2: Radial Velocities and the Mass Function">2</a><a href="lesson-3.html" class="here" aria-current="page" title="Lesson 3: Transits — Geometry, Light Curves and False Positives">3</a><a href="lesson-4.html" title="Lesson 4: Timing, Microlensing, Direct Imaging and Astrometry">4</a><a href="lesson-5.html" title="Lesson 5: Kepler, TESS and Planet Occurrence Rates">5</a><a href="lesson-6.html" title="Lesson 6: Planet Populations — Hot Jupiters, Sub-Neptunes, Radius Valley">6</a><a href="lesson-7.html" title="Lesson 7: Multi-planet Systems, Stability and Resonances">7</a><a href="lesson-8.html" title="Lesson 8: Mass–Radius Relations and Interior Composition">8</a><a href="lesson-9.html" title="Lesson 9: Exoplanet Atmospheres — Transmission, Emission and JWST">9</a><a href="lesson-10.html" title="Lesson 10: Habitable Zones, Biosignatures and the Road Ahead">10</a><a href="case-studies.html" title="Case Studies">Case studies</a><a href="references.html" title="References">References</a></nav>
+  <article class="lesson"><div class="box key"><p class="box-title">Key idea of this section</p><pre class="math">δ ≈ (R<sub>p</sub> / R<sub>*</sub>)²          p<sub>tr</sub> ≈ R<sub>*</sub> / a          ρ<sub>*</sub> = (3π / G P²) (a / R<sub>*</sub>)³</pre></div>
+<h3>Transit geometry</h3>
+<p>A planet transits when the projected separation of the planet and stellar centres at conjunction, the impact parameter b = (a cos i / R<sub>*</sub>) × (1 − e²)/(1 + e sin ω), is less than about 1 + k, where k = R<sub>p</sub>/R<sub>*</sub>. For random orientations the transit probability for a circular orbit is (R<sub>*</sub> + R<sub>p</sub>)/a ≈ R<sub>*</sub>/a: about 10 per cent for a hot Jupiter at 0.05 au around a Sun-like star and 0.47 per cent for an Earth analogue. Eccentric orbits are more likely to transit by a factor 1/(1 − e²) averaged over ω. During transit the stellar flux drops by approximately</p>
+<pre class="math">δ ≈ k² = (R<sub>p</sub> / R<sub>*</sub>)²</pre>
+<p>so a transit measures the planet's size relative to the star's: 1 per cent for Jupiter across the Sun, 0.13 per cent for Neptune, 84 ppm for the Earth. A planet of Earth size across a 0.1 R☉ M dwarf would produce a depth of 0.8 per cent — easy even from the ground — which is one reason small stars are so attractive.</p>
+<h3>Duration and shape</h3>
+<p>The light curve has four contact points: first and fourth contact mark the start and end of the transit, and the interval between second and third contact is the full, flat-bottomed part. For a circular orbit the total duration is</p>
+<pre class="math">T<sub>14</sub> = (P / π) arcsin{ (R<sub>*</sub>/a) √[(1 + k)² − b²] / sin i }  ≈  (P / π) (R<sub>*</sub>/a) √[(1 + k)² − b²]</pre>
+<p>An edge-on Earth analogue transits the Sun for about 13 hours, a hot Jupiter for about 3 hours. The ratio of the ingress duration to the total duration constrains b, so a well-sampled light curve yields k, b, a/R<sub>*</sub> and hence the inclination. Limb darkening — the star is brighter at disc centre than at the limb because one sees to hotter layers — rounds the bottom of the transit; it is described by quadratic or more general laws whose coefficients are taken from model atmospheres or fitted.</p>
+<h3>Stellar density from photometry alone</h3>
+<p>Kepler's third law, combined with a/R<sub>*</sub> from the light-curve shape, gives the mean density of the star without any spectroscopy, as shown by Seager and Mallén-Ornelas (2003):</p>
+<pre class="math">ρ<sub>*</sub> = (3π / G P²) (a / R<sub>*</sub>)³          (for m<sub>p</sub> ≪ M<sub>*</sub>, circular orbit)</pre>
+<p>This is a powerful consistency test. If the density inferred from the transit disagrees with the one expected from the star's spectrum, then either the orbit is eccentric (the &quot;photo-eccentric&quot; effect, which can be used to estimate e), the star has been misclassified, or the signal is not from a planet orbiting that star.</p>
+<h3>False positives and validation</h3>
+<p>Most transit-like signals in wide-field surveys are not planets. Grazing eclipsing binaries produce V-shaped dips of a few per cent; background eclipsing binaries blended with a brighter foreground star produce shallow dips that mimic small planets; and physically associated triples do the same. Diagnostics include the shape of the transit (V versus U), odd–even depth differences, a secondary eclipse too deep for a planet, shifts of the photometric centroid during transit, and high-resolution imaging to search for close companions. Radial-velocity follow-up provides confirmation and a mass. When the star is too faint or the planet too small for radial velocities, planets are &quot;validated&quot; statistically by computing the false-positive probability with population models of binaries and background stars (for example the BLENDER, VESPA and TRICERATOPS tools). Multi-planet systems have a particularly low false-positive rate, because it is improbable that several independent false positives coincide on one star; this &quot;multiplicity boost&quot; allowed hundreds of Kepler planets to be validated at once in 2014.</p>
+<h3>Secondary eclipses and phase curves</h3>
+<p>Half an orbit after transit (for circular orbits), the planet passes behind the star. The drop in flux at this secondary eclipse, or occultation, is the planet's own dayside emission and reflected light, giving a direct measure of its dayside brightness temperature or albedo. Between eclipses the planet shows phases, and the resulting phase curve maps the longitudinal distribution of temperature; for tidally locked hot Jupiters the hottest point is often displaced eastward of the substellar point by equatorial superrotating winds, as first mapped for HD 189733 b with Spitzer by Heather Knutson and colleagues in 2007.</p>
+<div class="box turn"><p class="box-title">Exercise</p><ul class="steps"><li><span class="mk">(a)</span><div>HD 209458 b has R<sub>p</sub>/R<sub>*</sub> ≈ 0.121 and its star has R<sub>*</sub> ≈ 1.16 R☉. Compute the transit depth and the planet's radius in Jupiter radii.</div></li><li><span class="mk">(b)</span><div>Its transit light curve gives a/R<sub>*</sub> ≈ 8.8 and P = 3.525 days. Find the star's mean density, and the transit duration for b = 0.5.</div></li><li><span class="mk">(c)</span><div>Check the stellar density method on the Sun: an edge-on Earth gives a/R☉ = 215 and P = 1 yr. What density does the formula return, and what is the central transit duration?</div></li></ul><details><summary>Show solution</summary><div class="answers"><p><strong>Answers</strong>: (a) δ = 0.121² = 0.0146, about 1.5 per cent. R<sub>p</sub> = 0.121 × 1.16 × 6.957 × 10⁸ m = 9.77 × 10⁷ m = 1.37 R<sub>J</sub>. (b) P = 3.045 × 10⁵ s; ρ<sub>*</sub> = 3π × 8.8³ / (6.674 × 10⁻¹¹ × 9.27 × 10¹⁰) = 1.04 × 10³ kg m⁻³, or 1.04 g cm⁻³, about three-quarters of the solar mean density, as expected for a slightly evolved late-F/early-G star. T<sub>14</sub> ≈ (P/π) arcsin[√(1.121² − 0.5²)/8.8] = 3.08 h, in agreement with the observed duration of about 3 hours. (c) ρ = 3π × 215³ / [G × (3.156 × 10⁷ s)²] = 1.41 × 10³ kg m⁻³ = 1.41 g cm⁻³, identical to the Sun's actual mean density. T<sub>14</sub> ≈ (P/π)(R☉/a)(1 + k) = (8766 h / π) × (1/215) × 1.009 ≈ 13.1 h.</p></div></details></div></article>
+  <nav class="pager" aria-label="Next and previous"><a class="btn ghost" href="lesson-2.html">← Lesson 2</a><a class="btn" href="lesson-4.html">Lesson 4 →</a></nav>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>Space Academy · Advanced Edition</p>
+    <p><a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top</a></p>
+  </div>
+</footer>
+<div id="page-version" aria-label="Page version" style="position:fixed;left:8px;bottom:6px;z-index:2147483647;pointer-events:none;font:700 11px/1 system-ui,sans-serif;letter-spacing:.5px;color:#fff;background:rgba(0,0,0,.45);padding:3px 7px;border-radius:6px;opacity:.8">V.1.5</div>
+<!-- WHATS-NEW:START -->
+<script src="../../whats-new.js" defer></script>
+<!-- WHATS-NEW:END -->
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lesson 6: The Expanding Universe and the Friedmann Equations — Galaxies and Cosmology (Advanced)</title>
+<meta name="description" content="Graduate course on galaxies and cosmology: Milky Way, dark matter, distance ladder, expansion, CMB, inflation.">
+<link rel="stylesheet" href="../adult.css">
+</head>
+<body id="top" class="mode-adult">
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="../index.html">Space Academy · Advanced</a>
+    <nav class="site-nav" aria-label="Courses">
+      <a href="../index.html">Home</a>
+      <a href="../planets/index.html">Planetary Science</a>
+      <a href="../moon/index.html">Lunar Science</a>
+      <a href="../stars/index.html">Stellar Astrophysics</a>
+      <a href="../exoplanets/index.html">Exoplanets</a>
+      <a href="../blackholes/index.html">Black Holes</a>
+      <a href="../light/index.html">Light and Telescopes</a>
+      <a href="../cosmology/index.html" class="active">Galaxies and Cosmology</a>
+      <a href="../quiz.html">Assessment</a>
+    </nav>
+    <a class="mode-switch" href="../../index.html#stars">Switch to kid mode</a>
+  </div>
+</header>
+
+<section class="hero topic-hero">
+  <div class="container">
+    <p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">Galaxies and Cosmology</a> › Lesson 6</p>
+    <h1>The Expanding Universe and the Friedmann Equations</h1>
+    <p class="kicker">Lesson 6 of 10</p>
+  </div>
+</section>
+
+<main class="container">
+  <nav class="part-nav" aria-label="Parts of this course"><a href="index.html" title="Overview">Overview</a><a href="lesson-1.html" title="Lesson 1: The Milky Way — Anatomy of a Spiral Galaxy">1</a><a href="lesson-2.html" title="Lesson 2: Rotation Curves and Dark Matter">2</a><a href="lesson-3.html" title="Lesson 3: The Galaxy Population — Classification and Scaling Relations">3</a><a href="lesson-4.html" title="Lesson 4: Galaxy Clusters and Gravitational Lensing">4</a><a href="lesson-5.html" title="Lesson 5: The Cosmic Distance Ladder and the Hubble–Lemaître Law">5</a><a href="lesson-6.html" class="here" aria-current="page" title="Lesson 6: The Expanding Universe and the Friedmann Equations">6</a><a href="lesson-7.html" title="Lesson 7: The ΛCDM Model, Cosmic Ages and Dark Energy">7</a><a href="lesson-8.html" title="Lesson 8: The Hot Big Bang and Primordial Nucleosynthesis">8</a><a href="lesson-9.html" title="Lesson 9: The Cosmic Microwave Background">9</a><a href="lesson-10.html" title="Lesson 10: Inflation, Large-Scale Structure and the Open Problems">10</a><a href="case-studies.html" title="Case Studies">Case studies</a><a href="references.html" title="References">References</a></nav>
+  <article class="lesson"><div class="box key"><p class="box-title">Key idea of this section</p><pre class="math">H² = (ȧ/a)² = (8πG/3) ρ − k c²/a²       ρ<sub>cr</sub> = 3H²/(8πG)       1 + z = a(t₀)/a(t<sub>e</sub>)</pre></div>
+<h3>The cosmological principle and the FLRW metric</h3>
+<p>Modern cosmology rests on the cosmological principle: on large enough scales (beyond a few hundred megaparsecs) the Universe is homogeneous and isotropic. The near-perfect isotropy of the CMB (to one part in 10⁵ after removing our own motion) and the statistical uniformity of galaxy surveys on scales above ~100 h⁻¹ Mpc support it. The most general space-time metric consistent with homogeneity and isotropy is the Friedmann–Lemaître–Robertson–Walker (FLRW) metric,</p>
+<pre class="math">ds² = −c² dt² + a(t)² [ dr² / (1 − k r²) + r² (dθ² + sin²θ dφ²) ]</pre>
+<p>where t is cosmic time (the proper time of observers at rest with respect to the expansion), r, θ, φ are comoving coordinates that stay fixed for galaxies moving with the Hubble flow, a(t) is the dimensionless scale factor normalised to a(t₀) = 1 today, and k = +1, 0, −1 (with r in units of a curvature radius) describes closed, flat or open spatial geometry. The proper distance between two comoving galaxies is a(t) times their comoving separation, so its rate of change is v = (ȧ/a) d = H(t) d: the Hubble–Lemaître law follows directly from homogeneity.</p>
+<h3>Cosmological redshift</h3>
+<p>A photon travels on a null geodesic, ds = 0. Two successive wave crests emitted at t<sub>e</sub> and received at t₀ satisfy ∫ c dt / a(t) = comoving distance for both, which implies that the received period is stretched by a(t₀)/a(t<sub>e</sub>). Hence</p>
+<pre class="math">1 + z = λ<sub>obs</sub> / λ<sub>emit</sub> = 1 / a(t<sub>e</sub>)</pre>
+<p>This relation is exact and independent of how the expansion proceeds. It is not a Doppler shift: the wavelength is stretched by the expansion of space during the journey. Three consequences are tested observationally. Time intervals are dilated by (1 + z), confirmed in the light curves of high-redshift Type Ia supernovae, which last (1 + z) times longer. Surface brightness falls as (1 + z)⁻⁴ (the Tolman test). And a blackbody remains a blackbody, with T ∝ 1/a, so that the CMB temperature at redshift z is T₀(1 + z), confirmed by measurements of excited atomic and molecular levels in distant absorbers and of the Sunyaev–Zel'dovich effect in distant clusters.</p>
+<h3>The Friedmann equations</h3>
+<p>Inserting the FLRW metric into Einstein's field equations with a perfect-fluid source of density ρ and pressure p gives two equations, first derived by Alexander Friedmann (1922, 1924) and independently by Lemaître (1927):</p>
+<pre class="math">(ȧ/a)² = (8πG/3) ρ − k c²/a² + Λc²/3
+ä/a = −(4πG/3) (ρ + 3p/c²) + Λc²/3</pre>
+<p>Their combination is the fluid (energy-conservation) equation, ρ̇ + 3H(ρ + p/c²) = 0. For a component with constant equation-of-state parameter w = p/(ρc²) this integrates to</p>
+<pre class="math">ρ ∝ a<sup>−3(1+w)</sup></pre>
+<pre class="math">Component                  w        ρ ∝
+Non-relativistic matter    0        a⁻³   (number conserved, mass per particle fixed)
+Radiation, neutrinos       1/3      a⁻⁴   (number diluted and each photon redshifted)
+Curvature (effective)      −1/3     a⁻²
+Cosmological constant      −1       constant</pre>
+<p>The second Friedmann equation shows that gravity decelerates the expansion unless ρ + 3p/c² &lt; 0, i.e. w &lt; −1/3 for the dominant component. A cosmological constant Λ acts as a fluid with w = −1 and constant density ρ<sub>Λ</sub> = Λc²/(8πG); Einstein introduced it in 1917 to obtain a static universe, a solution later shown to be unstable.</p>
+<h3>Critical density and density parameters</h3>
+<p>A flat universe (k = 0) requires the density to equal the critical density ρ<sub>cr</sub> = 3H²/(8πG). For H₀ = 100 h km s⁻¹ Mpc⁻¹, ρ<sub>cr,0</sub> = 1.878 × 10⁻²⁶ h² kg m⁻³ = 2.775 × 10¹¹ h² M☉ Mpc⁻³. Each component is described by its density parameter Ω<sub>i</sub> = ρ<sub>i,0</sub>/ρ<sub>cr,0</sub>, with Ω<sub>k</sub> ≡ −kc²/(a₀²H₀²) for curvature, so that the first Friedmann equation can be written</p>
+<pre class="math">H(z)² = H₀² [ Ω<sub>r</sub>(1 + z)⁴ + Ω<sub>m</sub>(1 + z)³ + Ω<sub>k</sub>(1 + z)² + Ω<sub>Λ</sub> ] ≡ H₀² E(z)²</pre>
+<p>with Ω<sub>r</sub> + Ω<sub>m</sub> + Ω<sub>k</sub> + Ω<sub>Λ</sub> = 1. Present-day values in the Planck cosmology are Ω<sub>m</sub> ≈ 0.315 (of which baryons Ω<sub>b</sub> ≈ 0.049 and cold dark matter Ω<sub>c</sub> ≈ 0.265), Ω<sub>Λ</sub> ≈ 0.685, |Ω<sub>k</sub>| ≲ 0.002, and radiation (photons plus three species of nearly massless neutrinos) Ω<sub>r</sub> ≈ 9.2 × 10⁻⁵. Because ρ<sub>r</sub>/ρ<sub>m</sub> ∝ 1/a, radiation dominated before matter–radiation equality at 1 + z<sub>eq</sub> = Ω<sub>m</sub>/Ω<sub>r</sub> ≈ 3,400, about 50,000 years after the Big Bang.</p>
+<h3>Distances in an expanding universe</h3>
+<p>Because space expands while light travels, &quot;distance&quot; must be defined operationally. For a flat universe:</p>
+<pre class="math">Comoving distance:          D<sub>C</sub>(z) = (c/H₀) ∫₀<sup>z</sup> dz′ / E(z′)
+Luminosity distance:        D<sub>L</sub> = (1 + z) D<sub>C</sub>        (F = L / 4πD<sub>L</sub>²)
+Angular-diameter distance:  D<sub>A</sub> = D<sub>C</sub> / (1 + z)       (θ = size / D<sub>A</sub>)</pre>
+<p>These obey Etherington's reciprocity relation D<sub>L</sub> = (1 + z)² D<sub>A</sub>, valid in any metric theory in which photons travel on null geodesics and their number is conserved. D<sub>A</sub> has a maximum (near z ≈ 1.6 in ΛCDM, at about 1.8 Gpc), beyond which objects of fixed size appear larger with increasing redshift. In curved models D<sub>C</sub> is replaced by the transverse comoving distance, which involves the sine or hyperbolic sine of the comoving distance in units of the curvature radius. The comoving radius of the observable Universe — the particle horizon, from which light has had time to reach us since the Big Bang — is about 14.1 Gpc, or 46 billion light-years.</p>
+<div class="box turn"><p class="box-title">Exercise</p><ul class="steps"><li><span class="mk">(a)</span><div>Compute the critical density today for H₀ = 67.4 and 73.0 km s⁻¹ Mpc⁻¹, in kg m⁻³ and in protons per cubic metre.</div></li><li><span class="mk">(b)</span><div>JWST detects the Lyman-α line (rest wavelength 121.6 nm) of a galaxy at 1.50 μm. What are z and the scale factor at emission? How much hotter was the CMB then?</div></li><li><span class="mk">(c)</span><div>Show from the fluid equation that ρ ∝ a⁻⁴ for radiation, and use Ω<sub>m</sub> = 0.315 and Ω<sub>r</sub> = 9.2 × 10⁻⁵ to find z<sub>eq</sub>.</div></li><li><span class="mk">(d)</span><div>What is the Hubble time 1/H₀ for H₀ = 67.4 km s⁻¹ Mpc⁻¹, and the Hubble radius c/H₀?</div></li></ul><details><summary>Show solution</summary><div class="answers"><p><strong>Answers</strong>: (a) H₀ = 67.4 km s⁻¹ Mpc⁻¹ = 67.4 × 10³ / 3.086 × 10²² = 2.18 × 10⁻¹⁸ s⁻¹, so ρ<sub>cr</sub> = 3H₀²/(8πG) = 8.53 × 10⁻²⁷ kg m⁻³, equivalent to 8.53 × 10⁻²⁷ / 1.673 × 10⁻²⁷ ≈ 5.1 protons m⁻³. For 73.0 the result is 1.00 × 10⁻²⁶ kg m⁻³, or 6.0 protons m⁻³. (b) 1 + z = 1500/121.6 = 12.34, so z ≈ 11.3 and a = 1/12.34 = 0.081. The CMB was 12.3 times hotter then (33.6 K) than today. (c) With p = ρc²/3, ρ̇ = −3H(4ρ/3) = −4(ȧ/a)ρ, so d ln ρ / d ln a = −4, i.e. ρ ∝ a⁻⁴. Equality occurs where Ω<sub>r</sub>(1 + z)⁴ = Ω<sub>m</sub>(1 + z)³, i.e. 1 + z<sub>eq</sub> = 0.315/9.2 × 10⁻⁵ ≈ 3,420, so z<sub>eq</sub> ≈ 3,400 (Planck quotes 3,387 ± 21 from the full fit, which treats massive neutrinos more carefully). (d) 1/H₀ = 977.8/67.4 = 14.5 Gyr; c/H₀ = 299,792/67.4 ≈ 4,450 Mpc ≈ 14.5 billion light-years.</p></div></details></div></article>
+  <nav class="pager" aria-label="Next and previous"><a class="btn ghost" href="lesson-5.html">← Lesson 5</a><a class="btn" href="lesson-7.html">Lesson 7 →</a></nav>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>Space Academy · Advanced Edition</p>
+    <p><a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top</a></p>
+  </div>
+</footer>
+<div id="page-version" aria-label="Page version" style="position:fixed;left:8px;bottom:6px;z-index:2147483647;pointer-events:none;font:700 11px/1 system-ui,sans-serif;letter-spacing:.5px;color:#fff;background:rgba(0,0,0,.45);padding:3px 7px;border-radius:6px;opacity:.8">V.1.5</div>
+<!-- WHATS-NEW:START -->
+<script src="../../whats-new.js" defer></script>
+<!-- WHATS-NEW:END -->
+</body>
+</html>

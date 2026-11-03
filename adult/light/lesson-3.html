@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lesson 3: Blackbody Radiation — Planck, Wien and Stefan–Boltzmann — Light and Telescopes (Advanced)</title>
+<meta name="description" content="Graduate course on light and telescopes: radiation, spectroscopy, photometry, optics, detectors, interferometry.">
+<link rel="stylesheet" href="../adult.css">
+</head>
+<body id="top" class="mode-adult">
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="../index.html">Space Academy · Advanced</a>
+    <nav class="site-nav" aria-label="Courses">
+      <a href="../index.html">Home</a>
+      <a href="../planets/index.html">Planetary Science</a>
+      <a href="../moon/index.html">Lunar Science</a>
+      <a href="../stars/index.html">Stellar Astrophysics</a>
+      <a href="../exoplanets/index.html">Exoplanets</a>
+      <a href="../blackholes/index.html">Black Holes</a>
+      <a href="../light/index.html" class="active">Light and Telescopes</a>
+      <a href="../cosmology/index.html">Galaxies and Cosmology</a>
+      <a href="../quiz.html">Assessment</a>
+    </nav>
+    <a class="mode-switch" href="../../index.html#home">Switch to kid mode</a>
+  </div>
+</header>
+
+<section class="hero topic-hero">
+  <div class="container">
+    <p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">Light and Telescopes</a> › Lesson 3</p>
+    <h1>Blackbody Radiation — Planck, Wien and Stefan–Boltzmann</h1>
+    <p class="kicker">Lesson 3 of 10</p>
+  </div>
+</section>
+
+<main class="container">
+  <nav class="part-nav" aria-label="Parts of this course"><a href="index.html" title="Overview">Overview</a><a href="lesson-1.html" title="Lesson 1: The Nature of Light — Waves, Photons and the Speed of Light">1</a><a href="lesson-2.html" title="Lesson 2: The Electromagnetic Spectrum and the Atmospheric Windows">2</a><a href="lesson-3.html" class="here" aria-current="page" title="Lesson 3: Blackbody Radiation — Planck, Wien and Stefan–Boltzmann">3</a><a href="lesson-4.html" title="Lesson 4: Spectroscopy I — Kirchhoff's Laws and Atomic Spectra">4</a><a href="lesson-5.html" title="Lesson 5: Spectroscopy II — Doppler Shifts, Line Broadening and the Zeeman Effect">5</a><a href="lesson-6.html" title="Lesson 6: Magnitudes and Photometry">6</a><a href="lesson-7.html" title="Lesson 7: Telescopes and Optics">7</a><a href="lesson-8.html" title="Lesson 8: Seeing, Adaptive Optics and Space Telescopes">8</a><a href="lesson-9.html" title="Lesson 9: Detectors and the Signal-to-Noise Ratio">9</a><a href="lesson-10.html" title="Lesson 10: Interferometry, Radio Astronomy and Multi-Messenger Astronomy">10</a><a href="case-studies.html" title="Case Studies">Case studies</a><a href="references.html" title="References">References</a></nav>
+  <article class="lesson"><div class="box key"><p class="box-title">Key idea of this section</p><pre class="math">B<sub>λ</sub>(T) = (2hc²/λ⁵) · 1/(e<sup>hc/λk<sub>B</sub>T</sup> − 1)          λ<sub>max</sub>T = 2.898 × 10⁻³ m K          F = σT⁴</pre></div>
+<h3>Kirchhoff's radiation law and the blackbody</h3>
+<p>In 1859–1860 Gustav Kirchhoff showed from thermodynamic arguments that, in thermal equilibrium, the ratio of a body's emissivity to its absorptivity at each wavelength is a universal function of wavelength and temperature alone. A perfect absorber, a blackbody, therefore emits a universal spectrum. A small hole in the wall of an isothermal cavity approximates one closely, and the problem of finding this spectrum occupied physicists for forty years.</p>
+<p>The specific intensity of blackbody radiation is given by the Planck function, in wavelength or frequency form,</p>
+<pre class="math">B<sub>λ</sub>(T) = (2hc²/λ⁵) / (e<sup>hc/λk<sub>B</sub>T</sup> − 1)          [W m⁻² sr⁻¹ m⁻¹]
+B<sub>ν</sub>(T) = (2hν³/c²) / (e<sup>hν/k<sub>B</sub>T</sup> − 1)           [W m⁻² sr⁻¹ Hz⁻¹]</pre>
+<p>Planck found the formula empirically in October 1900, fitting new long-wavelength measurements by Rubens and Kurlbaum, and derived it in December 1900 by assuming that the energy of oscillators is quantised in units of hν. Two limits are important. For hν ≪ k<sub>B</sub>T (radio and often far-infrared), the exponential can be expanded to give the Rayleigh–Jeans law B<sub>ν</sub> ≈ 2ν²k<sub>B</sub>T/c², linear in T; integrating it over all frequencies would give infinite energy, the &quot;ultraviolet catastrophe&quot; of classical physics. For hν ≫ k<sub>B</sub>T, the Wien approximation B<sub>ν</sub> ≈ (2hν³/c²) e<sup>−hν/k<sub>B</sub>T</sup> applies, and the intensity falls exponentially.</p>
+<h3>Wien's displacement law and the Stefan–Boltzmann law</h3>
+<p>Differentiating B<sub>λ</sub> gives the wavelength of maximum intensity, λ<sub>max</sub> = b/T with b = 2.898 × 10⁻³ m K. Differentiating B<sub>ν</sub> gives a different peak, ν<sub>max</sub> = 5.879 × 10¹⁰ Hz K⁻¹ × T; the two peaks do not correspond to the same wavelength (λ<sub>max</sub>ν<sub>max</sub> ≈ 0.57c) because the distributions per unit wavelength and per unit frequency differ by a Jacobian. Integrating over all wavelengths and over a hemisphere gives the flux leaving the surface of a blackbody,</p>
+<pre class="math">F = πB(T) = σT⁴          σ = 2π⁵k<sub>B</sub>⁴/(15c²h³) = 5.670 × 10⁻⁸ W m⁻² K⁻⁴</pre>
+<p>The T⁴ law was found empirically by Josef Stefan in 1879 and derived thermodynamically by Ludwig Boltzmann in 1884. For a spherical star of radius R, the luminosity is L = 4πR²σT<sub>eff</sub>⁴, which defines the effective temperature. Real stars are not perfect blackbodies, but T<sub>eff</sub> remains a precise definition.</p>
+<h3>Thermal radiation across astronomy</h3>
+<p>The same physics applies from the hottest to the coldest sources. The Sun's photosphere (T<sub>eff</sub> = 5772 K) peaks near 500 nm; a 3500-K red giant peaks near 830 nm; a 30,000-K B star peaks near 97 nm, in the far ultraviolet, so most of its output is invisible from the ground. Planets, at tens to hundreds of kelvins, emit in the mid- and far-infrared, as does the warm environment of every ground-based telescope.</p>
+<p>The most perfect blackbody known is the cosmic microwave background (CMB). The COBE satellite's FIRAS instrument showed in the early 1990s that it follows a Planck spectrum with deviations smaller than 50 parts per million of the peak intensity; the current best temperature is T = 2.72548 ± 0.00057 K (Fixsen 2009). Its intensity peaks at 160.2 GHz in frequency units and at 1.06 mm in wavelength units. The CMB photon number density, n = 16πζ(3)(k<sub>B</sub>T/hc)³ ≈ 411 cm⁻³, exceeds that of baryons by a factor of about 1.6 × 10⁹, one of the basic numbers of cosmology.</p>
+<h3>Brightness temperature</h3>
+<p>Because the Planck function is monotonic in T at fixed wavelength, any measured specific intensity can be expressed as the temperature a blackbody would need to produce it, the brightness temperature T<sub>B</sub>. In the Rayleigh–Jeans regime T<sub>B</sub> = c²I<sub>ν</sub>/(2k<sub>B</sub>ν²) = λ²I<sub>ν</sub>/(2k<sub>B</sub>), which is why radio astronomers report intensities in kelvins. Brightness temperatures far above any plausible physical temperature reveal non-thermal or coherent emission: pulsars reach T<sub>B</sub> &gt; 10²⁵ K, and compact radio cores of quasars approach 10¹²–10¹³ K, near the inverse-Compton limit for incoherent synchrotron sources.</p>
+<div class="box turn"><p class="box-title">Exercise</p><ul class="steps"><li><span class="mk">(a)</span><div>Find λ<sub>max</sub> for the Sun (5772 K) and for the CMB (2.7255 K).</div></li><li><span class="mk">(b)</span><div>Using R☉ = 6.957 × 10⁸ m and T<sub>eff</sub> = 5772 K, compute the solar luminosity.</div></li><li><span class="mk">(c)</span><div>The Earth receives 1361 W m⁻² from the Sun and reflects about 30 per cent. Assuming it radiates as a blackbody over its whole surface, find its equilibrium temperature and peak emission wavelength.</div></li></ul><details><summary>Show solution</summary><div class="answers"><p><strong>Answers</strong>: (a) λ<sub>max</sub> = 2.898 × 10⁻³ / 5772 = 5.02 × 10⁻⁷ m = 502 nm; for the CMB, 2.898 × 10⁻³ / 2.7255 = 1.063 × 10⁻³ m = 1.06 mm. (b) L = 4π(6.957 × 10⁸)² × 5.670 × 10⁻⁸ × 5772⁴ = 3.83 × 10²⁶ W, matching the IAU nominal value of 3.828 × 10²⁶ W (in fact T<sub>eff</sub> is defined from L and R). (c) Absorbed power πR²(1 − 0.3)S equals emitted power 4πR²σT⁴, so T = [0.7 × 1361 / (4 × 5.670 × 10⁻⁸)]<sup>1/4</sup> = 255 K, and λ<sub>max</sub> = 2.898 × 10⁻³ / 255 = 11.4 µm. The observed mean surface temperature (about 288 K) is higher because of the greenhouse effect.</p></div></details></div></article>
+  <nav class="pager" aria-label="Next and previous"><a class="btn ghost" href="lesson-2.html">← Lesson 2</a><a class="btn" href="lesson-4.html">Lesson 4 →</a></nav>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>Space Academy · Advanced Edition</p>
+    <p><a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top</a></p>
+  </div>
+</footer>
+<div id="page-version" aria-label="Page version" style="position:fixed;left:8px;bottom:6px;z-index:2147483647;pointer-events:none;font:700 11px/1 system-ui,sans-serif;letter-spacing:.5px;color:#fff;background:rgba(0,0,0,.45);padding:3px 7px;border-radius:6px;opacity:.8">V.1.5</div>
+<!-- WHATS-NEW:START -->
+<script src="../../whats-new.js" defer></script>
+<!-- WHATS-NEW:END -->
+</body>
+</html>

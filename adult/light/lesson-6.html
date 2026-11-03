@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lesson 6: Magnitudes and Photometry — Light and Telescopes (Advanced)</title>
+<meta name="description" content="Graduate course on light and telescopes: radiation, spectroscopy, photometry, optics, detectors, interferometry.">
+<link rel="stylesheet" href="../adult.css">
+</head>
+<body id="top" class="mode-adult">
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="../index.html">Space Academy · Advanced</a>
+    <nav class="site-nav" aria-label="Courses">
+      <a href="../index.html">Home</a>
+      <a href="../planets/index.html">Planetary Science</a>
+      <a href="../moon/index.html">Lunar Science</a>
+      <a href="../stars/index.html">Stellar Astrophysics</a>
+      <a href="../exoplanets/index.html">Exoplanets</a>
+      <a href="../blackholes/index.html">Black Holes</a>
+      <a href="../light/index.html" class="active">Light and Telescopes</a>
+      <a href="../cosmology/index.html">Galaxies and Cosmology</a>
+      <a href="../quiz.html">Assessment</a>
+    </nav>
+    <a class="mode-switch" href="../../index.html#home">Switch to kid mode</a>
+  </div>
+</header>
+
+<section class="hero topic-hero">
+  <div class="container">
+    <p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">Light and Telescopes</a> › Lesson 6</p>
+    <h1>Magnitudes and Photometry</h1>
+    <p class="kicker">Lesson 6 of 10</p>
+  </div>
+</section>
+
+<main class="container">
+  <nav class="part-nav" aria-label="Parts of this course"><a href="index.html" title="Overview">Overview</a><a href="lesson-1.html" title="Lesson 1: The Nature of Light — Waves, Photons and the Speed of Light">1</a><a href="lesson-2.html" title="Lesson 2: The Electromagnetic Spectrum and the Atmospheric Windows">2</a><a href="lesson-3.html" title="Lesson 3: Blackbody Radiation — Planck, Wien and Stefan–Boltzmann">3</a><a href="lesson-4.html" title="Lesson 4: Spectroscopy I — Kirchhoff's Laws and Atomic Spectra">4</a><a href="lesson-5.html" title="Lesson 5: Spectroscopy II — Doppler Shifts, Line Broadening and the Zeeman Effect">5</a><a href="lesson-6.html" class="here" aria-current="page" title="Lesson 6: Magnitudes and Photometry">6</a><a href="lesson-7.html" title="Lesson 7: Telescopes and Optics">7</a><a href="lesson-8.html" title="Lesson 8: Seeing, Adaptive Optics and Space Telescopes">8</a><a href="lesson-9.html" title="Lesson 9: Detectors and the Signal-to-Noise Ratio">9</a><a href="lesson-10.html" title="Lesson 10: Interferometry, Radio Astronomy and Multi-Messenger Astronomy">10</a><a href="case-studies.html" title="Case Studies">Case studies</a><a href="references.html" title="References">References</a></nav>
+  <article class="lesson"><div class="box key"><p class="box-title">Key idea of this section</p><pre class="math">m₁ − m₂ = −2.5 log₁₀(F₁/F₂)          m<sub>AB</sub> = −2.5 log₁₀(f<sub>ν</sub> / 3631 Jy)          m(X) = m₀ + kX</pre></div>
+<h3>The magnitude scale</h3>
+<p>Hipparchus and Ptolemy sorted naked-eye stars into six classes of brightness, from first magnitude (the brightest) to sixth (the faintest visible). In 1856 Norman Pogson put the system on a quantitative footing by defining a difference of 5 magnitudes as exactly a factor of 100 in flux, close to the ratio the ancient classes implied, because the eye responds roughly logarithmically to brightness. Thus</p>
+<pre class="math">m₁ − m₂ = −2.5 log₁₀(F₁/F₂)          F₁/F₂ = 10<sup>−0.4(m₁ − m₂)</sup></pre>
+<p>One magnitude is a factor 100<sup>1/5</sup> = 2.512; 0.01 magnitude corresponds to about 0.9 per cent in flux, so &quot;millimagnitude&quot; photometry means precision of order 0.1 per cent. Reference values give a sense of scale: the Sun has V = −26.74, the full Moon about −12.7, Venus at its brightest −4.9, Sirius −1.46, Vega about 0.03, the naked-eye limit under a dark sky about +6 to +6.5, and the faintest galaxies in the Hubble and JWST deep fields about +30 to +31. The full range spans 57 magnitudes, a flux ratio of about 10²³.</p>
+<p>Absolute magnitude M is the apparent magnitude a source would have at 10 pc, so that m − M = 5 log₁₀(d/10 pc) + A, where A is the extinction by interstellar dust (treated in the Stars course). Bolometric magnitudes refer to the total flux at all wavelengths; the IAU in 2015 fixed M<sub>bol</sub> = 0 at L₀ = 3.0128 × 10²⁸ W, giving the Sun M<sub>bol,☉</sub> = 4.74.</p>
+<h3>Photometric systems and colours</h3>
+<p>A magnitude has meaning only for a defined passband. The Johnson–Morgan UBV system (1953) used photomultiplier tubes and coloured-glass filters, with effective wavelengths near 365, 440 and 550 nm; it was extended to R and I in the red and to J, H, K, L, M in the infrared. Its zero point is set so that Vega (more precisely the mean of a group of A0 V stars) has a magnitude of about zero in every band: a &quot;Vega system&quot;. The colour index B − V is a temperature indicator: about −0.3 for hot O and B stars, 0.0 for A0 stars, +0.65 for the Sun and about +1.5 or more for M stars.</p>
+<p>Modern surveys often use the AB system of Oke and Gunn (1983), in which the zero point corresponds to a constant flux density per unit frequency,</p>
+<pre class="math">m<sub>AB</sub> = −2.5 log₁₀ f<sub>ν</sub> − 48.60      (f<sub>ν</sub> in erg s⁻¹ cm⁻² Hz⁻¹)</pre>
+<p>equivalent to a zero-point flux density of 3631 Jy (1 Jy = 10⁻²⁶ W m⁻² Hz⁻¹). An AB magnitude converts immediately to a physical flux density, which makes it convenient across wide wavelength ranges; the Sloan Digital Sky Survey ugriz system, the LSST bands of the Vera C. Rubin Observatory and the JWST NIRCam calibrations are AB-based. Offsets between Vega and AB magnitudes are small in the optical (V<sub>AB</sub> − V<sub>Vega</sub> ≈ 0.02) but substantial in the infrared (K<sub>AB</sub> − K<sub>Vega</sub> ≈ +1.85).</p>
+<h3>How many photons does a star deliver?</h3>
+<p>A star of V = 0 delivers a flux density of about 3.6 × 10⁻¹¹ W m⁻² nm⁻¹ at 550 nm, about 1000 photons per second per square centimetre per ångström, or roughly 9 × 10⁹ photons per second per square metre through the 88-nm-wide V band above the atmosphere. Each additional 5 magnitudes divides this by 100. These numbers, combined with collecting area and efficiency, determine the signal in every observation (Lesson 9).</p>
+<h3>Atmospheric extinction and calibration</h3>
+<p>Starlight is dimmed by scattering and absorption in the atmosphere by an amount proportional to the path length, expressed as the airmass X ≈ sec z for zenith distance z up to about 60° (with small corrections beyond). The observed magnitude is</p>
+<pre class="math">m(X) = m₀ + k<sub>λ</sub>X</pre>
+<p>where m₀ is the magnitude above the atmosphere and k<sub>λ</sub> the extinction coefficient. At a good site k<sub>V</sub> is typically 0.1–0.2 mag per airmass, rising steeply in the blue and ultraviolet (k<sub>U</sub> ≈ 0.4–0.6) because of Rayleigh scattering and ozone, and varying with aerosols, dust and volcanic activity. The classical (Bouguer) method observes standard stars over a range of airmasses on a photometric night and fits a straight line to find k and the instrumental zero point.</p>
+<h3>Photometry in practice</h3>
+<p>On images, flux is measured by aperture photometry, by fitting the point-spread function (essential in crowded fields) or by difference imaging. Differential photometry against comparison stars in the same field cancels most atmospheric effects. From space, Kepler (2009–2018) reached tens of parts per million over hours on bright stars, enough to detect the 84-ppm transit of an Earth-sized planet across a Sun-like star.</p>
+<p>Extended sources are described by surface brightness, in magnitudes per square arcsecond. Because both the flux and the solid angle of an extended object fall as 1/d², surface brightness is independent of distance in a static Euclidean universe; in an expanding universe it falls as (1 + z)⁴ (Tolman dimming), one reason distant galaxies are so hard to detect. The darkest ground-based skies reach about 21.5–22 V mag arcsec⁻², and the zodiacal light seen from orbit about 22.5–23, so space offers a modest gain in darkness but a large gain in resolution.</p>
+<div class="box turn"><p class="box-title">Exercise</p><ul class="steps"><li><span class="mk">(a)</span><div>Two stars differ by 7.5 magnitudes. What is their flux ratio?</div></li><li><span class="mk">(b)</span><div>A star has m = 12.30 at airmass 1.2 and m = 12.42 at airmass 2.0. Find the extinction coefficient and the magnitude above the atmosphere.</div></li><li><span class="mk">(c)</span><div>Using 9 × 10⁹ photons s⁻¹ m⁻² for V = 0, how many V-band photons per hour does a V = 25 galaxy deliver to an 8.2-m telescope (collecting area about 50 m² after the central obstruction) with 50 per cent overall throughput?</div></li><li><span class="mk">(d)</span><div>What is the AB magnitude of a source with f<sub>ν</sub> = 1 µJy?</div></li></ul><details><summary>Show solution</summary><div class="answers"><p><strong>Answers</strong>: (a) 10<sup>0.4 × 7.5</sup> = 10³ = 1000. (b) k = (12.42 − 12.30)/(2.0 − 1.2) = 0.15 mag per airmass; m₀ = 12.30 − 0.15 × 1.2 = 12.12. (c) The photon flux at V = 25 is 9 × 10⁹ × 10⁻¹⁰ = 0.9 photon s⁻¹ m⁻²; multiplying by 50 m² and 0.5 gives about 22 photons per second, or about 8 × 10⁴ per hour. Such a galaxy is easily detected in total counts; the difficulty is that the sky background is far brighter (Lesson 9). (d) m<sub>AB</sub> = −2.5 log₁₀(10⁻⁶ / 3631) = −2.5 × (−9.56) = 23.9.</p></div></details></div></article>
+  <nav class="pager" aria-label="Next and previous"><a class="btn ghost" href="lesson-5.html">← Lesson 5</a><a class="btn" href="lesson-7.html">Lesson 7 →</a></nav>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>Space Academy · Advanced Edition</p>
+    <p><a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top</a></p>
+  </div>
+</footer>
+<div id="page-version" aria-label="Page version" style="position:fixed;left:8px;bottom:6px;z-index:2147483647;pointer-events:none;font:700 11px/1 system-ui,sans-serif;letter-spacing:.5px;color:#fff;background:rgba(0,0,0,.45);padding:3px 7px;border-radius:6px;opacity:.8">V.1.5</div>
+<!-- WHATS-NEW:START -->
+<script src="../../whats-new.js" defer></script>
+<!-- WHATS-NEW:END -->
+</body>
+</html>

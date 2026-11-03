@@ -1,0 +1,11 @@
+{
+  "blurb": "Graduate course on exoplanets: detection methods, Kepler and TESS demographics, dynamics, interiors, atmospheres.",
+  "pics": [
+    { "img": "img/adult/exoplanets-1.png", "alt": "JWST NIRSpec transmission spectrum of WASP-39 b from 3 to 5.5 microns, with a strong carbon dioxide absorption peak near 4.3 microns", "caption": "Transmission spectrum of the hot Saturn WASP-39 b from a single JWST NIRSpec PRISM transit on 10 July 2022, plotted over an artist's impression. The rise near 4.3 μm, where the planet blocks more starlight, is the first unambiguous detection of carbon dioxide in an exoplanet atmosphere.",
+      "title": "Hot Gas Giant Exoplanet WASP-39 b (NIRSpec Transmission Spectrum).png", "page": "https://commons.wikimedia.org/wiki/File:Hot_Gas_Giant_Exoplanet_WASP-39_b_(NIRSpec_Transmission_Spectrum).png",
+      "license": "CC BY 2.0", "artist": "NASA, ESA, CSA, STScI (James Webb Space Telescope)" },
+    { "img": "img/adult/exoplanets-2.png", "alt": "Log-log scatter plot of exoplanet mass against orbital semi-major axis, coloured by discovery method, with Solar System planets marked for comparison", "caption": "Mass against semi-major axis for exoplanets known by September 2014, coloured by discovery method (radial velocity blue, transits green, direct imaging red, microlensing orange, timing yellow). The clusters of hot Jupiters, close-in small planets and distant giants reflect both real populations and each method's selection biases; Solar System planets are shown for reference.",
+      "title": "Exoplanet Period-Mass Scatter.png", "page": "https://commons.wikimedia.org/wiki/File:Exoplanet_Period-Mass_Scatter.png",
+      "license": "Public domain", "artist": "Aldaron" }
+  ]
+}

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lesson 4: Spectroscopy I — Kirchhoff's Laws and Atomic Spectra — Light and Telescopes (Advanced)</title>
+<meta name="description" content="Graduate course on light and telescopes: radiation, spectroscopy, photometry, optics, detectors, interferometry.">
+<link rel="stylesheet" href="../adult.css">
+</head>
+<body id="top" class="mode-adult">
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="../index.html">Space Academy · Advanced</a>
+    <nav class="site-nav" aria-label="Courses">
+      <a href="../index.html">Home</a>
+      <a href="../planets/index.html">Planetary Science</a>
+      <a href="../moon/index.html">Lunar Science</a>
+      <a href="../stars/index.html">Stellar Astrophysics</a>
+      <a href="../exoplanets/index.html">Exoplanets</a>
+      <a href="../blackholes/index.html">Black Holes</a>
+      <a href="../light/index.html" class="active">Light and Telescopes</a>
+      <a href="../cosmology/index.html">Galaxies and Cosmology</a>
+      <a href="../quiz.html">Assessment</a>
+    </nav>
+    <a class="mode-switch" href="../../index.html#home">Switch to kid mode</a>
+  </div>
+</header>
+
+<section class="hero topic-hero">
+  <div class="container">
+    <p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">Light and Telescopes</a> › Lesson 4</p>
+    <h1>Spectroscopy I — Kirchhoff's Laws and Atomic Spectra</h1>
+    <p class="kicker">Lesson 4 of 10</p>
+  </div>
+</section>
+
+<main class="container">
+  <nav class="part-nav" aria-label="Parts of this course"><a href="index.html" title="Overview">Overview</a><a href="lesson-1.html" title="Lesson 1: The Nature of Light — Waves, Photons and the Speed of Light">1</a><a href="lesson-2.html" title="Lesson 2: The Electromagnetic Spectrum and the Atmospheric Windows">2</a><a href="lesson-3.html" title="Lesson 3: Blackbody Radiation — Planck, Wien and Stefan–Boltzmann">3</a><a href="lesson-4.html" class="here" aria-current="page" title="Lesson 4: Spectroscopy I — Kirchhoff's Laws and Atomic Spectra">4</a><a href="lesson-5.html" title="Lesson 5: Spectroscopy II — Doppler Shifts, Line Broadening and the Zeeman Effect">5</a><a href="lesson-6.html" title="Lesson 6: Magnitudes and Photometry">6</a><a href="lesson-7.html" title="Lesson 7: Telescopes and Optics">7</a><a href="lesson-8.html" title="Lesson 8: Seeing, Adaptive Optics and Space Telescopes">8</a><a href="lesson-9.html" title="Lesson 9: Detectors and the Signal-to-Noise Ratio">9</a><a href="lesson-10.html" title="Lesson 10: Interferometry, Radio Astronomy and Multi-Messenger Astronomy">10</a><a href="case-studies.html" title="Case Studies">Case studies</a><a href="references.html" title="References">References</a></nav>
+  <article class="lesson"><div class="box key"><p class="box-title">Key idea of this section</p><pre class="math">1/λ = R<sub>H</sub> (1/n₁² − 1/n₂²)          n<sub>j</sub>/n<sub>i</sub> = (g<sub>j</sub>/g<sub>i</sub>) e<sup>−(E<sub>j</sub> − E<sub>i</sub>)/k<sub>B</sub>T</sup></pre></div>
+<h3>Kirchhoff's three laws of spectroscopy</h3>
+<p>Working with Robert Bunsen at Heidelberg in 1859–1860, Kirchhoff established the empirical rules that underpin astronomical spectroscopy. In their usual textbook form: a hot, dense body (solid, liquid or optically thick gas) produces a continuous spectrum; a hot, low-density gas produces an emission-line spectrum, with lines at wavelengths characteristic of its chemical composition; and a cooler, low-density gas in front of a hotter continuous source produces an absorption-line spectrum, dark lines at the same characteristic wavelengths. The dark lines that Joseph von Fraunhofer had mapped in the solar spectrum in 1814 (Case Study 2) could therefore be read as a chemical analysis of the Sun's atmosphere.</p>
+<p>The physical basis is the radiative transfer equation along a ray, dI<sub>ν</sub>/dτ<sub>ν</sub> = −I<sub>ν</sub> + S<sub>ν</sub>, where τ<sub>ν</sub> is the optical depth and S<sub>ν</sub> the source function (equal to B<sub>ν</sub>(T) in local thermodynamic equilibrium). For a uniform slab its solution is I<sub>ν</sub> = I<sub>ν</sub>(0) e<sup>−τ<sub>ν</sub></sup> + S<sub>ν</sub>(1 − e<sup>−τ<sub>ν</sub></sup>). An optically thick slab (τ ≫ 1) emits the Planck function regardless of composition; an optically thin slab with no background emits only where τ<sub>ν</sub> is large, that is, at line wavelengths; and a slab in front of a brighter background produces absorption lines when S<sub>ν</sub> is smaller than I<sub>ν</sub>(0). Kirchhoff's three laws are therefore three limits of one equation, and in a stellar atmosphere, where temperature falls outwards, absorption lines form because line photons escape from higher, cooler layers than continuum photons.</p>
+<h3>Energy levels and the hydrogen spectrum</h3>
+<p>Lines arise from transitions between discrete energy levels. In 1885 Johann Balmer found that the visible lines of hydrogen obey a simple formula, generalised by Johannes Rydberg in 1888 and explained by Niels Bohr's 1913 model, in which the levels of hydrogen have energies E<sub>n</sub> = −13.6 eV / n². A transition from an upper level n₂ to a lower level n₁ emits a photon with</p>
+<pre class="math">1/λ = R<sub>H</sub> (1/n₁² − 1/n₂²)          R<sub>H</sub> = 1.09678 × 10⁷ m⁻¹</pre>
+<p>The Rydberg constant for hydrogen is slightly smaller than R<sub>∞</sub> = 1.0973732 × 10⁷ m⁻¹ because of the finite mass of the proton. Series are named by their lower level: Lyman (n₁ = 1, ultraviolet), Balmer (n₁ = 2, visible), Paschen (n₁ = 3, near-infrared), Brackett (n₁ = 4) and so on. The principal Balmer lines are:</p>
+<pre class="math">Line    Transition    λ (air)      λ (vacuum)
+Hα      3 → 2         656.28 nm    656.46 nm
+Hβ      4 → 2         486.13 nm    486.27 nm
+Hγ      5 → 2         434.05 nm    434.17 nm
+Hδ      6 → 2         410.17 nm    410.29 nm
+limit   ∞ → 2         364.6 nm     364.7 nm</pre>
+<p>Lyman α at 121.57 nm, intrinsically the strongest hydrogen line, lies in the ultraviolet and is observable from the ground only when redshifted beyond about 310 nm, that is for redshifts z ≳ 1.55. Beyond each series limit the spectrum shows a continuum of bound–free absorption; the Lyman limit at 91.2 nm makes neutral hydrogen opaque to ionising radiation.</p>
+<h3>Selection rules, forbidden lines and molecular bands</h3>
+<p>Electric-dipole transitions obey selection rules (in particular, the orbital angular momentum of the electron changes by ±1 and the parity changes). Transitions that violate them can still occur by magnetic-dipole or electric-quadrupole processes, but with transition probabilities millions of times smaller. Such &quot;forbidden&quot; lines, written in square brackets such as [O III] 500.7 nm, are suppressed by collisions in laboratory gases but become prominent in low-density nebulae where an excited ion waits seconds to minutes before radiating. Ira Bowen identified the green &quot;nebulium&quot; lines as forbidden [O III] in 1927. Forbidden-line ratios measure electron densities and temperatures in nebulae. The 21-cm line of neutral hydrogen, a hyperfine transition with a lifetime of about 11 million years, is the extreme example; predicted by Hendrik van de Hulst in 1944 and detected by Harold Ewen and Edward Purcell in 1951, it maps cold hydrogen throughout the Galaxy and beyond.</p>
+<p>Molecules add vibrational and rotational levels. Rotational transitions of CO (the J = 1 → 0 line at 115.27 GHz) are the standard tracer of molecular gas, and more than 300 molecular species have now been identified in interstellar and circumstellar space. TiO bands dominate the optical spectra of M stars, and water, methane and carbon dioxide bands the infrared spectra of planets, brown dwarfs and exoplanet atmospheres.</p>
+<h3>Excitation and ionisation: Boltzmann and Saha</h3>
+<p>Line strengths depend on how many atoms are in the right state. In local thermodynamic equilibrium the populations of levels i and j follow the Boltzmann distribution, and the ratio of successive ionisation stages follows the Saha equation,</p>
+<pre class="math">n<sub>j</sub>/n<sub>i</sub> = (g<sub>j</sub>/g<sub>i</sub>) exp[−(E<sub>j</sub> − E<sub>i</sub>) / k<sub>B</sub>T]
+n<sub>II</sub> n<sub>e</sub> / n<sub>I</sub> = (2 U<sub>II</sub>/U<sub>I</sub>) (2πm<sub>e</sub>k<sub>B</sub>T/h²)<sup>3/2</sup> exp(−χ / k<sub>B</sub>T)</pre>
+<p>where g are statistical weights, U partition functions and χ the ionisation energy. Balmer lines need hydrogen atoms in the n = 2 level, 10.2 eV above the ground state, which requires temperatures near 10,000 K; at much higher temperatures hydrogen becomes almost fully ionised. The Balmer lines therefore peak in strength in A0 stars (T<sub>eff</sub> ≈ 9500–10,000 K) and weaken in both hotter and cooler stars. This interplay explains the Harvard spectral sequence O B A F G K M as a temperature sequence, and in 1925 Cecilia Payne used the Saha equation to show that hydrogen and helium are by far the most abundant elements in stellar atmospheres, overturning the belief that stars had roughly Earth-like compositions.</p>
+<div class="box turn"><p class="box-title">Exercise</p><ul class="steps"><li><span class="mk">(a)</span><div>Using R<sub>H</sub> = 1.09678 × 10⁷ m⁻¹, compute the vacuum wavelengths of Hα, Lyman α and the Balmer limit.</div></li><li><span class="mk">(b)</span><div>At what redshift does Lyman α (121.57 nm) reach the 310-nm atmospheric cut-off, and where would it appear for a galaxy at z = 6?</div></li><li><span class="mk">(c)</span><div>Find the ratio of hydrogen atoms in n = 2 to n = 1 (g<sub>n</sub> = 2n², energy difference 10.20 eV) at T = 10,000 K, ignoring ionisation.</div></li></ul><details><summary>Show solution</summary><div class="answers"><p><strong>Answers</strong>: (a) Hα: 1/λ = 1.09678 × 10⁷ × (1/4 − 1/9) = 1.5233 × 10⁶ m⁻¹, λ = 656.5 nm. Lyman α: 1/λ = 1.09678 × 10⁷ × 3/4, λ = 121.6 nm. Balmer limit: λ = 4/R<sub>H</sub> = 364.7 nm. (b) 1 + z = 310/121.57 = 2.55, so z ≈ 1.55; at z = 6, λ = 7 × 121.57 = 851 nm, in the near-infrared. (c) n₂/n₁ = (8/2) exp(−10.20 / 0.8617) = 4 × e<sup>−11.84</sup> = 4 × 7.2 × 10⁻⁶ = 2.9 × 10⁻⁵, using k<sub>B</sub>T = 0.8617 eV. Even at 10,000 K only about 3 atoms in 100,000 are in the n = 2 level, yet that is enough to make the Balmer lines strong.</p></div></details></div></article>
+  <nav class="pager" aria-label="Next and previous"><a class="btn ghost" href="lesson-3.html">← Lesson 3</a><a class="btn" href="lesson-5.html">Lesson 5 →</a></nav>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>Space Academy · Advanced Edition</p>
+    <p><a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top</a></p>
+  </div>
+</footer>
+<div id="page-version" aria-label="Page version" style="position:fixed;left:8px;bottom:6px;z-index:2147483647;pointer-events:none;font:700 11px/1 system-ui,sans-serif;letter-spacing:.5px;color:#fff;background:rgba(0,0,0,.45);padding:3px 7px;border-radius:6px;opacity:.8">V.1.5</div>
+<!-- WHATS-NEW:START -->
+<script src="../../whats-new.js" defer></script>
+<!-- WHATS-NEW:END -->
+</body>
+</html>

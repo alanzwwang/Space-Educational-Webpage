@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lesson 9: Exoplanet Atmospheres — Transmission, Emission and JWST — Exoplanets (Advanced)</title>
+<meta name="description" content="Graduate course on exoplanets: detection methods, Kepler and TESS demographics, dynamics, interiors, atmospheres.">
+<link rel="stylesheet" href="../adult.css">
+</head>
+<body id="top" class="mode-adult">
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="../index.html">Space Academy · Advanced</a>
+    <nav class="site-nav" aria-label="Courses">
+      <a href="../index.html">Home</a>
+      <a href="../planets/index.html">Planetary Science</a>
+      <a href="../moon/index.html">Lunar Science</a>
+      <a href="../stars/index.html">Stellar Astrophysics</a>
+      <a href="../exoplanets/index.html" class="active">Exoplanets</a>
+      <a href="../blackholes/index.html">Black Holes</a>
+      <a href="../light/index.html">Light and Telescopes</a>
+      <a href="../cosmology/index.html">Galaxies and Cosmology</a>
+      <a href="../quiz.html">Assessment</a>
+    </nav>
+    <a class="mode-switch" href="../../index.html#planets">Switch to kid mode</a>
+  </div>
+</header>
+
+<section class="hero topic-hero">
+  <div class="container">
+    <p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">Exoplanets</a> › Lesson 9</p>
+    <h1>Exoplanet Atmospheres — Transmission, Emission and JWST</h1>
+    <p class="kicker">Lesson 9 of 10</p>
+  </div>
+</section>
+
+<main class="container">
+  <nav class="part-nav" aria-label="Parts of this course"><a href="index.html" title="Overview">Overview</a><a href="lesson-1.html" title="Lesson 1: The Exoplanet Problem — Orbits, Signals and Scales">1</a><a href="lesson-2.html" title="Lesson 2: Radial Velocities and the Mass Function">2</a><a href="lesson-3.html" title="Lesson 3: Transits — Geometry, Light Curves and False Positives">3</a><a href="lesson-4.html" title="Lesson 4: Timing, Microlensing, Direct Imaging and Astrometry">4</a><a href="lesson-5.html" title="Lesson 5: Kepler, TESS and Planet Occurrence Rates">5</a><a href="lesson-6.html" title="Lesson 6: Planet Populations — Hot Jupiters, Sub-Neptunes, Radius Valley">6</a><a href="lesson-7.html" title="Lesson 7: Multi-planet Systems, Stability and Resonances">7</a><a href="lesson-8.html" title="Lesson 8: Mass–Radius Relations and Interior Composition">8</a><a href="lesson-9.html" class="here" aria-current="page" title="Lesson 9: Exoplanet Atmospheres — Transmission, Emission and JWST">9</a><a href="lesson-10.html" title="Lesson 10: Habitable Zones, Biosignatures and the Road Ahead">10</a><a href="case-studies.html" title="Case Studies">Case studies</a><a href="references.html" title="References">References</a></nav>
+  <article class="lesson"><div class="box key"><p class="box-title">Key idea of this section</p><pre class="math">H = k<sub>B</sub> T / (μ m<sub>H</sub> g)          Δδ ≈ 2 N<sub>H</sub> H R<sub>p</sub> / R<sub>*</sub>²          δ<sub>ecl</sub> ≈ (R<sub>p</sub>/R<sub>*</sub>)² B<sub>λ</sub>(T<sub>p</sub>) / B<sub>λ</sub>(T<sub>*</sub>)</pre></div>
+<h3>Equilibrium temperature</h3>
+<p>The temperature scale of a planet is set by the stellar flux it absorbs. For Bond albedo A<sub>B</sub> and a redistribution factor f (f = 1/4 for uniform redistribution of heat over the whole sphere, f = 2/3 for an instantly re-radiating dayside with no redistribution, following Seager's convention),</p>
+<pre class="math">T<sub>eq</sub> = T<sub>*</sub> √(R<sub>*</sub> / a) [f (1 − A<sub>B</sub>)]<sup>1/4</sup></pre>
+<p>which for f = 1/4 reduces to T<sub>*</sub>√(R<sub>*</sub>/2a)(1 − A<sub>B</sub>)<sup>1/4</sup>. The Earth with A<sub>B</sub> = 0.30 gives 255 K; the actual mean surface temperature of about 288 K reflects the greenhouse effect. Hot Jupiters reach 1,000–2,500 K, the hottest ultra-hot Jupiters exceeding 4,000 K on the dayside, where molecules dissociate and H⁻ dominates the continuum opacity.</p>
+<h3>Transmission spectroscopy</h3>
+<p>During transit a small fraction of starlight filters through the planet's terminator. Where the atmosphere is more opaque — in the cores of absorption lines and bands — the planet appears larger. The characteristic size of features is set by the pressure scale height H; a strong feature spans a few scale heights, so the change in transit depth is roughly</p>
+<pre class="math">Δδ ≈ 2 N<sub>H</sub> H R<sub>p</sub> / R<sub>*</sub>²          (N<sub>H</sub> ≈ 1–5 for strong bands, depending on clouds)</pre>
+<p>Transmission therefore favours hot, low-gravity, hydrogen-rich planets (large H) around small stars (small R<sub>*</sub>). A Saturn-mass hot planet such as WASP-39 b has H of about 900 km and features of several hundred ppm; the Earth seen in transit across the Sun, with H ≈ 8.5 km and μ = 29, would show features of only about 1 ppm or less. The mean molecular weight μ enters directly, so the amplitude of features is itself diagnostic: a flat spectrum may indicate either a high-μ atmosphere (water, CO₂, N₂) or high-altitude clouds and hazes. The prototype of the cloud problem is GJ 1214 b, a sub-Neptune whose transmission spectrum was found to be featureless with HST (Kreidberg et al. 2014), implying aerosols at very low pressures.</p>
+<p>Refraction limits how deep the transmission probe reaches in dense atmospheres; stellar heterogeneity — unocculted starspots and faculae, which change the effective stellar spectrum behind the planet — produces spurious features, a serious problem for M dwarfs (the &quot;transit light source effect&quot;); and the interpretation depends on atmospheric retrievals, Bayesian inversions with forward models of chemistry, temperature and clouds whose assumptions must be tested.</p>
+<h3>Emission, phase curves and high-resolution spectroscopy</h3>
+<p>At secondary eclipse the planet's emission disappears, and the depth gives the dayside spectrum. In the Rayleigh–Jeans limit δ<sub>ecl</sub> ≈ (R<sub>p</sub>/R<sub>*</sub>)² T<sub>p</sub>/T<sub>*</sub>, but at near-infrared wavelengths the Planck function must be used. Emission spectra constrain the vertical temperature profile: absorption features imply temperature decreasing with height, and emission features a thermal inversion, which is found in ultra-hot Jupiters where optical absorbers such as TiO, VO, metals and H⁻ heat the upper atmosphere. Thermal phase curves measure day–night contrasts and the efficiency of heat transport; for a rocky planet with no atmosphere the dayside should approach the f = 2/3 limit and the nightside should be cold, a signature exploited by JWST to test whether planets around M dwarfs retain atmospheres.</p>
+<p>High-resolution spectroscopy (R ≈ 25,000–100,000) on large ground-based telescopes resolves individual molecular lines and separates the planet's spectrum from the star's and from telluric lines by its changing Doppler shift along the orbit. Snellen et al. (2010) detected carbon monoxide in HD 209458 b in this way and measured a blueshift of about 2 km s⁻¹ interpreted as day-to-night winds.</p>
+<h3>Escaping atmospheres</h3>
+<p>Hydrogen escaping from hot planets can be seen in transit in Lyman-α (Vidal-Madjar et al. 2003, for HD 209458 b) and in the metastable helium triplet at 1083 nm, observable from the ground (first detected in WASP-107 b in 2018). Absorption depths of tens of per cent in Lyman-α, far larger than the planet's disc, show that the escaping gas forms an extended exosphere or tail.</p>
+<h3>The JWST era</h3>
+<p>JWST, launched on 25 December 2021, has transformed atmospheric characterisation through continuous coverage from 0.6 to beyond 12 μm with four instruments (NIRISS, NIRSpec, NIRCam and MIRI) and much higher precision than earlier facilities. Its early results include CO₂ and photochemical SO₂ in WASP-39 b, carbon-bearing molecules in temperate sub-Neptunes such as K2-18 b, and thermal emission from rocky M-dwarf planets including TRAPPIST-1 b and c (Case Studies). A pattern emerging from rocky-planet observations is that the hottest planets around M dwarfs mostly look like bare rock or have at most thin atmospheres, consistent with the idea of a &quot;cosmic shoreline&quot; separating planets that retain atmospheres from those that lose them, as a function of irradiation and escape velocity. Whether temperate rocky planets around M dwarfs have atmospheres is among the most important open questions, and is the subject of large dedicated JWST programmes.</p>
+<div class="box turn"><p class="box-title">Exercise</p><ul class="steps"><li><span class="mk">(a)</span><div>WASP-39 b has a mass of about 0.28 M<sub>J</sub>, a radius of about 1.27 R<sub>J</sub>, an equilibrium temperature of about 1,100 K and a host star of 0.94 R☉. Compute g, H (μ = 2.3) and the change in transit depth corresponding to one scale height.</div></li><li><span class="mk">(b)</span><div>Compute the secondary eclipse depth at 4.5 μm of a hot Jupiter with (R<sub>p</sub>/R<sub>*</sub>)² = 0.01, T<sub>p</sub> = 1,500 K and T<sub>*</sub> = 6,000 K, using the Planck function, and compare with the Rayleigh–Jeans estimate.</div></li><li><span class="mk">(c)</span><div>TRAPPIST-1 b orbits at 0.01154 au from a 2,566 K star of 0.119 R☉. What dayside temperature would a bare, dark rock with no heat redistribution have (f = 2/3, A<sub>B</sub> = 0)? JWST measured about 500 K at 15 μm. What does this suggest?</div></li></ul><details><summary>Show solution</summary><div class="answers"><p><strong>Answers</strong>: (a) g = G M<sub>p</sub>/R<sub>p</sub>² = 6.674 × 10⁻¹¹ × 5.31 × 10²⁶ / (9.08 × 10⁷)² = 4.3 m s⁻². H = k<sub>B</sub>T/(μ m<sub>H</sub> g) = 1.381 × 10⁻²³ × 1100 / (2.3 × 1.674 × 10⁻²⁷ × 4.3) = 9.2 × 10⁵ m ≈ 920 km. One scale height changes the depth by 2HR<sub>p</sub>/R<sub>*</sub>² = 2 × 9.2 × 10⁵ × 9.08 × 10⁷ / (6.54 × 10⁸)² = 3.9 × 10⁻⁴, about 390 ppm, on a total transit depth of about 1.9 per cent: features spanning a few scale heights reach 1,000 ppm, large for JWST. (b) At 4.5 μm hc/λk<sub>B</sub> = 3,198 K, so B(1500)/B(6000) = (e<sup>0.533</sup> − 1)/(e<sup>2.132</sup> − 1) = 0.704/7.43 = 0.0948, and δ<sub>ecl</sub> ≈ 0.01 × 0.0948 = 950 ppm. The Rayleigh–Jeans estimate, 0.01 × 1500/6000 = 2,500 ppm, is more than twice too large because 4.5 μm is far from the Rayleigh–Jeans regime for a 6,000 K star. (c) T = T<sub>*</sub>√(R<sub>*</sub>/a)(2/3)<sup>1/4</sup> = 2566 × √(8.29 × 10⁷ / 1.726 × 10⁹) × 0.904 = 2566 × 0.219 × 0.904 ≈ 508 K. The measured value is consistent with this maximum, implying little or no heat redistribution and hence no thick atmosphere, as concluded by Greene et al. (2023); a thin atmosphere or one of particular composition cannot be fully excluded with a single photometric band, and the stellar spectrum of an ultracool dwarf at 15 μm is not a blackbody, which complicates the conversion from eclipse depth to temperature.</p></div></details></div></article>
+  <nav class="pager" aria-label="Next and previous"><a class="btn ghost" href="lesson-8.html">← Lesson 8</a><a class="btn" href="lesson-10.html">Lesson 10 →</a></nav>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>Space Academy · Advanced Edition</p>
+    <p><a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top</a></p>
+  </div>
+</footer>
+<div id="page-version" aria-label="Page version" style="position:fixed;left:8px;bottom:6px;z-index:2147483647;pointer-events:none;font:700 11px/1 system-ui,sans-serif;letter-spacing:.5px;color:#fff;background:rgba(0,0,0,.45);padding:3px 7px;border-radius:6px;opacity:.8">V.1.5</div>
+<!-- WHATS-NEW:START -->
+<script src="../../whats-new.js" defer></script>
+<!-- WHATS-NEW:END -->
+</body>
+</html>

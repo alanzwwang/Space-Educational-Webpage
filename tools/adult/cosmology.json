@@ -1,0 +1,11 @@
+{
+  "blurb": "Graduate course on galaxies and cosmology: Milky Way, dark matter, distance ladder, expansion, CMB, inflation.",
+  "pics": [
+    { "img": "img/adult/cosmology-1.png", "alt": "Edwin Hubble's 1929 plot of radial velocity against distance for nearby galaxies, with two fitted straight lines", "caption": "Hubble's original velocity–distance diagram (PNAS, 1929): galaxy recession velocities in km/s against distances out to 2 × 10⁶ parsecs. Black discs and the solid line treat galaxies individually; open circles and the dashed line combine them into groups. The slope, about 500 km/s/Mpc, was some seven times too large because of calibration errors in the distances.",
+      "title": "Edwin Hubble velocity-distance relation 1929.png", "page": "https://commons.wikimedia.org/wiki/File:Edwin_Hubble_velocity-distance_relation_1929.png",
+      "license": "Public domain", "artist": "Edwin Hubble" },
+    { "img": "img/adult/cosmology-2.jpg", "alt": "Composite image of the Bullet Cluster 1E 0657-56 with pink X-ray-emitting gas between two blue concentrations of lensing mass", "caption": "The Bullet Cluster (1E 0657−56), two colliding galaxy clusters at z ≈ 0.3. Pink shows hot gas imaged in X-rays by Chandra; blue shows the total mass reconstructed from gravitational lensing, which lies with the galaxies and not with the gas that holds most of the ordinary matter.",
+      "title": "1e0657 scale.jpg", "page": "https://commons.wikimedia.org/wiki/File:1e0657_scale.jpg",
+      "license": "Public domain", "artist": "X-ray: NASA/CXC/CfA/M. Markevitch et al.; optical: NASA/STScI, Magellan/U. Arizona/D. Clowe et al.; lensing map: NASA/STScI, ESO WFI, Magellan/U. Arizona/D. Clowe et al." }
+  ]
+}

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lesson 5: Spectroscopy II — Doppler Shifts, Line Broadening and the Zeeman Effect — Light and Telescopes (Advanced)</title>
+<meta name="description" content="Graduate course on light and telescopes: radiation, spectroscopy, photometry, optics, detectors, interferometry.">
+<link rel="stylesheet" href="../adult.css">
+</head>
+<body id="top" class="mode-adult">
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="../index.html">Space Academy · Advanced</a>
+    <nav class="site-nav" aria-label="Courses">
+      <a href="../index.html">Home</a>
+      <a href="../planets/index.html">Planetary Science</a>
+      <a href="../moon/index.html">Lunar Science</a>
+      <a href="../stars/index.html">Stellar Astrophysics</a>
+      <a href="../exoplanets/index.html">Exoplanets</a>
+      <a href="../blackholes/index.html">Black Holes</a>
+      <a href="../light/index.html" class="active">Light and Telescopes</a>
+      <a href="../cosmology/index.html">Galaxies and Cosmology</a>
+      <a href="../quiz.html">Assessment</a>
+    </nav>
+    <a class="mode-switch" href="../../index.html#home">Switch to kid mode</a>
+  </div>
+</header>
+
+<section class="hero topic-hero">
+  <div class="container">
+    <p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">Light and Telescopes</a> › Lesson 5</p>
+    <h1>Spectroscopy II — Doppler Shifts, Line Broadening and the Zeeman Effect</h1>
+    <p class="kicker">Lesson 5 of 10</p>
+  </div>
+</section>
+
+<main class="container">
+  <nav class="part-nav" aria-label="Parts of this course"><a href="index.html" title="Overview">Overview</a><a href="lesson-1.html" title="Lesson 1: The Nature of Light — Waves, Photons and the Speed of Light">1</a><a href="lesson-2.html" title="Lesson 2: The Electromagnetic Spectrum and the Atmospheric Windows">2</a><a href="lesson-3.html" title="Lesson 3: Blackbody Radiation — Planck, Wien and Stefan–Boltzmann">3</a><a href="lesson-4.html" title="Lesson 4: Spectroscopy I — Kirchhoff's Laws and Atomic Spectra">4</a><a href="lesson-5.html" class="here" aria-current="page" title="Lesson 5: Spectroscopy II — Doppler Shifts, Line Broadening and the Zeeman Effect">5</a><a href="lesson-6.html" title="Lesson 6: Magnitudes and Photometry">6</a><a href="lesson-7.html" title="Lesson 7: Telescopes and Optics">7</a><a href="lesson-8.html" title="Lesson 8: Seeing, Adaptive Optics and Space Telescopes">8</a><a href="lesson-9.html" title="Lesson 9: Detectors and the Signal-to-Noise Ratio">9</a><a href="lesson-10.html" title="Lesson 10: Interferometry, Radio Astronomy and Multi-Messenger Astronomy">10</a><a href="case-studies.html" title="Case Studies">Case studies</a><a href="references.html" title="References">References</a></nav>
+  <article class="lesson"><div class="box key"><p class="box-title">Key idea of this section</p><pre class="math">z = (λ<sub>obs</sub> − λ<sub>emit</sub>) / λ<sub>emit</sub> ≈ v<sub>r</sub>/c          Δλ<sub>FWHM</sub> = (λ/c) √(8 ln2 · k<sub>B</sub>T/m)          Δλ<sub>B</sub> ∝ g λ² B</pre></div>
+<h3>The Doppler effect and radial velocities</h3>
+<p>Christian Doppler proposed in 1842 that the observed frequency of a wave depends on the relative motion of source and observer, and Fizeau independently pointed out in 1848 that the shift should be visible in spectral lines. For a source receding at radial velocity v<sub>r</sub> ≪ c, a line emitted at λ<sub>emit</sub> is observed at</p>
+<pre class="math">λ<sub>obs</sub> = λ<sub>emit</sub>(1 + v<sub>r</sub>/c)          z ≡ Δλ/λ ≈ v<sub>r</sub>/c</pre>
+<p>Reliable stellar radial velocities came with photographic spectroscopy (Hermann Vogel at Potsdam, from 1888). For speeds approaching c the special-relativistic formula is</p>
+<pre class="math">1 + z = √[(1 + β)/(1 − β)]          β = v<sub>r</sub>/c</pre>
+<p>which includes the time dilation of the moving source; even purely transverse motion produces a redshift 1 + z = γ. Redshifts of distant galaxies are not Doppler shifts in this sense but the stretching of wavelengths by cosmic expansion, 1 + z = a(t<sub>obs</sub>)/a(t<sub>emit</sub>), where a is the scale factor. Vesto Slipher measured large redshifts of spiral nebulae at Lowell Observatory between 1912 and 1917, and Edwin Hubble combined such velocities with distances in 1929 to establish the velocity–distance relation, v ≈ H₀d, now understood as a consequence of expansion. The most distant spectroscopically confirmed galaxies observed by JWST lie beyond z = 14, seen when the Universe was less than 300 million years old.</p>
+<h3>Precision radial velocities</h3>
+<p>Radial velocity measurement has become an exquisitely precise technique. A planet of mass M<sub>p</sub> on a circular orbit of period P around a star of mass M<sub>*</sub> makes the star wobble with semi-amplitude</p>
+<pre class="math">K = (2πG/P)<sup>1/3</sup> · M<sub>p</sub> sin i / (M<sub>*</sub> + M<sub>p</sub>)<sup>2/3</sup></pre>
+<p>Jupiter induces K ≈ 12.5 m s⁻¹ on the Sun; the Earth only 9 cm s⁻¹. Michel Mayor and Didier Queloz announced 51 Pegasi b in 1995 from a 4.23-day oscillation with K ≈ 56–59 m s⁻¹, implying a planet of at least about half a Jupiter mass at only 0.05 au. Reaching such precision requires stabilised spectrographs and an exact wavelength reference (an iodine cell, a thorium–argon lamp or a laser frequency comb). A shift of 1 m s⁻¹ corresponds to Δλ/λ = 3.3 × 10⁻⁹, a few thousandths of a pixel on the detector. HARPS (2003) reached below 1 m s⁻¹, and ESPRESSO on the VLT has demonstrated precision of a few tens of cm s⁻¹ on short timescales; the practical limit for detecting Earth analogues is now stellar &quot;jitter&quot; from granulation, oscillations and magnetic activity rather than the instruments.</p>
+<h3>Mechanisms of line broadening</h3>
+<p>No spectral line is infinitely narrow, and the line profile carries information about the physical conditions where it forms. Three classes of mechanism dominate.</p>
+<p>Natural (radiation) broadening follows from the finite lifetime of the levels involved: the energy uncertainty ΔE ≈ ħ/Δt gives a Lorentzian profile of full width Δν = (Γ<sub>upper</sub> + Γ<sub>lower</sub>)/2π, where Γ are the total decay rates. It is tiny for optical lines but its Lorentzian wings matter for very strong lines such as Lyman α.</p>
+<p>Thermal Doppler broadening arises because atoms have a Maxwellian distribution of line-of-sight velocities with dispersion σ<sub>v</sub> = √(k<sub>B</sub>T/m). The result is a Gaussian profile with full width at half maximum</p>
+<pre class="math">Δλ<sub>FWHM</sub> = (λ/c) √(8 ln 2 · k<sub>B</sub>T / m) = 2.355 (λ/c) σ<sub>v</sub></pre>
+<p>Unresolved turbulent motions (&quot;microturbulence&quot;) add in quadrature; comparing lines of light and heavy elements separates thermal from turbulent broadening.</p>
+<p>Pressure (collisional) broadening arises when nearby particles perturb the emitting atom. For hydrogen in hot stellar atmospheres the dominant process is the linear Stark effect due to the electric fields of nearby ions and electrons; for metal lines in cool stars, van der Waals interactions with neutral hydrogen dominate. Pressure broadening produces Lorentzian wings whose width grows with density, so the wings of strong lines measure surface gravity: the Balmer lines of white dwarfs (log g ≈ 8 in cgs units) are tens of nanometres wide, whereas those of supergiants are narrow.</p>
+<p>A Gaussian core with Lorentzian wings is a Voigt profile. Bulk motions add further broadening: rotation spreads a line over ±v sin i, winds produce P Cygni profiles, and accretion discs give double-peaked lines.</p>
+<h3>The Zeeman effect and astrophysical magnetic fields</h3>
+<p>In 1896 Pieter Zeeman observed that sodium lines broaden and split in a magnetic field; Hendrik Lorentz explained the effect, and the two shared the 1902 Nobel Prize in Physics. In a field B, a level with total angular momentum quantum number J splits into 2J + 1 sublevels separated in energy by gμ<sub>B</sub>B, where μ<sub>B</sub> = 9.274 × 10⁻²⁴ J T⁻¹ is the Bohr magneton and g the Landé factor. In the simplest (normal or triplet) case a line splits into an unshifted π component and two σ components displaced by</p>
+<pre class="math">Δλ<sub>B</sub> = eλ²gB / (4πm<sub>e</sub>c) ≈ 4.67 × 10⁻¹³ g λ² B          (Δλ and λ in Å, B in gauss)</pre>
+<p>The σ components are circularly polarised in opposite senses when viewed along the field and linearly polarised when viewed across it. Because Δλ<sub>B</sub> grows as λ² while the Doppler width grows only as λ, Zeeman splitting is easier to measure in the infrared. In 1908 George Ellery Hale used the Zeeman effect to discover kilogauss magnetic fields in sunspots, the first detection of a magnetic field beyond the Earth. Today spectropolarimetry maps the solar field continuously, and Zeeman–Doppler imaging reconstructs magnetic maps of rotating stars. In the radio, Zeeman splitting of the 21-cm and OH lines measures microgauss fields in interstellar clouds.</p>
+<div class="box turn"><p class="box-title">Exercise</p><ul class="steps"><li><span class="mk">(a)</span><div>Hα (656.28 nm) is observed at 656.50 nm in a star. What is its radial velocity?</div></li><li><span class="mk">(b)</span><div>Calculate the thermal velocity dispersion, the FWHM in km s⁻¹ and the FWHM in nm of Hα in gas at 10,000 K (m<sub>H</sub> = 1.674 × 10⁻²⁷ kg).</div></li><li><span class="mk">(c)</span><div>Find the σ-component displacement of the Fe I 630.25-nm line (g = 2.5) in a 3000-G sunspot, and compare it with the thermal FWHM of iron (m = 55.85 u) at 5800 K.</div></li><li><span class="mk">(d)</span><div>What velocity does z = 1 correspond to under the special-relativistic Doppler formula, and why is this not the physical recession velocity of a galaxy at z = 1?</div></li></ul><details><summary>Show solution</summary><div class="answers"><p><strong>Answers</strong>: (a) v<sub>r</sub> = c Δλ/λ = 2.998 × 10⁵ × 0.22/656.28 = +100 km s⁻¹ (receding). (b) σ<sub>v</sub> = √(1.381 × 10⁻²³ × 10⁴ / 1.674 × 10⁻²⁷) = 9.08 km s⁻¹; FWHM = 2.355 × 9.08 = 21.4 km s⁻¹; Δλ = 656.28 × 21.4 / 2.998 × 10⁵ = 0.047 nm. (c) Δλ<sub>B</sub> = 4.67 × 10⁻¹³ × 2.5 × 6302.5² × 3000 = 0.139 Å = 13.9 pm. For iron, σ<sub>v</sub> = √(k<sub>B</sub> × 5800 / (55.85 × 1.661 × 10⁻²⁷)) = 0.93 km s⁻¹, so the FWHM is 2.19 km s⁻¹, or 4.6 pm at 630.25 nm. The Zeeman displacement is about three times the thermal width, which is why this line is a favourite of solar magnetographs (real solar lines are broadened further by turbulence, but the splitting remains measurable). (d) (1 + z)² = 4 = (1 + β)/(1 − β) gives β = 3/5, v = 0.6c. Cosmological redshift reflects the expansion of space while the light travels; a &quot;recession velocity&quot; depends on the cosmological model and on the definition of distance. In the standard ΛCDM model (H₀ ≈ 68 km s⁻¹ Mpc⁻¹, Ω<sub>m</sub> ≈ 0.31) the present proper distance of a galaxy at z = 1 is about 3.4 Gpc, and H₀ times that distance is about 0.77c.</p></div></details></div></article>
+  <nav class="pager" aria-label="Next and previous"><a class="btn ghost" href="lesson-4.html">← Lesson 4</a><a class="btn" href="lesson-6.html">Lesson 6 →</a></nav>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>Space Academy · Advanced Edition</p>
+    <p><a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top</a></p>
+  </div>
+</footer>
+<div id="page-version" aria-label="Page version" style="position:fixed;left:8px;bottom:6px;z-index:2147483647;pointer-events:none;font:700 11px/1 system-ui,sans-serif;letter-spacing:.5px;color:#fff;background:rgba(0,0,0,.45);padding:3px 7px;border-radius:6px;opacity:.8">V.1.5</div>
+<!-- WHATS-NEW:START -->
+<script src="../../whats-new.js" defer></script>
+<!-- WHATS-NEW:END -->
+</body>
+</html>

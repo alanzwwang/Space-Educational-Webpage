@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lesson 4: Timing, Microlensing, Direct Imaging and Astrometry — Exoplanets (Advanced)</title>
+<meta name="description" content="Graduate course on exoplanets: detection methods, Kepler and TESS demographics, dynamics, interiors, atmospheres.">
+<link rel="stylesheet" href="../adult.css">
+</head>
+<body id="top" class="mode-adult">
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="../index.html">Space Academy · Advanced</a>
+    <nav class="site-nav" aria-label="Courses">
+      <a href="../index.html">Home</a>
+      <a href="../planets/index.html">Planetary Science</a>
+      <a href="../moon/index.html">Lunar Science</a>
+      <a href="../stars/index.html">Stellar Astrophysics</a>
+      <a href="../exoplanets/index.html" class="active">Exoplanets</a>
+      <a href="../blackholes/index.html">Black Holes</a>
+      <a href="../light/index.html">Light and Telescopes</a>
+      <a href="../cosmology/index.html">Galaxies and Cosmology</a>
+      <a href="../quiz.html">Assessment</a>
+    </nav>
+    <a class="mode-switch" href="../../index.html#planets">Switch to kid mode</a>
+  </div>
+</header>
+
+<section class="hero topic-hero">
+  <div class="container">
+    <p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">Exoplanets</a> › Lesson 4</p>
+    <h1>Timing, Microlensing, Direct Imaging and Astrometry</h1>
+    <p class="kicker">Lesson 4 of 10</p>
+  </div>
+</section>
+
+<main class="container">
+  <nav class="part-nav" aria-label="Parts of this course"><a href="index.html" title="Overview">Overview</a><a href="lesson-1.html" title="Lesson 1: The Exoplanet Problem — Orbits, Signals and Scales">1</a><a href="lesson-2.html" title="Lesson 2: Radial Velocities and the Mass Function">2</a><a href="lesson-3.html" title="Lesson 3: Transits — Geometry, Light Curves and False Positives">3</a><a href="lesson-4.html" class="here" aria-current="page" title="Lesson 4: Timing, Microlensing, Direct Imaging and Astrometry">4</a><a href="lesson-5.html" title="Lesson 5: Kepler, TESS and Planet Occurrence Rates">5</a><a href="lesson-6.html" title="Lesson 6: Planet Populations — Hot Jupiters, Sub-Neptunes, Radius Valley">6</a><a href="lesson-7.html" title="Lesson 7: Multi-planet Systems, Stability and Resonances">7</a><a href="lesson-8.html" title="Lesson 8: Mass–Radius Relations and Interior Composition">8</a><a href="lesson-9.html" title="Lesson 9: Exoplanet Atmospheres — Transmission, Emission and JWST">9</a><a href="lesson-10.html" title="Lesson 10: Habitable Zones, Biosignatures and the Road Ahead">10</a><a href="case-studies.html" title="Case Studies">Case studies</a><a href="references.html" title="References">References</a></nav>
+  <article class="lesson"><div class="box key"><p class="box-title">Key idea of this section</p><pre class="math">Each method samples a different corner of (mass, separation) space; together they make a census</pre></div>
+<h3>Pulsar and eclipse timing</h3>
+<p>A pulsar is an extremely stable clock. If it is orbited by a planet, the pulsar moves around the barycentre and the pulse arrival times vary with a semi-amplitude equal to the light-travel time across the projected stellar orbit, τ = a<sub>*</sub> sin i / c. For a 4 M⊕ planet at 0.36 au around a 1.4 M☉ neutron star, τ ≈ 1.5 ms × sin i; millisecond pulsars are timed to microseconds, so planets far smaller than the Earth are detectable. This was how the first exoplanets were found (Case Studies). Pulsar planets nevertheless appear to be rare: only a handful of systems are known, and they presumably formed from debris after the supernova, or from the disruption of a companion, rather than surviving the explosion.</p>
+<h3>Transit timing variations</h3>
+<p>In an isolated two-body system transits are strictly periodic. Gravitational interactions between planets make transit times deviate from a linear ephemeris. The effect was predicted independently by Agol et al. (2005) and Holman and Murray (2005) and is strongest near mean-motion resonances, where the period ratio P<sub>out</sub>/P<sub>in</sub> is close to (j)/(j − k) for integers j and k (k = 1 gives first-order resonances such as 2:1 and 3:2; k = 2 gives second-order ones such as 5:3 and 9:7). Close to, but not in, a first-order resonance, each planet's TTV is approximately sinusoidal with the &quot;super-period&quot;</p>
+<pre class="math">P<sub>super</sub> = 1 / | j / P<sub>out</sub> − (j − k) / P<sub>in</sub> |</pre>
+<p>and the two planets' TTVs are anticorrelated, as momentum and energy are exchanged between them. The amplitude is proportional to the perturbing planet's mass divided by the stellar mass, and to the period, and inversely proportional to the distance from exact commensurability (Lithwick, Xie and Wu, 2012). TTV amplitudes of minutes to hours are common in Kepler data, and several systems show TTVs of more than a day.</p>
+<p>TTVs have two uses. First, anticorrelated TTVs prove that two transit signals arise in the same system, confirming planets without radial velocities; Kepler-9 (Holman et al. 2010) was the first such case, and Fabrycky et al. (2012) confirmed Kepler-29, -30, -31 and -32 in this way. Second, they measure masses — often of planets too small or around stars too faint for Doppler work. There is a well-known degeneracy between mass and free eccentricity in near-resonant TTVs, and TTV masses have tended to be lower than radial-velocity masses for similar planets, partly a selection effect (low-density planets have larger radii and so are more readily found by transits) and partly a methodological question still under discussion.</p>
+<h3>Gravitational microlensing</h3>
+<p>When a foreground star (the lens) passes almost exactly in front of a background star (the source), general relativity bends the source's light into two images separated by about twice the Einstein angle and amplifies its total brightness. The angular Einstein radius is</p>
+<pre class="math">θ<sub>E</sub> = √[ (4 G M<sub>L</sub> / c²) · (D<sub>S</sub> − D<sub>L</sub>) / (D<sub>L</sub> D<sub>S</sub>) ]  =  √(κ M<sub>L</sub> π<sub>rel</sub>),   κ = 8.14 mas M☉⁻¹</pre>
+<p>where π<sub>rel</sub> = 1 au (1/D<sub>L</sub> − 1/D<sub>S</sub>) is the relative parallax. For a 0.3 M☉ lens halfway to a source in the Galactic bulge at 8 kpc, θ<sub>E</sub> ≈ 0.55 mas, corresponding to a physical Einstein radius of about 2.2 au in the lens plane. The event lasts for an Einstein crossing time t<sub>E</sub> = θ<sub>E</sub>/μ<sub>rel</sub>, typically 20–40 days. A planet near the Einstein ring perturbs one of the images, producing a short anomaly — hours for an Earth-mass planet, days for a Jupiter — on the smooth Paczyński light curve, as proposed by Mao and Paczyński (1991) and by Gould and Loeb (1992). The first planetary detection was OGLE-2003-BLG-235/MOA-2003-BLG-53 (Bond et al. 2004).</p>
+<p>Microlensing is sensitive to planets near and beyond the water snow line of their stars, to low-mass hosts that are too faint for other methods, and to free-floating planets with no host at all. Its weaknesses are that events do not repeat, that the lens is usually too faint to characterise, and that the planet–star mass ratio q and projected separation in units of the Einstein radius are measured directly while physical masses need additional information (the microlensing parallax, finite-source effects, or later imaging of the lens). Surveys such as OGLE, MOA and KMTNet monitor the bulge continually and find that Neptune- to Saturn-mass-ratio planets are common beyond the snow line. The Nancy Grace Roman Space Telescope is expected to find of order a thousand cold planets in its bulge survey.</p>
+<h3>Direct imaging</h3>
+<p>Imaging a planet requires separating it from its star in angle and suppressing the starlight in contrast. A planet at 10 au seen from 10 pc lies 1″ from the star; the diffraction limit λ/D is 0.05″ at 1.6 μm on an 8-m telescope. Contrast is the harder problem. In reflected light the ratio is A<sub>g</sub>(R<sub>p</sub>/a)² Φ(α), where Φ is the phase function — about 10⁻⁹ for a Jupiter at 5 au and of order 10⁻¹⁰ for an Earth at 1 au. Young giant planets, still glowing with the heat of formation, are much easier targets in the near-infrared, at contrasts of 10⁻⁴ to 10⁻⁶. Imaging programmes therefore target young stars in nearby associations.</p>
+<p>Instruments such as GPI, SPHERE and SCExAO combine extreme adaptive optics, coronagraphs and post-processing (angular and spectral differential imaging) that separates quasi-static speckles from planets. Landmark images include the planetary-mass companion 2M1207 b around a brown dwarf (Chauvin et al. 2004), the four giant planets of HR 8799 (three announced by Marois et al. 2008, the fourth in 2010), β Pictoris b (Lagrange et al. 2009, 2010) and 51 Eridani b (Macintosh et al. 2015). Imaged planets give spectra directly, with no need for transits, but their masses come from evolutionary cooling models unless an independent dynamical mass is available, and those models depend on uncertain initial entropy (&quot;hot start&quot; versus &quot;cold start&quot;).</p>
+<h3>Astrometry</h3>
+<p>The star's reflex motion on the sky has angular semi-major axis α = (m<sub>p</sub>/M<sub>*</sub>)(a/d), with α in arcseconds when a is in au and d in pc. Astrometry yields the full three-dimensional orbit including inclination, and thus the true mass, and its sensitivity grows with orbital separation — the opposite of radial velocities and transits. The Gaia mission (observing from 2014 to January 2025) measures positions with precision of tens of microarcseconds for bright stars. Its fourth data release, planned for around the end of 2026, is expected to contain epoch astrometry and thousands of giant-planet candidates; Gaia proper-motion anomalies between Hipparcos and Gaia epochs are already used to obtain true masses of long-period radial-velocity planets.</p>
+<div class="box turn"><p class="box-title">Exercise</p><ul class="steps"><li><span class="mk">(a)</span><div>Two transiting planets have periods 10.0 and 15.3 days, just wide of the 3:2 resonance. What is the TTV super-period?</div></li><li><span class="mk">(b)</span><div>A 0.3 M☉ lens lies at 4 kpc and the source at 8 kpc; the relative proper motion is 7 mas yr⁻¹. Find θ<sub>E</sub>, the Einstein radius in au at the lens and t<sub>E</sub>.</div></li><li><span class="mk">(c)</span><div>Estimate the reflected-light contrast of the Earth at full phase (A<sub>g</sub> = 0.37) and of Jupiter (A<sub>g</sub> = 0.54, a = 5.2 au).</div></li></ul><details><summary>Show solution</summary><div class="answers"><p><strong>Answers</strong>: (a) With j = 3, k = 1: 3/15.3 − 2/10.0 = 0.19608 − 0.20000 = −0.00392 d⁻¹, so P<sub>super</sub> = 255 days — comfortably within Kepler's four-year baseline. A pair even closer to commensurability, such as Kepler-29 b and c (period ratio within about 0.01 per cent of 9/7), has a super-period that is long and extremely sensitive to the exact periods; its timing variations are then better described by full resonant dynamics than by the near-resonant formula. (b) π<sub>rel</sub> = 1/4 − 1/8 = 0.125 mas, so θ<sub>E</sub> = √(8.14 × 0.3 × 0.125) = 0.55 mas. At 4 kpc this subtends 0.55 × 10⁻³ ″ × 4000 pc = 2.2 au. t<sub>E</sub> = 0.55/7 yr = 0.079 yr ≈ 29 days. (c) Earth: 0.37 × (6.371 × 10⁶ / 1.496 × 10¹¹)² = 0.37 × 1.81 × 10⁻⁹ = 6.7 × 10⁻¹⁰. Jupiter: 0.54 × (7.149 × 10⁷ / 7.78 × 10¹¹)² = 0.54 × 8.4 × 10⁻⁹ = 4.5 × 10⁻⁹. At quadrature, where the separation is largest, the Lambert phase function reduces both by a further factor of about π.</p></div></details></div></article>
+  <nav class="pager" aria-label="Next and previous"><a class="btn ghost" href="lesson-3.html">← Lesson 3</a><a class="btn" href="lesson-5.html">Lesson 5 →</a></nav>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>Space Academy · Advanced Edition</p>
+    <p><a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top</a></p>
+  </div>
+</footer>
+<div id="page-version" aria-label="Page version" style="position:fixed;left:8px;bottom:6px;z-index:2147483647;pointer-events:none;font:700 11px/1 system-ui,sans-serif;letter-spacing:.5px;color:#fff;background:rgba(0,0,0,.45);padding:3px 7px;border-radius:6px;opacity:.8">V.1.5</div>
+<!-- WHATS-NEW:START -->
+<script src="../../whats-new.js" defer></script>
+<!-- WHATS-NEW:END -->
+</body>
+</html>

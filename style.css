@@ -392,3 +392,18 @@ input[type="range"] { width: 100%; accent-color: var(--accent); margin-bottom: 1
   .top { flex-direction: column; gap: 0.3rem; }
   .planet-row { justify-content: center; }
 }
+
+/* Switch to adult mode (top right of the header) */
+.top nav { margin-left: auto; }
+.mode-switch {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--accent-bright);
+  border: 1px solid var(--accent-bright);
+  border-radius: 999px;
+  padding: 0.35rem 0.8rem;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.mode-switch:hover, .mode-switch:focus-visible { background: var(--accent-bright); color: #000; }
+@media (max-width: 640px) { .top { flex-wrap: wrap; } }

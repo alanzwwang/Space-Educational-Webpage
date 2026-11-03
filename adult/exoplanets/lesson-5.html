@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lesson 5: Kepler, TESS and Planet Occurrence Rates — Exoplanets (Advanced)</title>
+<meta name="description" content="Graduate course on exoplanets: detection methods, Kepler and TESS demographics, dynamics, interiors, atmospheres.">
+<link rel="stylesheet" href="../adult.css">
+</head>
+<body id="top" class="mode-adult">
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="../index.html">Space Academy · Advanced</a>
+    <nav class="site-nav" aria-label="Courses">
+      <a href="../index.html">Home</a>
+      <a href="../planets/index.html">Planetary Science</a>
+      <a href="../moon/index.html">Lunar Science</a>
+      <a href="../stars/index.html">Stellar Astrophysics</a>
+      <a href="../exoplanets/index.html" class="active">Exoplanets</a>
+      <a href="../blackholes/index.html">Black Holes</a>
+      <a href="../light/index.html">Light and Telescopes</a>
+      <a href="../cosmology/index.html">Galaxies and Cosmology</a>
+      <a href="../quiz.html">Assessment</a>
+    </nav>
+    <a class="mode-switch" href="../../index.html#planets">Switch to kid mode</a>
+  </div>
+</header>
+
+<section class="hero topic-hero">
+  <div class="container">
+    <p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">Exoplanets</a> › Lesson 5</p>
+    <h1>Kepler, TESS and Planet Occurrence Rates</h1>
+    <p class="kicker">Lesson 5 of 10</p>
+  </div>
+</section>
+
+<main class="container">
+  <nav class="part-nav" aria-label="Parts of this course"><a href="index.html" title="Overview">Overview</a><a href="lesson-1.html" title="Lesson 1: The Exoplanet Problem — Orbits, Signals and Scales">1</a><a href="lesson-2.html" title="Lesson 2: Radial Velocities and the Mass Function">2</a><a href="lesson-3.html" title="Lesson 3: Transits — Geometry, Light Curves and False Positives">3</a><a href="lesson-4.html" title="Lesson 4: Timing, Microlensing, Direct Imaging and Astrometry">4</a><a href="lesson-5.html" class="here" aria-current="page" title="Lesson 5: Kepler, TESS and Planet Occurrence Rates">5</a><a href="lesson-6.html" title="Lesson 6: Planet Populations — Hot Jupiters, Sub-Neptunes, Radius Valley">6</a><a href="lesson-7.html" title="Lesson 7: Multi-planet Systems, Stability and Resonances">7</a><a href="lesson-8.html" title="Lesson 8: Mass–Radius Relations and Interior Composition">8</a><a href="lesson-9.html" title="Lesson 9: Exoplanet Atmospheres — Transmission, Emission and JWST">9</a><a href="lesson-10.html" title="Lesson 10: Habitable Zones, Biosignatures and the Road Ahead">10</a><a href="case-studies.html" title="Case Studies">Case studies</a><a href="references.html" title="References">References</a></nav>
+  <article class="lesson"><div class="box key"><p class="box-title">Key idea of this section</p><pre class="math">occurrence = Σ (1 / [p<sub>tr,i</sub> · c<sub>i</sub>]) / N<sub>*</sub>        with p<sub>tr</sub> ≈ R<sub>*</sub>/a and c the completeness</pre></div>
+<h3>The Kepler mission</h3>
+<p>NASA's Kepler spacecraft, proposed for many years by William Borucki and launched on 7 March 2009 into an Earth-trailing heliocentric orbit, carried a 0.95-m Schmidt telescope feeding 42 CCDs covering about 115 square degrees in Cygnus and Lyra. It monitored roughly 150,000 main-sequence stars almost continuously, mostly at 30-minute cadence, for four years, with photometric precision of about 30 ppm over 6.5 hours for 12th-magnitude Sun-like stars — rather worse than the planned 20 ppm, largely because stars proved more variable than the Sun. Its goal was statistical: to determine the frequency of Earth-size planets in and near the habitable zones of Sun-like stars.</p>
+<p>The failure of a second reaction wheel in May 2013 ended the primary mission. The repurposed K2 mission (2014–2018) balanced the spacecraft against solar radiation pressure and observed a sequence of fields along the ecliptic for about 80 days each. Kepler was retired on 30 October 2018 when its fuel ran out. Kepler and K2 together produced more than 3,000 confirmed planets — over half of all known — and several thousand further candidates, almost all of them too faint for detailed follow-up but statistically invaluable.</p>
+<h3>The Kepler pipeline</h3>
+<p>Transit searches use a matched-filter algorithm: the light curve is detrended, and a box or limb-darkened model is folded over a grid of periods, epochs and durations, giving a multiple-event statistic. Kepler's threshold was 7.1σ, chosen so that fewer than one false alarm was expected over the whole sample from Gaussian noise. Threshold crossing events were vetted by automated and human tests to give Kepler Objects of Interest (KOIs), and the final DR25 catalogue was accompanied by injection–recovery tests — synthetic transits inserted into the raw pixels and passed through the pipeline — to measure completeness, and by inverted and scrambled light curves to measure the rate of false alarms. The signal-to-noise ratio of a series of N transits of depth δ and duration T is approximately</p>
+<pre class="math">S/N ≈ (δ / σ<sub>CDPP</sub>) √(N T / 6.5 h)</pre>
+<p>where σ<sub>CDPP</sub> is the combined differential photometric precision on a 6.5-hour timescale. An Earth analogue around a quiet Sun-like star is close to the threshold after four years, so η⊕ has had to be estimated from planets slightly larger or slightly hotter than Earth.</p>
+<h3>TESS</h3>
+<p>The Transiting Exoplanet Survey Satellite, launched on 18 April 2018, is designed to find planets around the bright, nearby stars that are best for follow-up. Four 10.5-cm cameras cover a 24° × 96° strip of sky; each sector is observed for about 27 days from a highly eccentric 13.7-day orbit in 2:1 resonance with the Moon. The primary mission tiled most of both ecliptic hemispheres in two years, with longer coverage near the ecliptic poles; extended missions have re-observed the sky at shorter full-frame-image cadence (30 minutes, then 10 minutes, then 200 seconds). TESS's short baselines make it most sensitive to planets with periods of less than about 10–15 days, and its large pixels (21″) make blended false positives common, so ground-based photometric follow-up is an integral part of the mission. TESS has produced several thousand TESS Objects of Interest and hundreds of confirmed planets, including many of the targets now observed with JWST.</p>
+<h3>From detections to occurrence rates</h3>
+<p>The fraction of stars hosting a planet of a given size and period is estimated by correcting each detection for the transit probability and the pipeline completeness. The simplest &quot;inverse detection efficiency&quot; estimator weights each detected planet by 1/(p<sub>tr</sub> c); more rigorous treatments use a likelihood for a Poisson process with a parametric or non-parametric occurrence-rate density in log P and log R<sub>p</sub>. Results are conventionally expressed as the mean number of planets per star in a given box, or the occurrence density d²N/(d log P d log R<sub>p</sub>).</p>
+<p>Several robust conclusions emerge. Small planets are far more common than giant ones: the occurrence of planets with radii 1–4 R⊕ and periods less than 100 days is of order one per Sun-like star, while hot Jupiters (P &lt; 10 days, R<sub>p</sub> &gt; 6 R⊕) occur around only about 0.5–1 per cent of Sun-like stars (about 0.4 per cent in Kepler data, Howard et al. 2012; about 1.2 per cent in radial-velocity surveys of nearby stars, Wright et al. 2012 — a difference that may partly reflect the different metallicities and binarity of the samples). For small planets the occurrence rises steeply from 1 to about 10 days and is roughly flat in log P beyond. M dwarfs host more small planets than Sun-like stars and fewer giant planets.</p>
+<h3>Eta-Earth</h3>
+<p>η⊕, the mean number of roughly Earth-size planets in the habitable zone per Sun-like star, is the number Kepler was built to measure, and it remains uncertain because few, if any, true Earth analogues were detected with high confidence. Petigura, Howard and Marcy (2013) found that about 22 ± 8 per cent of Sun-like stars host a planet of 1–2 R⊕ receiving between one-quarter and four times the Earth's insolation, with the caveat that this involved extrapolation into the low-completeness region. Later analyses span roughly an order of magnitude, from below 0.1 to above 1, depending on the definitions of &quot;Earth-size&quot; and of the habitable zone, the treatment of reliability (the probability that a low signal-to-noise candidate is a false alarm), and stellar properties, which Gaia distances have revised substantially. Bryson et al. (2021), using the final Kepler catalogue and Gaia-based stellar radii, found η⊕ between about 0.37 and 0.60 planets per star for 0.5–1.5 R⊕ planets in the conservative habitable zone of GK dwarfs, with wide uncertainties. A useful working conclusion is that η⊕ is of order a few tenths, meaning that the nearest Earth-size habitable-zone planet around a Sun-like star is probably within about 20 light-years.</p>
+<div class="box turn"><p class="box-title">Exercise</p><ul class="steps"><li><span class="mk">(a)</span><div>A survey of 10,000 stars detects 10 planets of a certain class, each with a/R<sub>*</sub> = 20, in a regime where the pipeline completeness is 50 per cent. What is the occurrence rate?</div></li><li><span class="mk">(b)</span><div>A Kepler target has σ<sub>CDPP</sub> = 30 ppm. An Earth analogue (δ = 84 ppm, T = 13 h) transits three times. What is its approximate S/N, and would it pass the 7.1σ threshold?</div></li><li><span class="mk">(c)</span><div>What is the longest period for which TESS is guaranteed to observe at least two transits within a single 27.4-day sector?</div></li></ul><details><summary>Show solution</summary><div class="answers"><p><strong>Answers</strong>: (a) Each detection represents 1/(p<sub>tr</sub> c) = 20/0.5 = 40 planets, so the population is 400 planets among 10,000 stars: an occurrence rate of 4 per cent. (b) S/N ≈ (84/30) × √(3 × 13/6.5) = 2.8 × √6 = 6.9, just below threshold; four or five transits would be needed, which is why true Earth analogues were at the edge of Kepler's reach. (c) Two transits are guaranteed only if P ≤ 27.4/2 = 13.7 days (ignoring the data gap between the two spacecraft orbits); a planet with a period between 13.7 and 27.4 days may show one or two transits depending on phase, and longer-period planets appear as single transits or are recovered over multiple sectors.</p></div></details></div></article>
+  <nav class="pager" aria-label="Next and previous"><a class="btn ghost" href="lesson-4.html">← Lesson 4</a><a class="btn" href="lesson-6.html">Lesson 6 →</a></nav>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>Space Academy · Advanced Edition</p>
+    <p><a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top</a></p>
+  </div>
+</footer>
+<div id="page-version" aria-label="Page version" style="position:fixed;left:8px;bottom:6px;z-index:2147483647;pointer-events:none;font:700 11px/1 system-ui,sans-serif;letter-spacing:.5px;color:#fff;background:rgba(0,0,0,.45);padding:3px 7px;border-radius:6px;opacity:.8">V.1.5</div>
+<!-- WHATS-NEW:START -->
+<script src="../../whats-new.js" defer></script>
+<!-- WHATS-NEW:END -->
+</body>
+</html>

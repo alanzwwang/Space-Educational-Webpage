@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lesson 8: Seeing, Adaptive Optics and Space Telescopes — Light and Telescopes (Advanced)</title>
+<meta name="description" content="Graduate course on light and telescopes: radiation, spectroscopy, photometry, optics, detectors, interferometry.">
+<link rel="stylesheet" href="../adult.css">
+</head>
+<body id="top" class="mode-adult">
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="../index.html">Space Academy · Advanced</a>
+    <nav class="site-nav" aria-label="Courses">
+      <a href="../index.html">Home</a>
+      <a href="../planets/index.html">Planetary Science</a>
+      <a href="../moon/index.html">Lunar Science</a>
+      <a href="../stars/index.html">Stellar Astrophysics</a>
+      <a href="../exoplanets/index.html">Exoplanets</a>
+      <a href="../blackholes/index.html">Black Holes</a>
+      <a href="../light/index.html" class="active">Light and Telescopes</a>
+      <a href="../cosmology/index.html">Galaxies and Cosmology</a>
+      <a href="../quiz.html">Assessment</a>
+    </nav>
+    <a class="mode-switch" href="../../index.html#home">Switch to kid mode</a>
+  </div>
+</header>
+
+<section class="hero topic-hero">
+  <div class="container">
+    <p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">Light and Telescopes</a> › Lesson 8</p>
+    <h1>Seeing, Adaptive Optics and Space Telescopes</h1>
+    <p class="kicker">Lesson 8 of 10</p>
+  </div>
+</section>
+
+<main class="container">
+  <nav class="part-nav" aria-label="Parts of this course"><a href="index.html" title="Overview">Overview</a><a href="lesson-1.html" title="Lesson 1: The Nature of Light — Waves, Photons and the Speed of Light">1</a><a href="lesson-2.html" title="Lesson 2: The Electromagnetic Spectrum and the Atmospheric Windows">2</a><a href="lesson-3.html" title="Lesson 3: Blackbody Radiation — Planck, Wien and Stefan–Boltzmann">3</a><a href="lesson-4.html" title="Lesson 4: Spectroscopy I — Kirchhoff's Laws and Atomic Spectra">4</a><a href="lesson-5.html" title="Lesson 5: Spectroscopy II — Doppler Shifts, Line Broadening and the Zeeman Effect">5</a><a href="lesson-6.html" title="Lesson 6: Magnitudes and Photometry">6</a><a href="lesson-7.html" title="Lesson 7: Telescopes and Optics">7</a><a href="lesson-8.html" class="here" aria-current="page" title="Lesson 8: Seeing, Adaptive Optics and Space Telescopes">8</a><a href="lesson-9.html" title="Lesson 9: Detectors and the Signal-to-Noise Ratio">9</a><a href="lesson-10.html" title="Lesson 10: Interferometry, Radio Astronomy and Multi-Messenger Astronomy">10</a><a href="case-studies.html" title="Case Studies">Case studies</a><a href="references.html" title="References">References</a></nav>
+  <article class="lesson"><div class="box key"><p class="box-title">Key idea of this section</p><pre class="math">FWHM<sub>seeing</sub> ≈ 0.98 λ/r₀          r₀ ∝ λ<sup>6/5</sup>          S ≈ exp(−σ<sub>φ</sub>²)</pre></div>
+<h3>Atmospheric turbulence</h3>
+<p>Turbulent mixing of air at slightly different temperatures produces fluctuations in refractive index (n − 1 ≈ 2.9 × 10⁻⁴ at sea level, varying by about 10⁻⁶ per kelvin). A stellar wavefront becomes corrugated, and the image in a large telescope breaks into moving speckles whose long-exposure envelope is the seeing disc. Short exposures freeze the speckles, which is exploited by speckle interferometry (Antoine Labeyrie, 1970) and lucky imaging.</p>
+<p>Andrei Kolmogorov's 1941 theory of fully developed turbulence predicts that velocity, and hence temperature and refractive-index, fluctuations follow a power law across an &quot;inertial range&quot; between an outer scale (tens of metres) and an inner scale (millimetres). The refractive-index structure function is D<sub>n</sub>(r) = C<sub>n</sub>² r<sup>2/3</sup>, where the structure constant C<sub>n</sub>² varies with altitude and is concentrated in a ground layer and in a few thin layers, often near the tropopause jet stream. In 1966 David Fried showed that the integrated effect can be summarised by a single length, the Fried parameter</p>
+<pre class="math">r₀ = [0.423 k² sec z ∫ C<sub>n</sub>²(h) dh]<sup>−3/5</sup>          k = 2π/λ</pre>
+<p>r₀ is the diameter of a telescope whose diffraction limit equals the seeing: apertures smaller than r₀ are diffraction-limited, larger ones are seeing-limited. The seeing FWHM is about 0.98 λ/r₀. Because r₀ ∝ λ<sup>6/5</sup>, the seeing improves slowly with wavelength (FWHM ∝ λ<sup>−1/5</sup>), whereas the diffraction limit grows as λ. At the best sites, such as Mauna Kea, Cerro Paranal and La Palma, median r₀ at 500 nm is about 10–20 cm and median seeing is roughly 0.5–0.9″; the very best nights reach about 0.3″. A 10-m telescope working in the visible therefore resolves no better than a 15-cm amateur telescope, and its advantage over a small telescope lies in light-gathering, not resolution.</p>
+<p>Two other parameters describe the time and angle over which the turbulence is coherent. The coherence time τ₀ ≈ 0.314 r₀/v̄, where v̄ is a weighted wind speed, is a few milliseconds in the visible. The isoplanatic angle θ₀ ≈ 0.314 r₀/h̄, where h̄ is a weighted turbulence altitude, is a few arcseconds in the visible. Both scale as λ<sup>6/5</sup>, so correction is far easier in the infrared.</p>
+<h3>Adaptive optics</h3>
+<p>The modern solution is to measure and correct the wavefront in real time. Horace Babcock proposed the idea in 1953, but the technology was first developed for defence applications; the first astronomical adaptive optics systems came into use around 1989–1990 (notably the COME-ON prototype, tested at the Observatoire de Haute-Provence and then on ESO's 3.6-m telescope at La Silla). A classical adaptive optics (AO) system has three components: a wavefront sensor (often a Shack–Hartmann array of lenslets or a pyramid sensor) that measures the local tilt of the wavefront across the pupil; a deformable mirror, usually conjugate to the pupil, with hundreds to thousands of actuators; and a real-time computer that converts the measurements into actuator commands at rates of about 0.5–3 kHz.</p>
+<p>The required number of corrected modes scales roughly as (D/r₀)², which for an 8-m telescope is about 80 in the K band but close to 3000 at 500 nm; together with the shorter coherence time and smaller isoplanatic angle, this is why AO works best in the near-infrared. Correction quality is measured by the Strehl ratio, S ≈ exp(−σ<sub>φ</sub>²) for residual phase variance σ<sub>φ</sub>². Classical systems on 8–10-m telescopes deliver Strehl ratios of roughly 30–60 per cent in the K band in good conditions, and extreme AO systems built for imaging exoplanets, such as SPHERE on the VLT and the Gemini Planet Imager, reach about 90 per cent in the H band on bright stars.</p>
+<p>AO needs a reference source bright enough to measure the wavefront within the isoplanatic angle of the target. Natural guide stars of sufficient brightness are rare in most fields, so artificial &quot;laser guide stars&quot; are used. Rayleigh beacons use light back-scattered by air molecules at 10–20 km altitude; sodium beacons excite the 589-nm D lines in the layer of sodium atoms deposited by meteors at about 90 km, as first proposed in the early 1980s (by William Happer for defence work and, in the open literature, by Renaud Foy and Antoine Labeyrie in 1985). Laser guide stars cannot sense the overall image motion (tip–tilt), because the laser beam is deflected equally on the way up and down, so a faint natural star is still required for tip–tilt. Multi-conjugate and tomographic systems use several lasers and deformable mirrors to correct wider fields. All of the extremely large telescopes now under construction are designed around adaptive optics, and the ELT's fourth mirror is itself a deformable mirror about 2.4 m across with more than 5000 actuators.</p>
+<h3>Going to space</h3>
+<p>Above the atmosphere there is no seeing, no airglow from OH, no absorption in the ultraviolet, X-ray and far-infrared, and no day–night cycle for some orbits. Space telescopes are also more stable, but costly, limited in aperture by launch vehicles and hard to service. Among the landmark missions:</p>
+<pre class="math">Mission          Launch      Aperture      Wavelengths          Highlights
+Hubble (HST)     1990        2.4 m         0.1–2.5 µm           deep fields, H₀, dark energy, exoplanet atmospheres
+Compton GRO      1991        —             20 keV–30 GeV        gamma-ray bursts isotropic on the sky
+Chandra          1999        1.2 m         0.1–10 keV           0.5″ X-ray images
+Spitzer          2003        0.85 m        3.6–160 µm           dusty star formation, exoplanet thermal emission
+Kepler           2009        0.95 m        0.42–0.9 µm          thousands of transiting exoplanets
+Planck           2009        1.5 m         0.35–10 mm           CMB anisotropy at the cosmic-variance limit
+Gaia             2013        1.45 × 0.5 m  0.33–1.05 µm         astrometry of ~1.8 × 10⁹ sources
+JWST             2021        6.5 m         0.6–28.5 µm          galaxies at z &gt; 10, exoplanet spectroscopy
+Euclid           2023        1.2 m         0.55–2.0 µm          weak lensing over 14,000 deg²</pre>
+<p>X-ray telescopes face a special problem: X-rays penetrate or are absorbed by normal mirrors and reflect only at grazing incidence, typically within about 1° of the surface. Wolter telescopes (designed by Hans Wolter in 1952) therefore use nested paraboloid–hyperboloid shells that look like barrels; Chandra's mirrors, polished to a surface roughness of a few ångströms, deliver 0.5″ images.</p>
+<p>Infrared telescopes must be cold, because a telescope at temperature T glows like a blackbody peaking at 2898/T µm. JWST is passively cooled to below 50 K by its five-layer sunshield, and its mid-infrared instrument is cooled further to about 7 K by a cryocooler (Case Study 8).</p>
+<div class="box turn"><p class="box-title">Exercise</p><ul class="steps"><li><span class="mk">(a)</span><div>On a night with r₀ = 15 cm at 500 nm, what is the seeing FWHM at 500 nm?</div></li><li><span class="mk">(b)</span><div>Scale r₀ to 2.2 µm and find the seeing there; compare it with the diffraction limit of an 8-m telescope at 2.2 µm.</div></li><li><span class="mk">(c)</span><div>Estimate the number of corrected modes (D/r₀)² needed by an 8-m telescope at 500 nm and at 2.2 µm, and the coherence time τ₀ at each wavelength for v̄ = 10 m s⁻¹.</div></li><li><span class="mk">(d)</span><div>An AO system leaves a residual wavefront error of 200 nm rms. What Strehl ratio does it deliver at 2.2 µm?</div></li></ul><details><summary>Show solution</summary><div class="answers"><p><strong>Answers</strong>: (a) FWHM = 0.98 × 5 × 10⁻⁷ / 0.15 = 3.27 × 10⁻⁶ rad = 0.67″. (b) r₀(2.2 µm) = 0.15 × (2.2/0.5)<sup>1.2</sup> = 0.89 m, so FWHM = 0.98 × 2.2 × 10⁻⁶ / 0.89 = 0.50″. The diffraction limit is 1.22 × 2.2 × 10⁻⁶ / 8 = 0.069″, about seven times sharper. (c) At 500 nm, (8/0.15)² ≈ 2800; at 2.2 µm, (8/0.89)² ≈ 81. τ₀ = 0.314 × 0.15/10 = 4.7 ms in the visible and 0.314 × 0.89/10 = 28 ms at 2.2 µm. (d) σ<sub>φ</sub> = 2π × 200/2200 = 0.571 rad, so S ≈ exp(−0.326) = 0.72.</p></div></details></div></article>
+  <nav class="pager" aria-label="Next and previous"><a class="btn ghost" href="lesson-7.html">← Lesson 7</a><a class="btn" href="lesson-9.html">Lesson 9 →</a></nav>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>Space Academy · Advanced Edition</p>
+    <p><a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top</a></p>
+  </div>
+</footer>
+<div id="page-version" aria-label="Page version" style="position:fixed;left:8px;bottom:6px;z-index:2147483647;pointer-events:none;font:700 11px/1 system-ui,sans-serif;letter-spacing:.5px;color:#fff;background:rgba(0,0,0,.45);padding:3px 7px;border-radius:6px;opacity:.8">V.1.5</div>
+<!-- WHATS-NEW:START -->
+<script src="../../whats-new.js" defer></script>
+<!-- WHATS-NEW:END -->
+</body>
+</html>

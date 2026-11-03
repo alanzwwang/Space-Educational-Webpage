@@ -247,28 +247,98 @@ document.querySelectorAll(".path-pick .chip").forEach((b) =>
 showLife("small");
 
 /* ---------- 5. ASTRONAUT QUIZ ---------- */
-const QUIZ = [
-  { q: "Which planet is the biggest?", a: ["Saturn", "Jupiter", "Neptune", "Earth"], right: 1,
+// Every exam is different: 10 questions picked at random from a big bank, plus number
+// questions made up on the spot, with the answer buttons shuffled too. No memorising!
+const BANK = [
+  { q: "Which planet is the biggest?", a: ["Jupiter", "Saturn", "Neptune", "Earth"],
     why: "Jupiter is so big that more than 1,300 Earths could fit inside." },
-  { q: "Which planet is the hottest?", a: ["Mercury", "Mars", "Venus", "Jupiter"], right: 2,
+  { q: "Which planet is the hottest?", a: ["Venus", "Mercury", "Mars", "Jupiter"],
     why: "Venus! Its thick clouds trap heat, so it's even hotter than Mercury." },
-  { q: "What is the Sun?", a: ["A planet", "A star", "A comet", "A galaxy"], right: 1,
+  { q: "What is the Sun?", a: ["A star", "A planet", "A comet", "A galaxy"],
     why: "The Sun is a star, the closest one to Earth." },
-  { q: "About how long does the Moon take to go through all its phases?", a: ["7 days", "24 hours", "29.5 days", "365 days"], right: 2,
+  { q: "About how long does the Moon take to go through all its phases?", a: ["29.5 days", "7 days", "24 hours", "365 days"],
     why: "One full cycle of phases takes about 29.5 days. That's where the idea of a \"month\" came from." },
-  { q: "Why does the Moon have phases?", a: ["Earth's shadow covers it", "We see different amounts of its sunlit half", "Clouds block it", "The Moon changes size"], right: 1,
+  { q: "Why does the Moon have phases?", a: ["We see different amounts of its sunlit half", "Earth's shadow covers it", "Clouds block it", "The Moon changes size"],
     why: "The Sun always lights half the Moon. As it orbits Earth, we see more or less of that half." },
-  { q: "Which planet spins on its side?", a: ["Uranus", "Mars", "Venus", "Mercury"], right: 0,
+  { q: "Which planet spins on its side?", a: ["Uranus", "Mars", "Venus", "Mercury"],
     why: "Uranus is tipped over, probably from a giant crash long ago." },
-  { q: "How long does sunlight take to reach Earth?", a: ["1 second", "About 8 minutes", "About 1 day", "1 year"], right: 1,
+  { q: "How long does sunlight take to reach Earth?", a: ["About 8 minutes", "1 second", "About 1 day", "1 year"],
     why: "About 8 minutes and 20 seconds. You're seeing the Sun as it was 8 minutes ago!" },
-  { q: "What can be left after a giant star explodes?", a: ["A white dwarf", "A new planet", "A comet", "A neutron star or black hole"], right: 3,
+  { q: "What can be left after a giant star explodes?", a: ["A neutron star or black hole", "A white dwarf", "A new planet", "A comet"],
     why: "Giant stars go supernova and leave a neutron star or a black hole." },
-  { q: "On which planet is a day longer than a year?", a: ["Earth", "Venus", "Jupiter", "Neptune"], right: 1,
+  { q: "On which planet is a day longer than a year?", a: ["Venus", "Earth", "Jupiter", "Neptune"],
     why: "Venus takes 243 Earth days to spin once but only 225 days to orbit the Sun." },
-  { q: "What is the name of our galaxy?", a: ["Andromeda", "The Milky Way", "The Solar System", "Orion"], right: 1,
+  { q: "What is the name of our galaxy?", a: ["The Milky Way", "Andromeda", "The Solar System", "Orion"],
     why: "We live in the Milky Way, a spiral galaxy with hundreds of billions of stars." },
+  { q: "Which planet is closest to the Sun?", a: ["Mercury", "Venus", "Earth", "Mars"],
+    why: "Mercury is the closest planet to the Sun, and also the smallest planet." },
+  { q: "Which planet is called the Red Planet?", a: ["Mars", "Jupiter", "Venus", "Saturn"],
+    why: "Mars looks red because its dust is full of iron oxide, which is rust!" },
+  { q: "Which planet has the biggest, brightest rings?", a: ["Saturn", "Jupiter", "Uranus", "Mercury"],
+    why: "All four giant planets have rings, but Saturn's are by far the biggest and brightest. They're made of ice and rock." },
+  { q: "Where is Olympus Mons, the biggest volcano in the Solar System?", a: ["Mars", "Earth", "Venus", "The Moon"],
+    why: "Olympus Mons on Mars is about 22 km high, around two and a half times taller than Mount Everest." },
+  { q: "How many planets are in our Solar System?", a: ["8", "9", "7", "10"],
+    why: "There are 8 planets. Pluto was reclassified as a dwarf planet in 2006." },
+  { q: "Which planet is farthest from the Sun?", a: ["Neptune", "Uranus", "Saturn", "Pluto"],
+    why: "Neptune is the farthest planet. Pluto is farther out but is a dwarf planet." },
+  { q: "Who was the first person to walk on the Moon?", a: ["Neil Armstrong", "Buzz Aldrin", "Yuri Gagarin", "Sally Ride"],
+    why: "Neil Armstrong stepped onto the Moon on 20 July 1969, during Apollo 11. Buzz Aldrin followed him." },
+  { q: "What is a light-year?", a: ["How far light travels in one year", "How long a year is on another planet", "A very bright year", "How long the Sun takes to spin once"],
+    why: "A light-year is a distance, not a time: about 9.5 trillion kilometres." },
+  { q: "Which star is the closest to us after the Sun?", a: ["Proxima Centauri", "Sirius", "Polaris", "Betelgeuse"],
+    why: "Proxima Centauri is about 4.2 light-years away. Its light takes over 4 years to reach us." },
+  { q: "On which planet is the Great Red Spot?", a: ["Jupiter", "Mars", "Saturn", "Neptune"],
+    why: "The Great Red Spot is a giant storm on Jupiter that is wider than Earth." },
+  { q: "What causes day and night on Earth?", a: ["Earth spinning", "The Sun moving around Earth", "The Moon blocking the Sun", "Clouds"],
+    why: "Earth spins once about every 24 hours, so your side turns toward the Sun and then away from it." },
+  { q: "What is a \"shooting star\" really?", a: ["A meteor burning up in the air", "A star falling", "A comet crashing", "A satellite"],
+    why: "A shooting star is a tiny bit of space rock (a meteor) burning up as it zooms into Earth's atmosphere." },
+  { q: "What colour are the hottest stars?", a: ["Blue", "Red", "Orange", "Yellow"],
+    why: "The hottest stars glow blue-white. Cooler stars look orange or red." },
+  { q: "What kind of object is Pluto now called?", a: ["A dwarf planet", "A planet", "A moon", "A comet"],
+    why: "In 2006 astronomers decided Pluto is a dwarf planet, because it hasn't cleared its orbit of other objects." },
+  { q: "Why can astronauts' footprints stay on the Moon for millions of years?", a: ["There is no wind or rain to wipe them away", "The Moon is frozen", "They were glued down", "The Moon spins too slowly"],
+    why: "The Moon has almost no air, so there's no wind or rain to erase the footprints." },
+  { q: "How many moons does Mars have?", a: ["2", "0", "1", "4"],
+    why: "Mars has two small moons, Phobos and Deimos." },
+  { q: "Compared with Earth, how strong is gravity on the Moon?", a: ["About 1/6 as strong", "Twice as strong", "Exactly the same", "There is no gravity"],
+    why: "The Moon's gravity is about one-sixth of Earth's, which is why astronauts could bounce around." },
+  { q: "What is at the centre of our Solar System?", a: ["The Sun", "Earth", "Jupiter", "A black hole"],
+    why: "All the planets orbit the Sun, which holds more than 99.8% of the Solar System's mass." },
+  { q: "What is a comet mostly made of?", a: ["Ice and dust", "Fire", "Gold", "Gas only"],
+    why: "Comets are \"dirty snowballs\" of ice and dust. Near the Sun the ice turns to gas and makes a glowing tail." },
+  { q: "Which planet do we live on?", a: ["Earth", "Mars", "Venus", "Mercury"],
+    why: "We live on Earth, the third planet from the Sun and the only place we know has life." },
 ];
+
+const rnd = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
+function shuffle(arr) { const a = arr.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+
+// number questions, made up fresh every time (correct answer first)
+const MAKERS = [
+  () => { const w = 6 * rnd(4, 10);
+    return { q: `You weigh ${w} kg on Earth. About how much would a scale show on the Moon?`, a: [`About ${w / 6} kg`, `About ${w / 2} kg`, `${w} kg`, `About ${w * 6} kg`],
+      why: `Moon gravity is about 1/6 of Earth's, so ${w} ÷ 6 = ${w / 6} kg.` }; },
+  () => { const w = 10 * rnd(3, 8), m = Math.round(w * 0.38);
+    return { q: `You weigh ${w} kg on Earth. About how much would a scale show on Mars?`, a: [`About ${m} kg`, `About ${w * 2} kg`, `${w} kg`, `About ${Math.round(w / 10)} kg`],
+      why: `Gravity on Mars is about 38% of Earth's: ${w} × 0.38 ≈ ${m} kg.` }; },
+  () => { const s = [1000, 2000, 4000, 8000][rnd(0, 3)], h = 384000 / s;
+    return { q: `A spaceship flies ${s.toLocaleString("en-US")} km every hour. The Moon is about 384,000 km away. About how long does the trip take?`, a: [`About ${h} hours`, `About ${h * 2} hours`, `About ${h / 2} hours`, `About ${h * 10} hours`],
+      why: `384,000 ÷ ${s.toLocaleString("en-US")} = ${h} hours. (The Apollo astronauts took about 3 days.)` }; },
+  () => { const age = rnd(8, 15), mars = Math.round(age / 1.88);
+    return { q: `A year on Mars lasts about 1.88 Earth years. If you are ${age} on Earth, about how old would you be in Mars years?`, a: [`About ${mars}`, `About ${age * 2}`, `${age}`, `About ${age + 5}`],
+      why: `Mars takes longer to go around the Sun, so you'd have had fewer birthdays: ${age} ÷ 1.88 ≈ ${mars}.` }; },
+];
+
+function makeQuiz() {
+  const picked = shuffle(BANK).slice(0, 7).concat(shuffle(MAKERS).slice(0, 3).map((m) => m()));
+  return shuffle(picked).map((item) => {
+    const order = shuffle(item.a.map((_, i) => i));            // item.a[0] is always the right answer
+    return { q: item.q, a: order.map((i) => item.a[i]), right: order.indexOf(0), why: item.why };
+  });
+}
+let QUIZ = makeQuiz();
 
 const quizBox = document.getElementById("quizBox");
 let qIndex = 0;
@@ -325,11 +395,12 @@ function renderBadge() {
       <span class="medal">${medal}</span>
       <h3>${title}</h3>
       <p>You scored <strong>${score} / ${QUIZ.length}</strong>.</p>
-      <button class="btn" id="retry">Retake the exam ↻</button>
+      <button class="btn" id="retry">Take a brand-new exam ↻</button>
     </div>`;
   document.getElementById("retry").addEventListener("click", () => {
     qIndex = 0;
     score = 0;
+    QUIZ = makeQuiz(); // a brand-new exam every time
     renderQuestion();
   });
 }

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lesson 4: General Relativity for Compact Objects — Black Holes (Advanced)</title>
+<meta name="description" content="Graduate course on compact objects: white dwarfs, neutron stars, pulsars, black holes, accretion, quasars, mergers.">
+<link rel="stylesheet" href="../adult.css">
+</head>
+<body id="top" class="mode-adult">
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="../index.html">Space Academy · Advanced</a>
+    <nav class="site-nav" aria-label="Courses">
+      <a href="../index.html">Home</a>
+      <a href="../planets/index.html">Planetary Science</a>
+      <a href="../moon/index.html">Lunar Science</a>
+      <a href="../stars/index.html">Stellar Astrophysics</a>
+      <a href="../exoplanets/index.html">Exoplanets</a>
+      <a href="../blackholes/index.html" class="active">Black Holes</a>
+      <a href="../light/index.html">Light and Telescopes</a>
+      <a href="../cosmology/index.html">Galaxies and Cosmology</a>
+      <a href="../quiz.html">Assessment</a>
+    </nav>
+    <a class="mode-switch" href="../../index.html#stars">Switch to kid mode</a>
+  </div>
+</header>
+
+<section class="hero topic-hero">
+  <div class="container">
+    <p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">Black Holes</a> › Lesson 4</p>
+    <h1>General Relativity for Compact Objects</h1>
+    <p class="kicker">Lesson 4 of 10</p>
+  </div>
+</section>
+
+<main class="container">
+  <nav class="part-nav" aria-label="Parts of this course"><a href="index.html" title="Overview">Overview</a><a href="lesson-1.html" title="Lesson 1: Degenerate Matter and White Dwarfs">1</a><a href="lesson-2.html" title="Lesson 2: Neutron Stars — Structure and the Dense-Matter Equation of State">2</a><a href="lesson-3.html" title="Lesson 3: Pulsars, Magnetars and Binary Pulsars">3</a><a href="lesson-4.html" class="here" aria-current="page" title="Lesson 4: General Relativity for Compact Objects">4</a><a href="lesson-5.html" title="Lesson 5: Schwarzschild Black Holes — Horizon, Photon Sphere and ISCO">5</a><a href="lesson-6.html" title="Lesson 6: Rotating Black Holes — Kerr Geometry, Ergosphere and No Hair">6</a><a href="lesson-7.html" title="Lesson 7: Accretion, the Eddington Limit and X-ray Binaries">7</a><a href="lesson-8.html" title="Lesson 8: Active Galactic Nuclei, Quasars and Relativistic Jets">8</a><a href="lesson-9.html" title="Lesson 9: Supermassive Black Holes, Sagittarius A* and Galaxy Co-evolution">9</a><a href="lesson-10.html" title="Lesson 10: Gravitational Waves, Hawking Radiation and Open Questions">10</a><a href="case-studies.html" title="Case Studies">Case studies</a><a href="references.html" title="References">References</a></nav>
+  <article class="lesson"><div class="box key"><p class="box-title">Key idea of this section</p><pre class="math">ds² = −(1 − R<sub>s</sub>/r) c²dt² + (1 − R<sub>s</sub>/r)⁻¹ dr² + r²(dθ² + sin²θ dφ²)        R<sub>s</sub> = 2GM/c²</pre></div>
+<h3>The equivalence principle</h3>
+<p>General relativity rests on the observation that all bodies fall with the same acceleration in a gravitational field, whatever their composition. In a small, freely falling laboratory, gravity disappears locally and the laws of special relativity hold; gravity is therefore not a force in the usual sense but a property of spacetime geometry, and freely falling bodies follow geodesics, the straightest possible paths through curved spacetime. The weak equivalence principle has been tested by torsion balances (the Eötvös–Washington experiments) to parts in 10¹³ and by the MICROSCOPE satellite, whose final 2022 result shows that titanium and platinum fall at the same rate to about one part in 10¹⁵. Einstein's field equations, G<sub>μν</sub> = (8πG/c⁴) T<sub>μν</sub>, relate the curvature of spacetime (the Einstein tensor G<sub>μν</sub>) to its energy and momentum content (the stress–energy tensor T<sub>μν</sub>).</p>
+<p>An immediate consequence of the equivalence principle, before any field equations are solved, is that clocks run at different rates at different gravitational potentials. In a weak field, a photon climbing a height h loses fractional frequency Δν/ν = gh/c², or more generally ΔΦ/c². Robert Pound and Glen Rebka measured it in 1959–1960 with the Mössbauer effect over the 22.5 m Jefferson Laboratory tower at Harvard, to about 10 per cent (later 1 per cent with Joseph Snider). Gravity Probe A (1976), a hydrogen maser launched to 10,000 km, confirmed it to about 1 part in 10⁴.</p>
+<h3>The Schwarzschild solution</h3>
+<p>Karl Schwarzschild found the exact solution for the vacuum outside a spherical mass in late 1915, weeks after Einstein's final field equations, while serving in the German army on the Russian front; it was published in 1916, and he died that May. The line element is shown in the key idea, where t is the time measured by a distant observer and r is defined so that a sphere at r has area 4πr². By Birkhoff's theorem it describes the exterior of any spherical body, static or collapsing, as well as a non-rotating black hole.</p>
+<p>Two effects follow directly. First, a static clock at radius r runs slow relative to a distant one, dτ/dt = (1 − R<sub>s</sub>/r)<sup>1/2</sup>, and light escaping from r to infinity is redshifted by 1 + z = (1 − R<sub>s</sub>/r)<sup>−1/2</sup>. Second, orbits are modified. For a test particle with energy E and angular momentum L per unit mass, the radial motion obeys an effective potential</p>
+<pre class="math">V<sub>eff</sub>(r) = −GM/r + L²/(2r²) − GML²/(c²r³)</pre>
+<p>The last term, absent in Newtonian gravity, causes the perihelion of a bound orbit to advance by Δφ = 6πGM/[c²a(1 − e²)] per orbit, and makes the potential turn over at small radius, so that orbits close to a black hole either plunge or become unstable (Lesson 5).</p>
+<h3>Classical tests in the Solar System</h3>
+<p>The three classical tests confirmed general relativity in the weak field, where GM/(rc²) ≪ 1. The anomalous advance of Mercury's perihelion, about 43 arcseconds per century beyond planetary perturbations, had been identified by Urbain Le Verrier in 1859 and was explained by Einstein in November 1915. The deflection of starlight grazing the Sun, 4GM☉/(c²R☉) = 1.75″, twice the value a Newtonian corpuscle argument gives, was measured by the eclipse expeditions led by Arthur Eddington and Frank Dyson in 1919, though with errors of order 20–30 per cent that were much debated; very-long-baseline radio interferometry now confirms it to about 0.01 per cent. The Shapiro delay of radio signals passing the Sun, measured with Cassini in 2002, confirmed the post-Newtonian parameter γ = 1 to about 2 parts in 10⁵.</p>
+<h3>From weak to strong fields</h3>
+<p>Solar System tests probe GM/(rc²) ~ 10⁻⁶–10⁻⁸. Compact objects reach GM/(rc²) ~ 0.2 for neutron stars and 0.5 at a black-hole horizon. Binary pulsars (Lesson 3) test the radiative and strong-self-gravity aspects of the theory; stellar orbits around Sagittarius A* (Lesson 9) probe GM/(rc²) ~ 10⁻⁴ around a supermassive object; gravitational waves from mergers (Lesson 10) and horizon-scale imaging (Case Studies) probe the strong, dynamical regime. No confirmed deviation from general relativity has been found in any of them, though the theory must fail at the Planck scale, ℓ<sub>P</sub> = (Għ/c³)<sup>1/2</sup> ≈ 1.6 × 10⁻³⁵ m.</p>
+<div class="box turn"><p class="box-title">Exercise</p><ul class="steps"><li><span class="mk">(a)</span><div>Compute the fractional frequency shift in the Pound–Rebka experiment (h = 22.5 m).</div></li><li><span class="mk">(b)</span><div>A GPS satellite orbits at r = 26,560 km. Using only the Earth's monopole potential (GM<sub>⊕</sub> = 3.986 × 10¹⁴ m³ s⁻², R<sub>⊕</sub> = 6,371 km), compute the gravitational and the velocity (special-relativistic) clock-rate offsets in microseconds per day relative to a clock on the ground, ignoring the Earth's rotation, and the net drift. What ranging error would accumulate in one day if it were not corrected?</div></li><li><span class="mk">(c)</span><div>Verify Mercury's relativistic perihelion advance of 43″ per century (a = 5.791 × 10¹⁰ m, e = 0.2056, orbital period 87.97 days).</div></li></ul><details><summary>Show solution</summary><div class="answers"><p><strong>Answers</strong>: (a) Δν/ν = gh/c² = 9.81 × 22.5 / (8.988 × 10¹⁶) = 2.46 × 10⁻¹⁵. (b) Gravitational: ΔΦ/c² = GM<sub>⊕</sub>(1/R<sub>⊕</sub> − 1/r)/c² = 3.986 × 10¹⁴ × (1.570 × 10⁻⁷ − 3.765 × 10⁻⁸) / 8.988 × 10¹⁶ = 5.29 × 10⁻¹⁰, or +45.7 μs per day (the satellite clock runs fast). Velocity: v = √(GM<sub>⊕</sub>/r) = 3.87 km s⁻¹, and v²/(2c²) = 8.35 × 10⁻¹¹, or −7.2 μs per day. Net: about +38.5 μs per day; light travels 11.5 km in that time, so uncorrected positions would degrade by kilometres per day. In practice the satellite clocks are deliberately set slightly slow before launch, and a small correction is applied for orbital eccentricity. (c) Δφ = 6πGM☉/[c²a(1 − e²)] = 6π × 1.327 × 10²⁰ / (8.988 × 10¹⁶ × 5.791 × 10¹⁰ × 0.9577) = 5.02 × 10⁻⁷ rad per orbit. A century contains 36,525/87.97 = 415.2 orbits, giving 2.084 × 10⁻⁴ rad = 43.0″ per century.</p></div></details></div></article>
+  <nav class="pager" aria-label="Next and previous"><a class="btn ghost" href="lesson-3.html">← Lesson 3</a><a class="btn" href="lesson-5.html">Lesson 5 →</a></nav>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>Space Academy · Advanced Edition</p>
+    <p><a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top</a></p>
+  </div>
+</footer>
+<div id="page-version" aria-label="Page version" style="position:fixed;left:8px;bottom:6px;z-index:2147483647;pointer-events:none;font:700 11px/1 system-ui,sans-serif;letter-spacing:.5px;color:#fff;background:rgba(0,0,0,.45);padding:3px 7px;border-radius:6px;opacity:.8">V.1.5</div>
+<!-- WHATS-NEW:START -->
+<script src="../../whats-new.js" defer></script>
+<!-- WHATS-NEW:END -->
+</body>
+</html>

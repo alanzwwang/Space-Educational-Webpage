@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lesson 1: Degenerate Matter and White Dwarfs — Black Holes (Advanced)</title>
+<meta name="description" content="Graduate course on compact objects: white dwarfs, neutron stars, pulsars, black holes, accretion, quasars, mergers.">
+<link rel="stylesheet" href="../adult.css">
+</head>
+<body id="top" class="mode-adult">
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="../index.html">Space Academy · Advanced</a>
+    <nav class="site-nav" aria-label="Courses">
+      <a href="../index.html">Home</a>
+      <a href="../planets/index.html">Planetary Science</a>
+      <a href="../moon/index.html">Lunar Science</a>
+      <a href="../stars/index.html">Stellar Astrophysics</a>
+      <a href="../exoplanets/index.html">Exoplanets</a>
+      <a href="../blackholes/index.html" class="active">Black Holes</a>
+      <a href="../light/index.html">Light and Telescopes</a>
+      <a href="../cosmology/index.html">Galaxies and Cosmology</a>
+      <a href="../quiz.html">Assessment</a>
+    </nav>
+    <a class="mode-switch" href="../../index.html#stars">Switch to kid mode</a>
+  </div>
+</header>
+
+<section class="hero topic-hero">
+  <div class="container">
+    <p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">Black Holes</a> › Lesson 1</p>
+    <h1>Degenerate Matter and White Dwarfs</h1>
+    <p class="kicker">Lesson 1 of 10</p>
+  </div>
+</section>
+
+<main class="container">
+  <nav class="part-nav" aria-label="Parts of this course"><a href="index.html" title="Overview">Overview</a><a href="lesson-1.html" class="here" aria-current="page" title="Lesson 1: Degenerate Matter and White Dwarfs">1</a><a href="lesson-2.html" title="Lesson 2: Neutron Stars — Structure and the Dense-Matter Equation of State">2</a><a href="lesson-3.html" title="Lesson 3: Pulsars, Magnetars and Binary Pulsars">3</a><a href="lesson-4.html" title="Lesson 4: General Relativity for Compact Objects">4</a><a href="lesson-5.html" title="Lesson 5: Schwarzschild Black Holes — Horizon, Photon Sphere and ISCO">5</a><a href="lesson-6.html" title="Lesson 6: Rotating Black Holes — Kerr Geometry, Ergosphere and No Hair">6</a><a href="lesson-7.html" title="Lesson 7: Accretion, the Eddington Limit and X-ray Binaries">7</a><a href="lesson-8.html" title="Lesson 8: Active Galactic Nuclei, Quasars and Relativistic Jets">8</a><a href="lesson-9.html" title="Lesson 9: Supermassive Black Holes, Sagittarius A* and Galaxy Co-evolution">9</a><a href="lesson-10.html" title="Lesson 10: Gravitational Waves, Hawking Radiation and Open Questions">10</a><a href="case-studies.html" title="Case Studies">Case studies</a><a href="references.html" title="References">References</a></nav>
+  <article class="lesson"><div class="box key"><p class="box-title">Key idea of this section</p><pre class="math">P ∝ ρ<sup>5/3</sup> (non-relativistic)  →  P ∝ ρ<sup>4/3</sup> (relativistic)  ⇒  M<sub>Ch</sub> ≈ 5.83 / μ<sub>e</sub>² M☉ ≈ 1.46 M☉ for μ<sub>e</sub> = 2</pre></div>
+<h3>The Fermi gas</h3>
+<p>Electrons are fermions: by the Pauli exclusion principle no two can occupy the same quantum state. In a box of volume V the number of states with momentum less than p, counting two spin states, is 2 × (4π/3)p³V / h³. At zero temperature the electrons fill every state up to the Fermi momentum p<sub>F</sub>, so the electron number density is n<sub>e</sub> = (8π/3)(p<sub>F</sub>/h)³, or p<sub>F</sub> = h(3n<sub>e</sub>/8π)<sup>1/3</sup>. Squeezing the gas raises p<sub>F</sub>, and the electrons resist compression even when they have no thermal energy at all. This degeneracy pressure depends only on density, not temperature, so a star supported by it can cool forever without contracting, and lacks the thermostat that stabilises nuclear burning in ordinary stars (the root of helium flashes, novae and Type Ia supernovae).</p>
+<p>The pressure follows from the momentum flux of the filled Fermi sea. Two limits are important:</p>
+<pre class="math">non-relativistic (p<sub>F</sub> ≪ m<sub>e</sub>c):   P = (h²/20m<sub>e</sub>) (3/π)<sup>2/3</sup> n<sub>e</sub><sup>5/3</sup>
+ultra-relativistic (p<sub>F</sub> ≫ m<sub>e</sub>c):  P = (hc/8) (3/π)<sup>1/3</sup> n<sub>e</sub><sup>4/3</sup></pre>
+<p>Because the pressure is carried by electrons but the mass by nuclei, it is convenient to write n<sub>e</sub> = ρ/(μ<sub>e</sub>m<sub>u</sub>), where μ<sub>e</sub> is the number of nucleons per electron and m<sub>u</sub> the atomic mass unit. For helium, carbon, oxygen, neon or magnesium μ<sub>e</sub> = 2; for hydrogen μ<sub>e</sub> = 1; for iron-56 μ<sub>e</sub> = 56/26 ≈ 2.15. The transition between the two regimes occurs where p<sub>F</sub> = m<sub>e</sub>c, at n<sub>e</sub> ≈ 5.9 × 10³⁵ m⁻³ or ρ ≈ 2 × 10⁹ kg m⁻³ for μ<sub>e</sub> = 2. Typical white dwarfs have central densities of 10⁹–10¹¹ kg m⁻³, so they are mildly to strongly relativistic in their cores.</p>
+<h3>Mass–radius relation and the Chandrasekhar limit</h3>
+<p>A star with P = Kρ<sup>1+1/n</sup> is a polytrope of index n, and its structure follows from the Lane–Emden equation. For the non-relativistic gas n = 3/2, and the mass and radius are related by R ∝ M<sup>−1/3</sup>: more massive white dwarfs are smaller, the opposite of ordinary stars. The scaling follows from equating the pressure needed for equilibrium, of order GM²/R⁴, with degeneracy pressure, of order (M/R³)<sup>5/3</sup>.</p>
+<p>In the relativistic limit, n = 3, the same argument gives GM²/R⁴ ∝ (M/R³)<sup>4/3</sup> = M<sup>4/3</sup>/R⁴. The radius cancels: there is exactly one mass at which equilibrium is possible, independent of radius. Above it, no equilibrium is possible. Solving the n = 3 Lane–Emden equation gives</p>
+<pre class="math">M<sub>Ch</sub> = (√(3π) / 2) · 2.018 · (ħc/G)<sup>3/2</sup> / (μ<sub>e</sub>m<sub>u</sub>)²  ≈  5.83 / μ<sub>e</sub>² M☉</pre>
+<p>For μ<sub>e</sub> = 2 the ideal limit is 1.46 M☉. After earlier uniform-density estimates by Wilhelm Anderson (1929) and Edmund Stoner (1930), Subrahmanyan Chandrasekhar derived the limit from polytropic structure in 1930–1931. Arthur Eddington publicly rejected the result in 1935, regarding the implied collapse as absurd; Chandrasekhar shared the 1983 Nobel Prize in Physics.</p>
+<h3>Corrections to the ideal limit</h3>
+<p>The real maximum mass is somewhat lower. Electrostatic interactions reduce the pressure by a few per cent, general relativity destabilises very compact configurations, and at central densities above roughly 10¹³ kg m⁻³ electrons are captured onto nuclei (neutronisation), removing pressure. For carbon–oxygen white dwarfs these effects put the practical maximum near 1.37–1.38 M☉; for oxygen–neon white dwarfs electron captures on ²⁴Mg and ²⁰Ne can trigger collapse to a neutron star (accretion-induced collapse) rather than an explosion. These subtleties matter because they set the luminosities of Type Ia supernovae used in cosmology.</p>
+<h3>Observed white dwarfs</h3>
+<p>About 97 per cent of all stars, everything with an initial mass below roughly 8–10 M☉, will end as white dwarfs. Gaia has catalogued over 300,000 white dwarfs, whose masses peak sharply near 0.6 M☉. Most have carbon–oxygen cores; helium white dwarfs below about 0.45 M☉ form only through binary mass transfer, and oxygen–neon white dwarfs are the heaviest. The nearest and best studied is Sirius B: Joyce et al. (2018), combining Hubble spectroscopy with the binary orbit, found M = 1.018 ± 0.011 M☉, R = 0.0081 R☉ (about 5,600 km, smaller than the Earth) and T<sub>eff</sub> ≈ 25,000 K.</p>
+<p>The gravitational redshift of light leaving a white dwarf's surface, z ≈ GM/(Rc²), expressed as a velocity, is tens of km s⁻¹. For Sirius B, an early attempt by Walter Adams in 1925 was contaminated by light from Sirius; the modern value, 80.65 ± 0.77 km s⁻¹ (Joyce et al. 2018), agrees with the mass and radius. White dwarfs cool from above 100,000 K to a few thousand kelvin over about 10¹⁰ years, and as they cool their cores crystallise, releasing latent heat; the resulting pile-up in the Gaia H–R diagram was reported in 2019. The faintest white dwarfs give ages independent of main-sequence models.</p>
+<div class="box turn"><p class="box-title">Exercise</p><ul class="steps"><li><span class="mk">(a)</span><div>Show that the electron gas becomes relativistic (p<sub>F</sub> = m<sub>e</sub>c) at a density of about 2 × 10⁹ kg m⁻³ when μ<sub>e</sub> = 2.</div></li><li><span class="mk">(b)</span><div>Compute the ideal Chandrasekhar mass for μ<sub>e</sub> = 2 and for a pure iron-56 core, and comment on why the collapsing iron core of a massive star need not have exactly either mass.</div></li><li><span class="mk">(c)</span><div>Predict the gravitational redshift of Sirius B, expressed as a velocity cz, from M = 1.018 M☉ and R = 0.0081 R☉.</div></li></ul><details><summary>Show solution</summary><div class="answers"><p><strong>Answers</strong>: (a) Setting p<sub>F</sub> = m<sub>e</sub>c in n<sub>e</sub> = (8π/3)(p<sub>F</sub>/h)³ gives n<sub>e</sub> = (8π/3)(9.109 × 10⁻³¹ × 2.998 × 10⁸ / 6.626 × 10⁻³⁴)³ = (8π/3)(4.12 × 10¹¹ m⁻¹)³ = 5.87 × 10³⁵ m⁻³. Multiplying by μ<sub>e</sub>m<sub>u</sub> = 2 × 1.661 × 10⁻²⁷ kg gives ρ ≈ 1.9 × 10⁹ kg m⁻³, about 2 tonnes per cubic centimetre. (b) For μ<sub>e</sub> = 2, M<sub>Ch</sub> = 5.83/4 = 1.46 M☉. For iron, μ<sub>e</sub> = 56/26 = 2.154, so M<sub>Ch</sub> = 5.83/4.64 = 1.26 M☉. A real iron core is hot (thermal pressure adds to degeneracy pressure), has a composition gradient with some silicon-group elements, and is destabilised by electron captures and photodisintegration of iron, so the effective collapse mass depends on its entropy and composition and ranges roughly from 1.3 to above 2 M☉ in models. (c) cz = GM/(Rc) = 6.674 × 10⁻¹¹ × 1.018 × 1.989 × 10³⁰ / (0.0081 × 6.957 × 10⁸ × 2.998 × 10⁸) = 8.0 × 10⁴ m s⁻¹, about 80 km s⁻¹, in good agreement with the measured 80.65 ± 0.77 km s⁻¹.</p></div></details></div></article>
+  <nav class="pager" aria-label="Next and previous"><a class="btn ghost" href="index.html">← Overview</a><a class="btn" href="lesson-2.html">Lesson 2 →</a></nav>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>Space Academy · Advanced Edition</p>
+    <p><a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top</a></p>
+  </div>
+</footer>
+<div id="page-version" aria-label="Page version" style="position:fixed;left:8px;bottom:6px;z-index:2147483647;pointer-events:none;font:700 11px/1 system-ui,sans-serif;letter-spacing:.5px;color:#fff;background:rgba(0,0,0,.45);padding:3px 7px;border-radius:6px;opacity:.8">V.1.5</div>
+<!-- WHATS-NEW:START -->
+<script src="../../whats-new.js" defer></script>
+<!-- WHATS-NEW:END -->
+</body>
+</html>

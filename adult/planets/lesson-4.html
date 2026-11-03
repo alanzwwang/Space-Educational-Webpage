@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lesson 4: Orbital Mechanics — Planetary Science (Advanced)</title>
+<meta name="description" content="Graduate planetary science: formation, orbits, interiors, atmospheres, rings, small bodies and exoplanets.">
+<link rel="stylesheet" href="../adult.css">
+</head>
+<body id="top" class="mode-adult">
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="../index.html">Space Academy · Advanced</a>
+    <nav class="site-nav" aria-label="Courses">
+      <a href="../index.html">Home</a>
+      <a href="../planets/index.html" class="active">Planetary Science</a>
+      <a href="../moon/index.html">Lunar Science</a>
+      <a href="../stars/index.html">Stellar Astrophysics</a>
+      <a href="../exoplanets/index.html">Exoplanets</a>
+      <a href="../blackholes/index.html">Black Holes</a>
+      <a href="../light/index.html">Light and Telescopes</a>
+      <a href="../cosmology/index.html">Galaxies and Cosmology</a>
+      <a href="../quiz.html">Assessment</a>
+    </nav>
+    <a class="mode-switch" href="../../index.html#planets">Switch to kid mode</a>
+  </div>
+</header>
+
+<section class="hero topic-hero">
+  <div class="container">
+    <p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">Planetary Science</a> › Lesson 4</p>
+    <h1>Orbital Mechanics</h1>
+    <p class="kicker">Lesson 4 of 9</p>
+  </div>
+</section>
+
+<main class="container">
+  <nav class="part-nav" aria-label="Parts of this course"><a href="index.html" title="Overview">Overview</a><a href="lesson-1.html" title="Lesson 1: The Solar System as a Physical System">1</a><a href="lesson-2.html" title="Lesson 2: The Solar Nebula and the Condensation Sequence">2</a><a href="lesson-3.html" title="Lesson 3: Building Planets — Planetesimals, Cores and Migration">3</a><a href="lesson-4.html" class="here" aria-current="page" title="Lesson 4: Orbital Mechanics">4</a><a href="lesson-5.html" title="Lesson 5: Planetary Interiors">5</a><a href="lesson-6.html" title="Lesson 6: Atmospheres and Climate">6</a><a href="lesson-7.html" title="Lesson 7: Giant Planets, Satellites and Rings">7</a><a href="lesson-8.html" title="Lesson 8: Small Bodies, Meteorites and the Age of the Solar System">8</a><a href="lesson-9.html" title="Lesson 9: Exoplanets and Habitability">9</a><a href="case-studies.html" title="Case Studies">Case studies</a><a href="references.html" title="References">References</a></nav>
+  <article class="lesson"><div class="box key"><p class="box-title">Key idea of this section</p><pre class="math">v² = GM (2/r − 1/a)    and    P² = 4π² a³ / G(M + m)</pre></div>
+<h3>Kepler's laws from Newton</h3>
+<p>Kepler's three laws, published in 1609 and 1619, describe planetary motion: orbits are ellipses with the Sun at one focus, the line from Sun to planet sweeps equal areas in equal times, and the square of the period is proportional to the cube of the semi-major axis. Newton showed in the Principia (1687) that all three follow from an inverse-square central force. The second law is simply conservation of angular momentum, which holds for any central force: dA/dt = h/2, where h = r² dθ/dt is the specific angular momentum. Solving the equation of motion for an inverse-square force with u = 1/r gives a conic section.</p>
+<pre class="math">r(θ) = a (1 − e²) / (1 + e cos θ)</pre>
+<p>For a bound orbit, e &lt; 1 and the conic is an ellipse. The third law emerges from integrating the area law over one period: πab = (h/2) P, with h = √(G(M + m) a (1 − e²)). This yields P² = 4π² a³ / G(M + m). The appearance of M + m is what allows planetary masses to be measured from the orbits of their moons, and stellar masses from binary orbits.</p>
+<h3>The vis-viva equation</h3>
+<p>Energy conservation for a two-body orbit gives the specific orbital energy ε = −GM / 2a, independent of eccentricity. Combining kinetic and potential energy then yields the vis-viva equation, the single most useful formula in practical astrodynamics.</p>
+<pre class="math">v² = GM (2/r − 1/a)</pre>
+<p>At r = a it gives the circular speed v<sub>c</sub> = √(GM/r), about 29.78 km/s for Earth. Setting a → ∞ gives the escape speed v<sub>esc</sub> = √(2GM/r) = √2 v<sub>c</sub>. Earth's surface escape speed is 11.19 km/s; escape from the Solar System starting at Earth's orbit requires 42.1 km/s heliocentric, but a spacecraft already moving at 29.78 km/s with Earth needs only about 12.3 km/s more, applied in the direction of Earth's motion.</p>
+<h3>Hohmann transfers and gravity assists</h3>
+<p>The minimum-energy two-impulse transfer between coplanar circular orbits, described by Walter Hohmann in 1925, is an ellipse tangent to both. Its semi-major axis is the mean of the two radii and its duration is half its period. Real interplanetary trajectories are close to Hohmann transfers but use launch windows determined by planetary phase; for Mars, windows recur every synodic period of about 26 months. A gravity assist, by contrast, uses a close planetary flyby to rotate the spacecraft's velocity vector in the planet's frame. The speed relative to the planet is unchanged, but in the Sun's frame the spacecraft can gain or lose up to twice the planet's orbital speed in principle, the energy being exchanged with the planet's orbit. Voyager, Galileo, Cassini and New Horizons all depended on such assists.</p>
+<h3>The Hill sphere</h3>
+<p>A small body orbiting a planet is gravitationally dominated by the planet only within a region of approximate radius r<sub>H</sub>, the Hill sphere.</p>
+<pre class="math">r<sub>H</sub> ≈ a (m / 3M)<sup>1/3</sup></pre>
+<p>For Earth, r<sub>H</sub> ≈ 1.5 million km. Stable prograde satellite orbits extend to roughly a third to a half of r<sub>H</sub>, and retrograde orbits somewhat further. The outer irregular satellites of the giant planets, many on retrograde orbits, occupy precisely this outer region, consistent with capture. Hill spheres also set the spacing of planetary embryos during oligarchic growth, typically about 10 mutual Hill radii, and define the feeding zone from which a growing planet can accrete.</p>
+<h3>Resonances</h3>
+<p>A mean-motion resonance occurs when orbital periods are in a ratio of small integers, so that conjunctions recur at the same orbital phases and perturbations add coherently. Resonances can protect or destroy. Pluto crosses Neptune's orbit but never approaches closer than about 17 AU, because it is locked in a 3:2 resonance that places Neptune far away whenever Pluto is at perihelion. Io, Europa and Ganymede are locked in the Laplace resonance, with periods of 1.769, 3.551 and 7.155 days in nearly 1:2:4 ratio; their mean longitudes satisfy λ<sub>I</sub> − 3λ<sub>E</sub> + 2λ<sub>G</sub> = 180°, so the three never all line up. In the asteroid belt, by contrast, the 3:1, 5:2, 7:3 and 2:1 resonances with Jupiter have been cleared into the Kirkwood gaps, first noticed by Daniel Kirkwood in 1866. Secular resonances, involving the slow precession rates of orbits rather than periods, are equally important; the ν₆ secular resonance with Saturn defines the inner edge of the main belt and delivers many near-Earth asteroids.</p>
+<h3>Chaos and long-term stability</h3>
+<p>The Solar System is chaotic. Numerical integrations by Laskar (1989) and Sussman and Wisdom (1992) showed that the inner planets have Lyapunov times of about 5 million years, so their precise positions cannot be predicted beyond roughly 50–100 million years. This does not mean that the system is about to fall apart: in Laskar and Gastineau's (2009) ensemble of 2,501 integrations, about 1% led to Mercury's eccentricity growing large enough for collisions or ejection within 5 billion years. Mars's obliquity varies chaotically between roughly 0° and 60° over millions of years, with major consequences for its climate, whereas Earth's obliquity is thought to be stabilised by the Moon to within a few degrees of its present 23.4°.</p>
+<div class="box turn"><p class="box-title">Exercise</p><ul class="steps"><li><span class="mk">(a)</span><div>Calculate the duration of a Hohmann transfer from Earth (1.000 AU) to Mars (1.524 AU), and the two velocity changes required, treating both orbits as circular and coplanar.</div></li><li><span class="mk">(b)</span><div>Calculate Earth's Hill radius. What fraction of it does the Moon's orbit (384,400 km) occupy?</div></li></ul><details><summary>Show solution</summary><div class="answers"><p><strong>Answers</strong>: (a) a<sub>t</sub> = (1 + 1.524)/2 = 1.262 AU. The transfer time is half the period: 0.5 × 1.262<sup>1.5</sup> yr ≈ 0.709 yr ≈ 259 days. At departure, v<sub>c</sub> = 29.78 km/s and the transfer perihelion speed is v<sub>c</sub> √(2r₂/(r₁ + r₂)) ≈ 32.73 km/s, so Δv₁ ≈ 2.95 km/s. At arrival Mars's circular speed is 24.13 km/s and the transfer aphelion speed 21.48 km/s, so Δv₂ ≈ 2.65 km/s, about 5.6 km/s in total beyond escape from Earth and excluding capture at Mars. (b) r<sub>H</sub> = 1.496 × 10<sup>8</sup> km × (3.003 × 10⁻⁶ / 3)<sup>1/3</sup> ≈ 1.50 × 10⁶ km. The Moon orbits at 384,400 / 1.50 × 10⁶ ≈ 0.26 r<sub>H</sub>, comfortably inside the stable region.</p></div></details></div></article>
+  <nav class="pager" aria-label="Next and previous"><a class="btn ghost" href="lesson-3.html">← Lesson 3</a><a class="btn" href="lesson-5.html">Lesson 5 →</a></nav>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>Space Academy · Advanced Edition</p>
+    <p><a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top</a></p>
+  </div>
+</footer>
+<div id="page-version" aria-label="Page version" style="position:fixed;left:8px;bottom:6px;z-index:2147483647;pointer-events:none;font:700 11px/1 system-ui,sans-serif;letter-spacing:.5px;color:#fff;background:rgba(0,0,0,.45);padding:3px 7px;border-radius:6px;opacity:.8">V.1.5</div>
+<!-- WHATS-NEW:START -->
+<script src="../../whats-new.js" defer></script>
+<!-- WHATS-NEW:END -->
+</body>
+</html>

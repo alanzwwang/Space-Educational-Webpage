@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lesson 4: Stellar Structure — Equilibrium and Timescales — Stellar Astrophysics (Advanced)</title>
+<meta name="description" content="Graduate course in stellar astrophysics: distances, spectra, structure, fusion, evolution, remnants, supernovae.">
+<link rel="stylesheet" href="../adult.css">
+</head>
+<body id="top" class="mode-adult">
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="../index.html">Space Academy · Advanced</a>
+    <nav class="site-nav" aria-label="Courses">
+      <a href="../index.html">Home</a>
+      <a href="../planets/index.html">Planetary Science</a>
+      <a href="../moon/index.html">Lunar Science</a>
+      <a href="../stars/index.html" class="active">Stellar Astrophysics</a>
+      <a href="../exoplanets/index.html">Exoplanets</a>
+      <a href="../blackholes/index.html">Black Holes</a>
+      <a href="../light/index.html">Light and Telescopes</a>
+      <a href="../cosmology/index.html">Galaxies and Cosmology</a>
+      <a href="../quiz.html">Assessment</a>
+    </nav>
+    <a class="mode-switch" href="../../index.html#stars">Switch to kid mode</a>
+  </div>
+</header>
+
+<section class="hero topic-hero">
+  <div class="container">
+    <p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">Stellar Astrophysics</a> › Lesson 4</p>
+    <h1>Stellar Structure — Equilibrium and Timescales</h1>
+    <p class="kicker">Lesson 4 of 10</p>
+  </div>
+</section>
+
+<main class="container">
+  <nav class="part-nav" aria-label="Parts of this course"><a href="index.html" title="Overview">Overview</a><a href="lesson-1.html" title="Lesson 1: Measuring the Stars — Distance and Brightness">1</a><a href="lesson-2.html" title="Lesson 2: Starlight — Blackbody Radiation, Spectra and Classification">2</a><a href="lesson-3.html" title="Lesson 3: The Hertzsprung–Russell Diagram and Stellar Masses">3</a><a href="lesson-4.html" class="here" aria-current="page" title="Lesson 4: Stellar Structure — Equilibrium and Timescales">4</a><a href="lesson-5.html" title="Lesson 5: Energy Transport, Opacity and Stellar Models">5</a><a href="lesson-6.html" title="Lesson 6: Nuclear Fusion and Nucleosynthesis">6</a><a href="lesson-7.html" title="Lesson 7: Star Formation and the Initial Mass Function">7</a><a href="lesson-8.html" title="Lesson 8: Stellar Evolution — From the Main Sequence to the Final Stages">8</a><a href="lesson-9.html" title="Lesson 9: Compact Remnants — White Dwarfs, Neutron Stars and Black Holes">9</a><a href="lesson-10.html" title="Lesson 10: Supernovae, Close Binaries and Gravitational Waves">10</a><a href="case-studies.html" title="Case Studies">Case studies</a><a href="references.html" title="References">References</a></nav>
+  <article class="lesson"><div class="box key"><p class="box-title">Key idea of this section</p><pre class="math">dP/dr = −G m(r) ρ / r²          2K + Ω = 0</pre></div>
+<h3>The equations of stellar structure</h3>
+<p>A spherically symmetric, non-rotating star in equilibrium obeys four differential equations, written here with radius r as the independent variable and m(r) the mass inside r:</p>
+<pre class="math">dm/dr = 4πr²ρ                                        (mass continuity)
+dP/dr = −G m ρ / r²                                  (hydrostatic equilibrium)
+dL/dr = 4πr²ρ (ε − ε<sub>ν</sub>)                            (energy generation)
+dT/dr = −(3κρL) / (64πσr²T³)       (radiative)       (energy transport)</pre>
+<p>Here ε is the nuclear energy generation rate per unit mass, ε<sub>ν</sub> the energy lost to neutrinos, and κ the Rosseland mean opacity. Where the radiative gradient would exceed the adiabatic gradient, convection takes over and the last equation is replaced by an adiabatic (or mixing-length) temperature gradient (Lesson 5). Closing the system requires the constitutive relations: an equation of state P(ρ, T, composition), the opacity κ(ρ, T, composition) and the nuclear rates ε(ρ, T, composition). Boundary conditions are m = 0 and L = 0 at r = 0, and P ≈ 0, T ≈ T<sub>eff</sub> at the surface. For a star evolving in time, the composition equations (and a term −T ds/dt in the energy equation) couple the sequence of models together.</p>
+<p>Mass, not radius, is usually the better independent variable, because the mass coordinate of a fluid element changes only through mass loss or mixing. Modern stellar evolution codes such as MESA (Modules for Experiments in Stellar Astrophysics, first released in 2011) solve these equations implicitly on adaptive grids of a thousand or more zones.</p>
+<h3>Hydrostatic equilibrium and order-of-magnitude estimates</h3>
+<p>Replacing derivatives by ratios gives P<sub>c</sub> ~ GM²/R⁴. For the Sun this is about 1 × 10¹⁵ Pa, while detailed solar models give a central pressure of about 2.5 × 10¹⁶ Pa; the factor of about 20 reflects the strong central concentration of real stars (the central density, about 1.5 × 10⁵ kg m⁻³, is about 100 times the mean of 1,410 kg m⁻³). The order-of-magnitude estimate still tells us that the centre of the Sun is under ~10¹¹ atmospheres of pressure.</p>
+<p>Treating the gas as ideal, P = ρk<sub>B</sub>T / (μm<sub>p</sub>), with μ ≈ 0.6 the mean molecular weight of fully ionised solar material, gives a characteristic internal temperature</p>
+<pre class="math">T ~ GMμm<sub>p</sub> / (k<sub>B</sub>R) ≈ 1.4 × 10⁷ K   for the Sun</pre>
+<p>remarkably close to the modelled central temperature of 1.57 × 10⁷ K. Stars are hot inside because they are gravitationally bound: the temperature is set by the depth of the potential well, not by the nuclear reactions, which merely adjust themselves to supply what is radiated.</p>
+<h3>The virial theorem</h3>
+<p>Multiplying the hydrostatic equation by 4πr³ and integrating over the star gives, for an ideal monatomic gas, the virial theorem 2K + Ω = 0, where K is the total thermal kinetic energy and Ω ≈ −q GM²/R is the gravitational potential energy (q = 3/5 for a uniform sphere, about 1.5 for the Sun). The total energy is E = K + Ω = Ω/2 = −K. This has a famous and counterintuitive consequence: a star that loses energy by radiation contracts and heats up. Half of the gravitational energy released goes into raising the temperature, and half is radiated. Self-gravitating systems have a negative heat capacity, which is why a contracting protostar heats until fusion ignites and why exhausted cores contract and heat until the next fuel ignites.</p>
+<h3>Three timescales</h3>
+<p>Stellar evolution is organised by three very different timescales.</p>
+<p>The dynamical (free-fall) timescale is the time to respond to a loss of pressure support, t<sub>dyn</sub> ~ (Gρ̄)<sup>−1/2</sup>. For the Sun this is about an hour; for a red supergiant months to years; for a white dwarf a few seconds. Stellar pulsation periods scale the same way, which is the physical root of the Cepheid period–luminosity relation.</p>
+<p>The thermal or Kelvin–Helmholtz timescale is the time a star could shine on its gravitational energy alone, t<sub>KH</sub> ~ GM²/(RL). Hermann von Helmholtz (1854) and William Thomson, later Lord Kelvin (1862), used this to argue that the Sun could be no older than a few tens of millions of years, in direct conflict with geology and Darwinian evolution. It is the time needed to restore thermal equilibrium after a perturbation, and it governs pre-main-sequence contraction and rapid evolutionary phases such as crossing the Hertzsprung gap.</p>
+<p>The nuclear timescale is the time to burn a significant fraction of the fuel. For hydrogen burning, fusion releases 0.7 per cent of the rest-mass energy, and roughly 10 per cent of the star's mass is burned before it leaves the main sequence, so t<sub>nuc</sub> ≈ 0.007 × 0.1 × Mc²/L.</p>
+<pre class="math">t<sub>dyn</sub>  ≈ 1 hour  ≪  t<sub>KH</sub> ≈ 3 × 10⁷ yr  ≪  t<sub>nuc</sub> ≈ 10¹⁰ yr     (Sun)</pre>
+<p>The strict hierarchy is why stars can be modelled as sequences of hydrostatic and (mostly) thermal equilibrium states evolving on the nuclear timescale.</p>
+<h3>Polytropes</h3>
+<p>A useful idealisation is the polytrope, P = Kρ<sup>1+1/n</sup>, which turns hydrostatic equilibrium plus Poisson's equation into the Lane–Emden equation. Polytropes of index n = 1.5 describe fully convective stars and non-relativistic degenerate white dwarfs; n = 3 approximates the Sun (the Eddington standard model) and also describes a fully relativistic degenerate gas, which is the key to the Chandrasekhar limit (Lesson 9).</p>
+<div class="box turn"><p class="box-title">Exercise</p><ul class="steps"><li><span class="mk">(a)</span><div>Compute the Sun's Kelvin–Helmholtz timescale GM☉²/(R☉L☉) in years.</div></li><li><span class="mk">(b)</span><div>Compute its nuclear timescale assuming 10 per cent of the mass is burned with an efficiency of 0.7 per cent.</div></li><li><span class="mk">(c)</span><div>Compute the Sun's mean density and its dynamical timescale (Gρ̄)<sup>−1/2</sup>.</div></li></ul><details><summary>Show solution</summary><div class="answers"><p><strong>Answers</strong>: (a) GM² = 6.674 × 10⁻¹¹ × (1.989 × 10³⁰)² = 2.64 × 10⁵⁰ J m; dividing by R☉L☉ = 2.66 × 10³⁵ W m gives 9.9 × 10¹⁴ s = 3.1 × 10⁷ years. (b) 0.007 × 0.1 × 1.989 × 10³⁰ × (2.998 × 10⁸)² = 1.25 × 10⁴⁴ J; dividing by L☉ gives 3.27 × 10¹⁷ s ≈ 1.0 × 10¹⁰ years, the usual &quot;10 billion years&quot; main-sequence lifetime. (c) ρ̄ = M☉ / (4πR☉³/3) = 1,410 kg m⁻³, and (Gρ̄)<sup>−1/2</sup> = (9.41 × 10⁻⁸ s⁻²)<sup>−1/2</sup> = 3,260 s ≈ 54 minutes. (The formal free-fall time √(3π/32Gρ̄) is 1,770 s, about 30 minutes.)</p></div></details></div></article>
+  <nav class="pager" aria-label="Next and previous"><a class="btn ghost" href="lesson-3.html">← Lesson 3</a><a class="btn" href="lesson-5.html">Lesson 5 →</a></nav>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>Space Academy · Advanced Edition</p>
+    <p><a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top</a></p>
+  </div>
+</footer>
+<div id="page-version" aria-label="Page version" style="position:fixed;left:8px;bottom:6px;z-index:2147483647;pointer-events:none;font:700 11px/1 system-ui,sans-serif;letter-spacing:.5px;color:#fff;background:rgba(0,0,0,.45);padding:3px 7px;border-radius:6px;opacity:.8">V.1.5</div>
+<!-- WHATS-NEW:START -->
+<script src="../../whats-new.js" defer></script>
+<!-- WHATS-NEW:END -->
+</body>
+</html>

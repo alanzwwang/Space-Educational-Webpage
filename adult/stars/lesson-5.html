@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lesson 5: Energy Transport, Opacity and Stellar Models — Stellar Astrophysics (Advanced)</title>
+<meta name="description" content="Graduate course in stellar astrophysics: distances, spectra, structure, fusion, evolution, remnants, supernovae.">
+<link rel="stylesheet" href="../adult.css">
+</head>
+<body id="top" class="mode-adult">
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="../index.html">Space Academy · Advanced</a>
+    <nav class="site-nav" aria-label="Courses">
+      <a href="../index.html">Home</a>
+      <a href="../planets/index.html">Planetary Science</a>
+      <a href="../moon/index.html">Lunar Science</a>
+      <a href="../stars/index.html" class="active">Stellar Astrophysics</a>
+      <a href="../exoplanets/index.html">Exoplanets</a>
+      <a href="../blackholes/index.html">Black Holes</a>
+      <a href="../light/index.html">Light and Telescopes</a>
+      <a href="../cosmology/index.html">Galaxies and Cosmology</a>
+      <a href="../quiz.html">Assessment</a>
+    </nav>
+    <a class="mode-switch" href="../../index.html#stars">Switch to kid mode</a>
+  </div>
+</header>
+
+<section class="hero topic-hero">
+  <div class="container">
+    <p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">Stellar Astrophysics</a> › Lesson 5</p>
+    <h1>Energy Transport, Opacity and Stellar Models</h1>
+    <p class="kicker">Lesson 5 of 10</p>
+  </div>
+</section>
+
+<main class="container">
+  <nav class="part-nav" aria-label="Parts of this course"><a href="index.html" title="Overview">Overview</a><a href="lesson-1.html" title="Lesson 1: Measuring the Stars — Distance and Brightness">1</a><a href="lesson-2.html" title="Lesson 2: Starlight — Blackbody Radiation, Spectra and Classification">2</a><a href="lesson-3.html" title="Lesson 3: The Hertzsprung–Russell Diagram and Stellar Masses">3</a><a href="lesson-4.html" title="Lesson 4: Stellar Structure — Equilibrium and Timescales">4</a><a href="lesson-5.html" class="here" aria-current="page" title="Lesson 5: Energy Transport, Opacity and Stellar Models">5</a><a href="lesson-6.html" title="Lesson 6: Nuclear Fusion and Nucleosynthesis">6</a><a href="lesson-7.html" title="Lesson 7: Star Formation and the Initial Mass Function">7</a><a href="lesson-8.html" title="Lesson 8: Stellar Evolution — From the Main Sequence to the Final Stages">8</a><a href="lesson-9.html" title="Lesson 9: Compact Remnants — White Dwarfs, Neutron Stars and Black Holes">9</a><a href="lesson-10.html" title="Lesson 10: Supernovae, Close Binaries and Gravitational Waves">10</a><a href="case-studies.html" title="Case Studies">Case studies</a><a href="references.html" title="References">References</a></nav>
+  <article class="lesson"><div class="box key"><p class="box-title">Key idea of this section</p><pre class="math">L<sub>Edd</sub> = 4πGMm<sub>p</sub>c / σ<sub>T</sub> ≈ 3.3 × 10⁴ (M / M☉) L☉</pre></div>
+<h3>Radiative diffusion</h3>
+<p>In most stellar interiors, photons travel only a tiny distance between interactions; in the solar interior the photon mean free path ℓ = 1/(κρ) is of order a millimetre to a centimetre. Energy therefore leaks out by diffusion, a random walk, and the radiative transfer equation reduces to the diffusion equation given in Lesson 4. A random walk of N steps of length ℓ covers a distance √N ℓ, so crossing a radius R takes about (R/ℓ)² steps and a time t ≈ R²/(ℓc). For the Sun this is tens of thousands to a few hundred thousand years, depending on how ℓ is averaged, which is why it is often said that the energy reaching us today was produced in the core long before human civilisation. The precise number is model-dependent and commonly quoted figures range over more than a factor of ten; the robust statement is that it is of order 10⁴–10⁵ years, vastly longer than the 2.3 seconds a photon would take to cross R☉ in free flight.</p>
+<h3>Opacity</h3>
+<p>The opacity κ (m² kg⁻¹) depends strongly on temperature, density and composition. The main contributions are: bound–bound absorption (spectral lines), bound–free absorption (photoionisation), free–free absorption (inverse bremsstrahlung), electron scattering and, in cool atmospheres, the negative hydrogen ion H⁻, which dominates the solar photosphere's continuum opacity. Bound–free and free–free opacity approximately follow Kramers' law, κ ∝ ρT<sup>−3.5</sup>. Electron (Thomson) scattering gives a temperature-independent floor, κ<sub>es</sub> = 0.020(1 + X) m² kg⁻¹, where X is the hydrogen mass fraction; this dominates in the hot interiors of massive stars.</p>
+<p>Modern opacities come from large atomic-physics calculations, chiefly the OPAL tables from Lawrence Livermore (1990s) and the Opacity Project. Their adoption around 1992 resolved long-standing problems with Cepheid and β Cephei pulsation models, a striking example of atomic physics changing stellar astrophysics. In 2015 laboratory measurements at Sandia National Laboratories (Bailey et al.) found iron opacities at solar-interior-like conditions 30–400 per cent higher than predicted, a result still under scrutiny but potentially relevant to the solar abundance problem discussed below.</p>
+<h3>Convection</h3>
+<p>When the temperature gradient needed to carry the luminosity radiatively becomes too steep, the gas becomes convectively unstable. The Schwarzschild criterion states that convection occurs where</p>
+<pre class="math">∇<sub>rad</sub> &gt; ∇<sub>ad</sub>,     where ∇ ≡ d ln T / d ln P</pre>
+<p>and ∇<sub>ad</sub> = 0.4 for an ideal monatomic gas. Convection is favoured where opacity is high (cool envelopes, ionisation zones) or where energy generation is very centrally concentrated (the CNO-burning cores of stars above about 1.2–1.3 M☉). Consequently low-mass stars have radiative cores and convective envelopes (the Sun's convection zone occupies the outer 29 per cent of its radius, below 0.713 R☉ as measured by helioseismology), stars below about 0.35 M☉ are fully convective, and massive stars have convective cores and radiative envelopes. In regions of changing composition the Ledoux criterion, which includes the stabilising effect of a mean-molecular-weight gradient, applies instead.</p>
+<p>Convection in stars is turbulent at Reynolds numbers of order 10¹⁰ or more and cannot be simulated directly over evolutionary times. One-dimensional models use mixing-length theory (Böhm-Vitense, 1958), in which a parcel travels a distance ℓ<sub>ML</sub> = α<sub>ML</sub>H<sub>P</sub> (H<sub>P</sub> being the pressure scale height) before dissolving. The parameter α<sub>ML</sub> ≈ 1.6–2.0 is calibrated by requiring a solar model to reproduce the Sun's present radius. The extent of mixing beyond formal convective boundaries (&quot;overshoot&quot;), which strongly affects lifetimes and core masses of intermediate- and high-mass stars, is one of the largest uncertainties in stellar evolution and is now constrained by asteroseismology and eclipsing binaries.</p>
+<h3>The Eddington limit</h3>
+<p>Radiation carries momentum. If the outward radiation force on electrons (which drag ions along electrostatically) exceeds gravity, the outer layers are blown away. Equating the radiation force per proton, Lσ<sub>T</sub>/(4πr²c), with gravity, GMm<sub>p</sub>/r², gives the Eddington luminosity in the key equation above, where σ<sub>T</sub> = 6.652 × 10⁻²⁹ m² is the Thomson cross-section (for pure ionised hydrogen). Its existence explains why the mass–luminosity relation must flatten for massive stars and helps explain the upper limit on stellar masses, the eruptions of luminous blue variables such as η Carinae (whose Great Eruption of the 1840s ejected an estimated 10–40 M☉) and the maximum steady luminosity of accreting black holes.</p>
+<h3>Solar models and helioseismology</h3>
+<p>A standard solar model is a 1 M☉ star evolved from a homogeneous composition for 4.57 billion years, with initial helium abundance and mixing length adjusted to reproduce today's luminosity and radius. Helioseismology, which inverts the frequencies of millions of solar acoustic modes, measures the internal sound speed to about 0.1 per cent, the depth of the convection zone and the internal rotation profile. Models built with the older solar heavy-element abundances (Grevesse &amp; Sauval 1998) matched helioseismology very well; the revised, lower abundances of Asplund et al. (2009), derived from three-dimensional atmosphere models, produced significant disagreement. This &quot;solar abundance problem&quot; remains open; newer abundance determinations (Magg et al. 2022) moved back towards higher values, and CNO neutrino measurements by Borexino (2020) favour the high-metallicity models, though not yet decisively.</p>
+<div class="box turn"><p class="box-title">Exercise</p><ul class="steps"><li><span class="mk">(a)</span><div>Estimate the photon diffusion time from the solar centre to the surface, taking a uniform mean free path ℓ = 1 mm.</div></li><li><span class="mk">(b)</span><div>Compute L<sub>Edd</sub> for a 60 M☉ star. If the star has L = 8 × 10⁵ L☉, what fraction of the Eddington limit is it radiating?</div></li><li><span class="mk">(c)</span><div>Explain qualitatively why a star whose energy generation scales as ε ∝ T¹⁸ has a convective core.</div></li></ul><details><summary>Show solution</summary><div class="answers"><p><strong>Answers</strong>: (a) t ≈ R☉²/(ℓc) = (6.957 × 10⁸)² / (10⁻³ × 2.998 × 10⁸) = 1.6 × 10¹² s ≈ 5 × 10⁴ years. With ℓ = 1 cm the result is ten times shorter (5 × 10³ years); the realistic value, with ℓ much smaller in the dense core, is usually quoted at 10⁴–10⁵ years or more. (b) L<sub>Edd</sub> = 4πGM☉m<sub>p</sub>c/σ<sub>T</sub> = 1.26 × 10³¹ W = 3.29 × 10⁴ L☉ per solar mass, so for 60 M☉ it is 1.97 × 10⁶ L☉. The ratio is 8 × 10⁵ / 1.97 × 10⁶ ≈ 0.41. Because real opacity exceeds pure electron scattering in places, the local Eddington factor can be higher, which helps drive strong winds. (c) A very steep temperature dependence concentrates almost all of the energy release in a small central volume, so L(r)/m(r) is very large there; the radiative gradient ∇<sub>rad</sub> ∝ κLP/(mT⁴) exceeds ∇<sub>ad</sub> and convection sets in.</p></div></details></div></article>
+  <nav class="pager" aria-label="Next and previous"><a class="btn ghost" href="lesson-4.html">← Lesson 4</a><a class="btn" href="lesson-6.html">Lesson 6 →</a></nav>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>Space Academy · Advanced Edition</p>
+    <p><a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top</a></p>
+  </div>
+</footer>
+<div id="page-version" aria-label="Page version" style="position:fixed;left:8px;bottom:6px;z-index:2147483647;pointer-events:none;font:700 11px/1 system-ui,sans-serif;letter-spacing:.5px;color:#fff;background:rgba(0,0,0,.45);padding:3px 7px;border-radius:6px;opacity:.8">V.1.5</div>
+<!-- WHATS-NEW:START -->
+<script src="../../whats-new.js" defer></script>
+<!-- WHATS-NEW:END -->
+</body>
+</html>

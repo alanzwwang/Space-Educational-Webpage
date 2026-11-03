@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lesson 9: Detectors and the Signal-to-Noise Ratio — Light and Telescopes (Advanced)</title>
+<meta name="description" content="Graduate course on light and telescopes: radiation, spectroscopy, photometry, optics, detectors, interferometry.">
+<link rel="stylesheet" href="../adult.css">
+</head>
+<body id="top" class="mode-adult">
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="../index.html">Space Academy · Advanced</a>
+    <nav class="site-nav" aria-label="Courses">
+      <a href="../index.html">Home</a>
+      <a href="../planets/index.html">Planetary Science</a>
+      <a href="../moon/index.html">Lunar Science</a>
+      <a href="../stars/index.html">Stellar Astrophysics</a>
+      <a href="../exoplanets/index.html">Exoplanets</a>
+      <a href="../blackholes/index.html">Black Holes</a>
+      <a href="../light/index.html" class="active">Light and Telescopes</a>
+      <a href="../cosmology/index.html">Galaxies and Cosmology</a>
+      <a href="../quiz.html">Assessment</a>
+    </nav>
+    <a class="mode-switch" href="../../index.html#home">Switch to kid mode</a>
+  </div>
+</header>
+
+<section class="hero topic-hero">
+  <div class="container">
+    <p class="crumbs"><a href="../index.html">Home</a> › <a href="index.html">Light and Telescopes</a> › Lesson 9</p>
+    <h1>Detectors and the Signal-to-Noise Ratio</h1>
+    <p class="kicker">Lesson 9 of 10</p>
+  </div>
+</section>
+
+<main class="container">
+  <nav class="part-nav" aria-label="Parts of this course"><a href="index.html" title="Overview">Overview</a><a href="lesson-1.html" title="Lesson 1: The Nature of Light — Waves, Photons and the Speed of Light">1</a><a href="lesson-2.html" title="Lesson 2: The Electromagnetic Spectrum and the Atmospheric Windows">2</a><a href="lesson-3.html" title="Lesson 3: Blackbody Radiation — Planck, Wien and Stefan–Boltzmann">3</a><a href="lesson-4.html" title="Lesson 4: Spectroscopy I — Kirchhoff's Laws and Atomic Spectra">4</a><a href="lesson-5.html" title="Lesson 5: Spectroscopy II — Doppler Shifts, Line Broadening and the Zeeman Effect">5</a><a href="lesson-6.html" title="Lesson 6: Magnitudes and Photometry">6</a><a href="lesson-7.html" title="Lesson 7: Telescopes and Optics">7</a><a href="lesson-8.html" title="Lesson 8: Seeing, Adaptive Optics and Space Telescopes">8</a><a href="lesson-9.html" class="here" aria-current="page" title="Lesson 9: Detectors and the Signal-to-Noise Ratio">9</a><a href="lesson-10.html" title="Lesson 10: Interferometry, Radio Astronomy and Multi-Messenger Astronomy">10</a><a href="case-studies.html" title="Case Studies">Case studies</a><a href="references.html" title="References">References</a></nav>
+  <article class="lesson"><div class="box key"><p class="box-title">Key idea of this section</p><pre class="math">S/N = N<sub>*</sub> / √(N<sub>*</sub> + n<sub>pix</sub>(N<sub>S</sub> + N<sub>D</sub> + N<sub>R</sub>²))</pre></div>
+<h3>From the eye to the photographic plate</h3>
+<p>For most of history the detector was the human eye, with a quantum efficiency (the fraction of incident photons that produce a signal) of a few per cent and an integration time of about 0.1 s. Photography, applied to astronomy from the 1840s (the first daguerreotype of the Moon dates from 1840, and of a star, Vega, from 1850), introduced long exposures and permanent, measurable records. Plates have quantum efficiencies of only about 0.5–4 per cent and a non-linear response, but their large areas made possible the great sky surveys.</p>
+<h3>Charge-coupled devices</h3>
+<p>The charge-coupled device (CCD), invented by Willard Boyle and George Smith at Bell Laboratories in 1969 (Nobel Prize in Physics, 2009), transformed optical astronomy within about a decade of the first astronomical tests in the mid-1970s. A CCD is a silicon chip divided into pixels by electrodes. An incident photon with energy above the silicon band gap (1.12 eV, corresponding to a cut-off near 1.1 µm) creates an electron–hole pair, and the electrons are collected in the potential well of the pixel. After the exposure, clocking voltages on the electrodes shift the charge packets row by row to an output amplifier, where each is converted to a voltage and digitised. The key properties are:</p>
+<pre class="math">Property                     Typical scientific CCD
+Quantum efficiency           &gt; 90 % at peak (back-illuminated, AR-coated); lower in UV and beyond 1 µm
+Read noise                   2–5 e⁻ rms per pixel
+Dark current                 about 0.001–0.01 e⁻ pixel⁻¹ s⁻¹ (cooled to about −100 °C)
+Full-well capacity           about 10⁵ e⁻
+Linearity                    better than 1 % up to near full well
+Charge-transfer efficiency   &gt; 0.99999 per transfer</pre>
+<p>Back-illuminated, thinned CCDs, coated with anti-reflection layers, reach quantum efficiencies above 90 per cent, thirty to a hundred times higher than photographic plates. Data reduction corrects for bias, dark current, pixel-to-pixel sensitivity (flat fields), cosmic rays and, in space, radiation damage to charge transfer. CMOS sensors, with an amplifier in each pixel, now rival CCDs for many purposes.</p>
+<h3>Detectors beyond the optical</h3>
+<p>Infrared arrays use semiconductors with smaller band gaps, bonded pixel by pixel to a silicon readout circuit. Mercury cadmium telluride (HgCdTe), with a band gap tuned by its composition, covers about 0.6–5 µm; JWST's NIRCam and NIRSpec use 2048 × 2048-pixel HgCdTe arrays (HAWAII-2RG). Arsenic-doped silicon (Si:As) arrays cover about 5–28 µm and are used in JWST's MIRI. They are read non-destructively many times per exposure, which flags cosmic rays and averages down read noise.</p>
+<p>At longer wavelengths, photon energies are too small for photoconductors and bolometers measure the heating of an absorber instead; the Planck High Frequency Instrument used bolometers cooled to 0.1 K, and large arrays of superconducting transition-edge sensors now dominate submillimetre and CMB experiments. Radio telescopes detect the electric field itself with antennas and coherent amplifiers (Lesson 10). At high energies, X-ray CCDs record the energy of each photon from the charge it liberates, achieving energy resolution of about 100–150 eV at 6 keV; X-ray microcalorimeters, such as the Resolve instrument on XRISM (launched 2023), measure the tiny temperature rise from each photon and reach about 5 eV.</p>
+<h3>Noise and the signal-to-noise ratio</h3>
+<p>Photon arrival is a Poisson process: if N photons are expected, the standard deviation of the count is √N. Even a perfect detector therefore has a fundamental &quot;shot noise&quot;, and the best possible signal-to-noise ratio of a measurement of N photons is √N. In a real observation the source signal shares pixels with other contributions: the sky background, dark current and read noise. The standard CCD equation gives the signal-to-noise ratio of a source producing N<sub>*</sub> electrons spread over n<sub>pix</sub> pixels,</p>
+<pre class="math">S/N = N<sub>*</sub> / √[N<sub>*</sub> + n<sub>pix</sub>(N<sub>S</sub> + N<sub>D</sub> + N<sub>R</sub>²)]</pre>
+<p>where N<sub>S</sub> and N<sub>D</sub> are the sky and dark electrons per pixel and N<sub>R</sub> is the read noise per pixel. Three regimes follow. When the source dominates (bright stars), S/N ≈ √N<sub>*</sub> ∝ √t. When the sky or dark current dominates (faint objects), S/N ≈ N<sub>*</sub> / √(n<sub>pix</sub>N<sub>S</sub>), also ∝ √t, but with a smaller coefficient; to gain a factor of two in S/N requires four times the exposure. When read noise dominates (short exposures, high spectral resolution, very dark backgrounds), S/N ∝ t, and it pays to take few long exposures rather than many short ones.</p>
+<p>The background-limited regime explains several features of modern astronomy. For a seeing-limited point source, the number of sky pixels is set by the seeing disc, so S/N ∝ D √t × (seeing)⁻¹: halving the seeing is as valuable as doubling the aperture. For a diffraction-limited point source, the image area shrinks as (λ/D)², so S/N ∝ D² √t: the time to reach a given S/N falls as D⁴. This scaling is one of the strongest arguments for adaptive optics on extremely large telescopes and for space telescopes, whose backgrounds are also lower. In the infrared from the ground, the thermal background of the atmosphere and telescope can exceed the source by factors of millions, and observations must be made by rapidly alternating between source and sky (&quot;chopping and nodding&quot;).</p>
+<div class="box turn"><p class="box-title">Exercise</p><ul class="steps"><li><span class="mk">(a)</span><div>A star produces 10,000 electrons spread over 20 pixels. Each pixel also receives 100 sky electrons, dark current is negligible and the read noise is 5 e⁻. Calculate S/N.</div></li><li><span class="mk">(b)</span><div>A faint galaxy produces only 500 electrons in the same aperture and conditions. Calculate S/N, and estimate S/N if the exposure is made four times longer.</div></li><li><span class="mk">(c)</span><div>By what factor does the time needed to reach a fixed S/N on a faint, background-limited point source fall when moving from an 8-m to a 39-m telescope, if both are diffraction-limited?</div></li><li><span class="mk">(d)</span><div>If a photographic plate has a quantum efficiency of 2 per cent and a CCD 90 per cent, how much longer must the plate be exposed to collect the same number of detected photons?</div></li></ul><details><summary>Show solution</summary><div class="answers"><p><strong>Answers</strong>: (a) Noise = √[10,000 + 20 × (100 + 25)] = √12,500 = 111.8, so S/N = 10,000/111.8 = 89. (b) Noise = √[500 + 2500] = 54.8, S/N = 9.1. With four times the exposure, N<sub>*</sub> = 2000 and N<sub>S</sub> = 400 per pixel: noise = √[2000 + 20 × 425] = √10,500 = 102.5, S/N = 19.5, slightly more than double because the read noise becomes relatively less important. (c) The time scales as D⁻⁴, so the gain is (39/8)⁴ = 565. (d) 90/2 = 45 times longer, ignoring the plate's additional non-linearity (&quot;reciprocity failure&quot;), which makes long photographic exposures even less efficient.</p></div></details></div></article>
+  <nav class="pager" aria-label="Next and previous"><a class="btn ghost" href="lesson-8.html">← Lesson 8</a><a class="btn" href="lesson-10.html">Lesson 10 →</a></nav>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>Space Academy · Advanced Edition</p>
+    <p><a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top</a></p>
+  </div>
+</footer>
+<div id="page-version" aria-label="Page version" style="position:fixed;left:8px;bottom:6px;z-index:2147483647;pointer-events:none;font:700 11px/1 system-ui,sans-serif;letter-spacing:.5px;color:#fff;background:rgba(0,0,0,.45);padding:3px 7px;border-radius:6px;opacity:.8">V.1.5</div>
+<!-- WHATS-NEW:START -->
+<script src="../../whats-new.js" defer></script>
+<!-- WHATS-NEW:END -->
+</body>
+</html>

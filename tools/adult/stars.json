@@ -1,0 +1,11 @@
+{
+  "blurb": "Graduate course in stellar astrophysics: distances, spectra, structure, fusion, evolution, remnants, supernovae.",
+  "pics": [
+    { "img": "img/adult/stars-1.jpg", "alt": "Hertzsprung–Russell diagram of about four million stars from Gaia DR2, showing the main sequence, giant branch and white dwarf sequence", "caption": "Hertzsprung–Russell diagram built from Gaia's second data release (2018): more than four million stars within about 5,000 light-years, plotted as absolute G magnitude against BP–RP colour. The main sequence, the giant branch and the separate white-dwarf sequence stand out clearly.",
+      "title": "Gaia’s Hertzsprung-Russell diagram ESA393151.jpg", "page": "https://commons.wikimedia.org/wiki/File:Gaia%E2%80%99s_Hertzsprung-Russell_diagram_ESA393151.jpg",
+      "license": "CC BY-SA 3.0 IGO", "artist": "European Space Agency (ESA/Gaia/DPAC)" },
+    { "img": "img/adult/stars-2.png", "alt": "Strain time series and time-frequency maps of the gravitational-wave signal GW150914 at the LIGO Hanford and Livingston detectors", "caption": "GW150914, the first directly detected gravitational waves (14 September 2015), as recorded by LIGO Hanford and Livingston: observed strain, numerical-relativity waveform, residuals and the rising-frequency 'chirp' of two merging black holes.",
+      "title": "LIGO measurement of gravitational waves.svg", "page": "https://commons.wikimedia.org/wiki/File:LIGO_measurement_of_gravitational_waves.svg",
+      "license": "CC BY 3.0", "artist": "B. P. Abbott et al. (LIGO Scientific Collaboration and Virgo Collaboration)" }
+  ]
+}
