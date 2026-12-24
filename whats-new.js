@@ -18,9 +18,9 @@
   "name": "Space Academy",
   "emoji": "🪐",
   "accent": "#5fd4ff",
-  "version": "V.1.5",
-  "previous": "V.1.3",
-  "date": "2 November 2026",
+  "version": "V.1.5.0",
+  "previous": "V.1.3.0",
+  "date": "24 December 2026",
   "lead": "Cadet, a new update has arrived from Mission Control!",
   "changes": [
     "NEW!!! Adult Mode: press \"Switch to adult mode\" at the top right",
@@ -32,13 +32,13 @@
   ],
   "earlier": [
     {
-      "version": "V.1.3",
+      "version": "V.1.3.0",
       "items": [
         "NEW!!! This What's New pop-up: every update now tells you what changed"
       ]
     },
     {
-      "version": "V.1.2",
+      "version": "V.1.2.0",
       "items": [
         "Version badge on the page",
         "New README"
@@ -58,7 +58,7 @@
     var KEY = "whatsNew." + C.id;
     var force = /[?&#]whatsnew\b/i.test(location.search + location.hash);
     var seen = false;
-    try { seen = localStorage.getItem(KEY) === C.version; } catch (e) { /* storage blocked: just show it */ }
+    try { var old = localStorage.getItem(KEY); seen = old === C.version || old + ".0" === C.version; /* V.1.4 and V.1.4.0 are the same */ } catch (e) { /* storage blocked: just show it */ }
     if (seen && !force) return;
   } catch (e) { return; }
 

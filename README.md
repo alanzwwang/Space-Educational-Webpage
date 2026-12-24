@@ -1,9 +1,9 @@
 # Space Academy 🚀
 
-**Version:** V.1.5
+**Version:** V.1.5.0
 
 <!-- WHATS-NEW:README:START -->
-## 🆕 What's New in V.1.5
+## 🆕 What's New in V.1.5.0
 
 - NEW!!! Adult Mode: press "Switch to adult mode" at the top right
 - 7 graduate-level courses: Planetary Science, Lunar Science, Stellar Astrophysics, Exoplanets, Black Holes, Light and Telescopes, Galaxies and Cosmology
@@ -14,8 +14,8 @@
 
 ### Earlier updates
 
-- **V.1.3:** NEW!!! This What's New pop-up: every update now tells you what changed
-- **V.1.2:** Version badge on the page, New README
+- **V.1.3.0:** NEW!!! This What's New pop-up: every update now tells you what changed
+- **V.1.2.0:** Version badge on the page, New README
 
 _When you open it, a What's New pop-up shows this once per version. Add `?whatsnew` to the address to see it again._
 <!-- WHATS-NEW:README:END -->

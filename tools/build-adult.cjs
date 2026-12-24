@@ -11,7 +11,7 @@
 const fs = require("fs"), path = require("path");
 
 const SITE = {};
-SITE.VERSION = 'V.1.5'; // tools/whats-new in the alanwang.info repo updates this line
+SITE.VERSION = 'V.1.5.0'; // tools/whats-new in the alanwang.info repo updates this line
 
 const ROOT = path.resolve(__dirname, "..");
 const OUT = path.join(ROOT, "adult");
